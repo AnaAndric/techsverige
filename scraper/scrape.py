@@ -252,6 +252,9 @@ class Http:
 # Playwright är inte trådsäkert – varje webbläsare lever i en egen tråd och
 # tar emot uppdrag via en kö.
 # ---------------------------------------------------------------------------
+HUNG_BROWSER = False   # sätts av Renderer.close() om en webbläsartråd inte gick att stänga
+
+
 class Renderer:
     def __init__(self, workers: int = 2):
         self.q: queue.Queue = queue.Queue()
@@ -314,9 +317,24 @@ class Renderer:
         except cf.TimeoutError:
             return url, "", []
 
-    def close(self):
+    def close(self, timeout: float = 120) -> bool:
+        """Stäng webbläsarna och vänta (högst `timeout` s) tills trådarna är klara.
+
+        Python får inte städa upp vid avslut medan Playwright-trådar lever – det
+        gav segfault. Normalt hinner trådarna avslutas här. Hänger någon (t.ex. om
+        Playwrights drivrutin låst sig) returneras False och HUNG_BROWSER sätts;
+        skriptet avslutas då med os._exit() som hoppar över Pythons uppstädning."""
+        global HUNG_BROWSER
         for _ in self.threads:
             self.q.put(None)
+        deadline = time.monotonic() + timeout
+        for t in self.threads:
+            t.join(max(0.0, deadline - time.monotonic()))
+        alive = sum(t.is_alive() for t in self.threads)
+        if alive:
+            HUNG_BROWSER = True
+            log.warning("%d webbläsartråd(ar) hänger kvar efter %d s – avslutar utan uppstädning", alive, timeout)
+        return not alive
 
 
 # ---------------------------------------------------------------------------
@@ -2028,7 +2046,6 @@ def main(argv=None) -> int:
             log.warning("AI avstängd – paketet anthropic saknas (%s)", e)
     elif not a.no_ai:
         log.warning("ANTHROPIC_API_KEY saknas – kör utan AI (bara regler)")
-    renderer = Renderer(workers=4) if ai and not a.no_browser else None
     pagecache = PageCache(a.data_dir / "annonssidor_cache.json") if ai else None
 
     http = Http()
@@ -2057,37 +2074,40 @@ def main(argv=None) -> int:
         a.full = True
 
     # 2. Medlemmarnas webbplatser
-    with ThreadPoolExecutor(max_workers=a.workers) as pool:
-        scrapers = [CompanyScraper(http, m, known_for(register.get(_reg_key(m["name"]))),
-                                   postings_cache.get(_reg_key(m["name"])), force_full=a.full,
-                                   ai=ai, renderer=renderer, pagecache=pagecache)
-                    for m in members if has_site(m)]
-        futs = {pool.submit(s.run): s for s in scrapers}
-        for i, fut in enumerate(as_completed(futs), 1):
-            s = futs[fut]
-            try:
-                found = fut.result()
-                postings.extend(found)
-            except Exception as e:
-                log.exception("fel hos %s", s.m["name"])
-                s.notes.append(f"fel: {e}")
-            if s.career_pages:
-                career_found += 1
-            update_register(register, s)
-            postings_cache[_reg_key(s.m["name"])] = s.postings
-            unchanged += s.unchanged
-            if s.notes:
-                notes[s.m["name"]] = s.notes
-            log.info("  %s: %d träffar%s%s", s.m["name"], len(s.postings),
-                     " (oförändrad sedan sist)" if s.unchanged else "",
-                     f" ({', '.join(s.notes)})" if s.notes else "")
-            if i % 25 == 0 or i == len(futs):
-                log.info("Webbplatser: %d/%d klara, %d träffar hittills", i, len(futs), len(postings))
-                save_register(reg_path, register)   # delresultat om körningen avbryts
-                if ai:
-                    ai.save()
-    if renderer:
-        renderer.close()
+    renderer = Renderer(workers=4) if ai and not a.no_browser else None
+    try:
+        with ThreadPoolExecutor(max_workers=a.workers) as pool:
+            scrapers = [CompanyScraper(http, m, known_for(register.get(_reg_key(m["name"]))),
+                                       postings_cache.get(_reg_key(m["name"])), force_full=a.full,
+                                       ai=ai, renderer=renderer, pagecache=pagecache)
+                        for m in members if has_site(m)]
+            futs = {pool.submit(s.run): s for s in scrapers}
+            for i, fut in enumerate(as_completed(futs), 1):
+                s = futs[fut]
+                try:
+                    found = fut.result()
+                    postings.extend(found)
+                except Exception as e:
+                    log.exception("fel hos %s", s.m["name"])
+                    s.notes.append(f"fel: {e}")
+                if s.career_pages:
+                    career_found += 1
+                update_register(register, s)
+                postings_cache[_reg_key(s.m["name"])] = s.postings
+                unchanged += s.unchanged
+                if s.notes:
+                    notes[s.m["name"]] = s.notes
+                log.info("  %s: %d träffar%s%s", s.m["name"], len(s.postings),
+                         " (oförändrad sedan sist)" if s.unchanged else "",
+                         f" ({', '.join(s.notes)})" if s.notes else "")
+                if i % 25 == 0 or i == len(futs):
+                    log.info("Webbplatser: %d/%d klara, %d träffar hittills", i, len(futs), len(postings))
+                    save_register(reg_path, register)   # delresultat om körningen avbryts
+                    if ai:
+                        ai.save()
+    finally:
+        if renderer:
+            renderer.close()
 
     for m in members:  # medlemmar utan webbplats kommer också med i registret
         key = _reg_key(m["name"])
@@ -2147,4 +2167,10 @@ def main(argv=None) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    code = main()
+    if HUNG_BROWSER:   # se Renderer.close(): hoppa över uppstädningen som annars kan ge segfault
+        logging.shutdown()
+        sys.stdout.flush()
+        sys.stderr.flush()
+        os._exit(code)
+    sys.exit(code)
