@@ -1739,8 +1739,12 @@ def path_key(u: str) -> str:
 
 def dedupe(postings: list[dict]) -> list[dict]:
     def rank(p):  # ATS-flöden har bäst länkar och fält, sedan så kompletta annonser som möjligt
+        # sist: bland systerbolag med samma annons vinner huvudbolaget (Atea Sverige AB före
+        # Atea Logistics AB), dvs. det vars namn utan AB/Sverige bara är varumärket
+        b = brand_of(p["company"])
         return (p.get("source") not in ats.ADAPTERS,
-                -sum(bool(p.get(k)) for k in ("published", "deadline", "location")))
+                -sum(bool(p.get(k)) for k in ("published", "deadline", "location")),
+                not (b and norm_name(p["company"]) == b))
     postings = sorted(postings, key=rank)
     out, by_url, by_title, by_brand, by_path = [], set(), {}, {}, {}
 
