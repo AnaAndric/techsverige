@@ -53,6 +53,13 @@ a{color:inherit}
 .logo{display:block;width:129px;height:18px}
 .top-meta{font-size:13px;color:var(--ts-warmgray);text-align:right}
 .top-meta strong{color:#fff;font-weight:600}
+.top-right{display:flex;align-items:center;gap:16px}
+.top-meta strong{white-space:nowrap}
+@media (max-width:480px){.top-right{gap:10px}.top-meta{font-size:12px}}
+.lang{display:inline-flex;border:1px solid #5f5a4e;border-radius:999px;padding:2px}
+.lang button{appearance:none;border:0;background:none;color:var(--ts-warmgray);font:600 12px/1 var(--font);letter-spacing:.04em;padding:6px 11px;border-radius:999px;cursor:pointer}
+.lang button:hover{color:#fff}
+.lang button[aria-pressed="true"]{background:var(--ts-green);color:var(--ts-ink)}
 
 .hero{background:var(--ts-ink);color:#fff;padding:28px 0 56px;position:relative;overflow:hidden}
 .hero h1{font-size:clamp(28px,4vw,44px);line-height:1.08;letter-spacing:-.03em;margin:0 0 12px;max-width:760px;font-weight:700}
@@ -126,6 +133,28 @@ tbody tr:last-child td{border-bottom:0}
 .open{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:13.5px;color:var(--ts-ink);background:var(--ts-green);padding:6px 12px;border-radius:999px;text-decoration:none;white-space:nowrap;transition:background .15s,color .15s}
 .open:hover{background:var(--ts-ink);color:var(--ts-green)}
 
+/* ---------- Utbildningsvägar ---------- */
+.paths{margin-top:24px;padding:24px 20px 20px}
+.paths h2{font-size:22px;letter-spacing:-.02em;margin:0 0 4px;font-weight:700}
+.paths>p{margin:0 0 18px;color:var(--ts-muted);max-width:640px}
+.path-head,.path{display:grid;grid-template-columns:minmax(200px,1.2fr) 24px minmax(200px,1.4fr) 24px minmax(160px,1fr);gap:0 12px;align-items:center}
+.path-head{font-size:12px;font-weight:600;color:var(--ts-muted);text-transform:uppercase;letter-spacing:.04em;padding:0 0 8px}
+.path{padding:14px 0;border-top:1px solid var(--ts-line)}
+.path-edu b{display:block;font-weight:600}
+.path-edu span{font-size:13px;color:var(--ts-muted)}
+.path-arr{color:var(--ts-darkgray);text-align:center;font-size:18px}
+.path-tags{display:flex;flex-wrap:wrap;gap:6px}
+.path-tags a.badge{text-decoration:none}
+.path-tags a.badge:hover{box-shadow:inset 0 0 0 1px var(--ts-ink)}
+.path-head :nth-child(2),.path-head :nth-child(4){visibility:hidden}
+@media (max-width:900px){
+  .paths{padding:20px 16px 16px}
+  .path-head{display:none}
+  .path{grid-template-columns:1fr;gap:8px}
+  .path-arr{display:none}
+  .path-tags::before{content:attr(data-label);width:100%;font-size:11px;font-weight:600;color:var(--ts-muted);text-transform:uppercase;letter-spacing:.04em}
+}
+
 .empty{padding:56px 20px;text-align:center;color:var(--ts-muted)}
 .empty b{display:block;color:var(--ts-ink);font-size:17px;margin-bottom:6px}
 
@@ -184,7 +213,13 @@ footer .brand{color:#fff}
         <defs><clipPath id="ts-logo-clip"><rect width="128.889" height="17.3333" fill="white" transform="translate(0 0.333252)"/></clipPath></defs>
       </svg>
     </a>
-    <div class="top-meta"><span class="long">Senast uppdaterad </span><strong id="updated">–</strong></div>
+    <div class="top-right">
+      <div class="top-meta"><span class="long" data-i18n="updated">Senast uppdaterad</span> <strong id="updated">–</strong></div>
+      <div class="lang" id="lang" role="group" aria-label="Språk / Language">
+        <button type="button" data-lang="sv" lang="sv" aria-pressed="true" title="Svenska">SV</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false" title="English">EN</button>
+      </div>
+    </div>
   </div>
 </header>
 
@@ -195,72 +230,125 @@ footer .brand{color:#fff}
     <i class="o"></i><i class="r"></i><i></i><i class="w"></i><i class="o"></i>
   </div>
   <div class="wrap">
-    <h1>Trainee&shy;program, juniora jobb och examens&shy;arbete hos våra medlemmar</h1>
-    <p>Här samlar vi juniora tjänster, praktikplatser, examensarbeten och traineeprogram hos TechSveriges medlemsföretag. Annonserna hämtas från företagens egna webbplatser och listan uppdateras varje vecka.</p>
+    <h1 data-i18n-html="h1">Trainee&shy;program, juniora jobb och examens&shy;arbete hos våra medlemmar</h1>
+    <p data-i18n="lead">Här samlar vi juniora tjänster, praktikplatser, examensarbeten och traineeprogram hos TechSveriges medlemsföretag. Annonserna hämtas från företagens egna webbplatser och listan uppdateras varje vecka.</p>
     <div class="stats" id="stats" aria-live="polite"></div>
   </div>
 </section>
 
 <main class="wrap">
   <div class="panel">
-    <div class="demo" id="demo" hidden>Exempeldata – kör skriptet för att hämta riktiga annonser.</div>
+    <div class="demo" id="demo" hidden data-i18n="demo">Exempeldata – kör skriptet för att hämta riktiga annonser.</div>
 
     <div class="filters">
-      <div class="chips" id="chips" role="group" aria-label="Filtrera på typ av tjänst"></div>
+      <div class="chips" id="chips" role="group" aria-label="Filtrera på typ av tjänst" data-i18n-aria="chipsLabel"></div>
       <div class="controls">
         <div class="field">
-          <label for="q">Sök</label>
-          <input class="input" id="q" type="search" placeholder="Roll, företag eller ort" autocomplete="off">
+          <label for="q" data-i18n="search">Sök</label>
+          <input class="input" id="q" type="search" placeholder="Roll, företag eller ort" data-i18n-ph="searchPh" autocomplete="off">
         </div>
         <div class="field">
-          <label for="place">Plats</label>
-          <select class="select" id="place"><option value="">Alla orter</option></select>
+          <label for="place" data-i18n="place">Plats</label>
+          <select class="select" id="place"><option value="" data-i18n="allPlaces">Alla orter</option></select>
         </div>
         <div class="field">
-          <label for="due">Sista ansökan</label>
+          <label for="due" data-i18n="due">Sista ansökan</label>
           <select class="select" id="due">
-            <option value="">När som helst</option>
-            <option value="7">Inom 7 dagar</option>
-            <option value="30">Inom 30 dagar</option>
-            <option value="open">Löpande / ej angivet</option>
+            <option value="" data-i18n="dueAny">När som helst</option>
+            <option value="7" data-i18n="due7">Inom 7 dagar</option>
+            <option value="30" data-i18n="due30">Inom 30 dagar</option>
+            <option value="open" data-i18n="dueOpen">Löpande / ej angivet</option>
           </select>
         </div>
         <div class="field">
-          <label for="sort">Sortera</label>
+          <label for="sort" data-i18n="sort">Sortera</label>
           <select class="select" id="sort">
-            <option value="published:desc">Senast publicerad</option>
-            <option value="deadline:asc">Sista ansökan först</option>
-            <option value="company:asc">Företag A–Ö</option>
-            <option value="title:asc">Roll A–Ö</option>
+            <option value="published:desc" data-i18n="sortPub">Senast publicerad</option>
+            <option value="deadline:asc" data-i18n="sortDue">Sista ansökan först</option>
+            <option value="company:asc" data-i18n="sortCompany">Företag A–Ö</option>
+            <option value="title:asc" data-i18n="sortTitle">Roll A–Ö</option>
           </select>
         </div>
-        <label class="toggle"><input type="checkbox" id="onlyNew"> Bara nya</label>
+        <label class="toggle"><input type="checkbox" id="onlyNew"> <span data-i18n="onlyNew">Bara nya</span></label>
       </div>
     </div>
 
     <div class="resultbar">
-      <div><span id="count" aria-live="polite"></span> <button class="linkbtn" id="reset" hidden>Rensa filter</button></div>
+      <div><span id="count" aria-live="polite"></span> <button class="linkbtn" id="reset" hidden data-i18n="reset">Rensa filter</button></div>
     </div>
 
     <div class="tablewrap">
       <table>
-        <caption class="sr-only">Juniora tjänster hos TechSveriges medlemsföretag</caption>
+        <caption class="sr-only" data-i18n="caption">Juniora tjänster hos TechSveriges medlemsföretag</caption>
         <thead>
           <tr>
-            <th data-key="type"><button type="button">Typ <span class="arr">▲▼</span></button></th>
-            <th data-key="title"><button type="button">Roll <span class="arr">▲▼</span></button></th>
-            <th data-key="company"><button type="button">Företag <span class="arr">▲▼</span></button></th>
-            <th data-key="location"><button type="button">Plats <span class="arr">▲▼</span></button></th>
-            <th data-key="published"><button type="button">Publicerad <span class="arr">▲▼</span></button></th>
-            <th data-key="deadline"><button type="button">Sista ansökan <span class="arr">▲▼</span></button></th>
-            <th class="nosort"><span class="sr-only">Länk till annons</span></th>
+            <th data-key="type"><button type="button"><span data-i18n="thType">Typ</span> <span class="arr">▲▼</span></button></th>
+            <th data-key="title"><button type="button"><span data-i18n="thTitle">Roll</span> <span class="arr">▲▼</span></button></th>
+            <th data-key="company"><button type="button"><span data-i18n="thCompany">Företag</span> <span class="arr">▲▼</span></button></th>
+            <th data-key="location"><button type="button"><span data-i18n="place">Plats</span> <span class="arr">▲▼</span></button></th>
+            <th data-key="published"><button type="button"><span data-i18n="thPub">Publicerad</span> <span class="arr">▲▼</span></button></th>
+            <th data-key="deadline"><button type="button"><span data-i18n="due">Sista ansökan</span> <span class="arr">▲▼</span></button></th>
+            <th class="nosort"><span class="sr-only" data-i18n="thLink">Länk till annons</span></th>
           </tr>
         </thead>
         <tbody id="rows"></tbody>
       </table>
-      <div class="empty" id="empty" hidden><b>Inga annonser matchar</b>Prova att ta bort ett filter eller söka på något annat.</div>
+      <div class="empty" id="empty" hidden><b data-i18n="emptyT">Inga annonser matchar</b><span data-i18n="emptyB">Prova att ta bort ett filter eller söka på något annat.</span></div>
     </div>
   </div>
+
+  <section class="panel paths" aria-labelledby="paths-title">
+    <h2 id="paths-title" data-i18n="pathsT">Vägar in i tech</h2>
+    <p data-i18n="pathsP">Vanliga utbildningsvägar och hur de brukar leda till första jobbet. Klicka på en typ för att se annonserna.</p>
+    <div class="path-head" aria-hidden="true"><span data-i18n="pEdu">Utbildning</span><span></span><span data-i18n="pIn">Vägen in</span><span></span><span data-i18n="pFirst">Första jobbet</span></div>
+    <div class="path">
+      <div class="path-edu"><b data-i18n="p1">Gymnasium</b><span data-i18n="p1s">Teknik, el och energi, IT</span></div>
+      <span class="path-arr" aria-hidden="true">→</span>
+      <div class="path-tags" data-label="Vägen in" data-i18n-label="pIn">
+        <a class="badge" href="?typ=Praktik%2FInternship" style="--bg:#dcfe8c;--t:#1e1e1e" data-type="Praktik/Internship">Praktik/Internship</a>
+        <a class="badge" href="?typ=Studentjobb" style="--bg:#ffffff;--t:#1e1e1e;--bd:#968c78" data-type="Studentjobb">Studentjobb</a>
+      </div>
+      <span class="path-arr" aria-hidden="true">→</span>
+      <div class="path-tags" data-label="Första jobbet" data-i18n-label="pFirst">
+        <a class="badge" href="?typ=Junior" style="--bg:#dcdcbe;--t:#1e1e1e" data-type="Junior">Junior</a>
+      </div>
+    </div>
+    <div class="path">
+      <div class="path-edu"><b data-i18n="p2">Yrkeshögskola</b><span data-i18n="p2s">1–2 år med LIA-praktik</span></div>
+      <span class="path-arr" aria-hidden="true">→</span>
+      <div class="path-tags" data-label="Vägen in" data-i18n-label="pIn">
+        <a class="badge" href="?typ=Praktik%2FInternship" style="--bg:#dcfe8c;--t:#1e1e1e" data-type="Praktik/Internship">Praktik/Internship</a>
+      </div>
+      <span class="path-arr" aria-hidden="true">→</span>
+      <div class="path-tags" data-label="Första jobbet" data-i18n-label="pFirst">
+        <a class="badge" href="?typ=Junior" style="--bg:#dcdcbe;--t:#1e1e1e" data-type="Junior">Junior</a>
+      </div>
+    </div>
+    <div class="path">
+      <div class="path-edu"><b data-i18n="p3">Högskola / universitet</b><span data-i18n="p3s">Kandidat, master, civilingenjör</span></div>
+      <span class="path-arr" aria-hidden="true">→</span>
+      <div class="path-tags" data-label="Vägen in" data-i18n-label="pIn">
+        <a class="badge" href="?typ=Examensarbete" style="--bg:#d9edff;--t:#1e1e1e" data-type="Examensarbete">Examensarbete</a>
+        <a class="badge" href="?typ=Studentjobb" style="--bg:#ffffff;--t:#1e1e1e;--bd:#968c78" data-type="Studentjobb">Studentjobb</a>
+      </div>
+      <span class="path-arr" aria-hidden="true">→</span>
+      <div class="path-tags" data-label="Första jobbet" data-i18n-label="pFirst">
+        <a class="badge" href="?typ=Trainee" style="--bg:#1e1e1e;--t:#ffffff" data-type="Trainee">Trainee</a>
+        <a class="badge" href="?typ=Junior" style="--bg:#dcdcbe;--t:#1e1e1e" data-type="Junior">Junior</a>
+      </div>
+    </div>
+    <div class="path">
+      <div class="path-edu"><b data-i18n="p4">Bootcamp / omställning</b><span data-i18n="p4s">3–12 månader, för dig som byter bana</span></div>
+      <span class="path-arr" aria-hidden="true">→</span>
+      <div class="path-tags" data-label="Vägen in" data-i18n-label="pIn">
+        <a class="badge" href="?typ=Praktik%2FInternship" style="--bg:#dcfe8c;--t:#1e1e1e" data-type="Praktik/Internship">Praktik/Internship</a>
+      </div>
+      <span class="path-arr" aria-hidden="true">→</span>
+      <div class="path-tags" data-label="Första jobbet" data-i18n-label="pFirst">
+        <a class="badge" href="?typ=Junior" style="--bg:#dcdcbe;--t:#1e1e1e" data-type="Junior">Junior</a>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
@@ -291,13 +379,88 @@ footer .brand{color:#fff}
   ];
   const TYPE_STYLE = Object.fromEntries(TYPES.map(([t, c, bg, tx, bd]) => [t, { c, bg, tx, bd }]));
 
+  // ---------- Språk (svenska/engelska) ----------
+  // Sidans texter översätts; annonsernas titlar och beskrivningar visas som företagen skrev dem.
+  const I18N = {
+    sv: {
+      title: "Juniora jobb hos medlemmar – TechSverige",
+      updated: "Senast uppdaterad",
+      h1: "Trainee&shy;program, juniora jobb och examens&shy;arbete hos våra medlemmar",
+      lead: "Här samlar vi juniora tjänster, praktikplatser, examensarbeten och traineeprogram hos TechSveriges medlemsföretag. Annonserna hämtas från företagens egna webbplatser och listan uppdateras varje vecka.",
+      statOpen: "öppna annonser", statCompanies: "medlemsföretag annonserar", statNew: "nya sedan förra månaden",
+      demo: "Exempeldata – kör skriptet för att hämta riktiga annonser.",
+      chipsLabel: "Filtrera på typ av tjänst", all: "Alla",
+      search: "Sök", searchPh: "Roll, företag eller ort", place: "Plats", allPlaces: "Alla orter",
+      due: "Sista ansökan", dueAny: "När som helst", due7: "Inom 7 dagar", due30: "Inom 30 dagar", dueOpen: "Löpande / ej angivet",
+      sort: "Sortera", sortPub: "Senast publicerad", sortDue: "Sista ansökan först", sortCompany: "Företag A–Ö", sortTitle: "Roll A–Ö",
+      onlyNew: "Bara nya", reset: "Rensa filter",
+      count: (n) => `<strong>${n}</strong> annonser`, countOf: (n, t) => `Visar <strong>${n}</strong> av ${t} annonser`,
+      caption: "Juniora tjänster hos TechSveriges medlemsföretag",
+      thType: "Typ", thTitle: "Roll", thCompany: "Företag", thPub: "Publicerad", thLink: "Länk till annons",
+      emptyT: "Inga annonser matchar", emptyB: "Prova att ta bort ett filter eller söka på något annat.",
+      isNew: "NY", via: "via", notGiven: "Ej angivet", rolling: "Löpande",
+      today: "sista dagen idag", tomorrow: "i morgon", inDays: (n) => `om ${n} dagar`,
+      noDate: (d) => `Datum saknas i annonsen – hittades ${d}`,
+      ad: "Annons", openAd: (t, c) => `Öppna annonsen ${t} hos ${c} i ny flik`,
+      pathsT: "Vägar in i tech", pathsP: "Vanliga utbildningsvägar och hur de brukar leda till första jobbet. Klicka på en typ för att se annonserna.",
+      pEdu: "Utbildning", pIn: "Vägen in", pFirst: "Första jobbet",
+      p1: "Gymnasium", p1s: "Teknik, el och energi, IT", p2: "Yrkeshögskola", p2s: "1–2 år med LIA-praktik",
+      p3: "Högskola / universitet", p3s: "Kandidat, master, civilingenjör", p4: "Bootcamp / omställning", p4s: "3–12 månader, för dig som byter bana",
+      types: {},
+    },
+    en: {
+      title: "Junior jobs at our members – TechSverige",
+      updated: "Last updated",
+      h1: "Graduate programmes, junior jobs and thesis projects at our member companies",
+      lead: "Junior positions, internships, thesis projects and graduate programmes at TechSverige's member companies, all in one place. The listings come straight from the companies' own websites and the list is updated every week.",
+      statOpen: "open positions", statCompanies: "member companies hiring", statNew: "new since last month",
+      demo: "Sample data – run the script to fetch real listings.",
+      chipsLabel: "Filter by type of position", all: "All",
+      search: "Search", searchPh: "Role, company or city", place: "Location", allPlaces: "All locations",
+      due: "Apply by", dueAny: "Any time", due7: "Within 7 days", due30: "Within 30 days", dueOpen: "Rolling / not specified",
+      sort: "Sort", sortPub: "Most recent", sortDue: "Closing soonest", sortCompany: "Company A–Z", sortTitle: "Role A–Z",
+      onlyNew: "New only", reset: "Clear filters",
+      count: (n) => `<strong>${n}</strong> positions`, countOf: (n, t) => `Showing <strong>${n}</strong> of ${t} positions`,
+      caption: "Junior positions at TechSverige member companies",
+      thType: "Type", thTitle: "Role", thCompany: "Company", thPub: "Published", thLink: "Link to listing",
+      emptyT: "No positions match", emptyB: "Try removing a filter or searching for something else.",
+      isNew: "NEW", via: "via", notGiven: "Not specified", rolling: "Rolling",
+      today: "closes today", tomorrow: "tomorrow", inDays: (n) => `in ${n} days`,
+      noDate: (d) => `No date in the listing – found ${d}`,
+      ad: "View", openAd: (t, c) => `Open the listing ${t} at ${c} in a new tab`,
+      pathsT: "Ways into tech", pathsP: "Common education paths and how they usually lead to a first job. Click a type to see the listings.",
+      pEdu: "Education", pIn: "Way in", pFirst: "First job",
+      p1: "Upper secondary school", p1s: "Technology, electrical, IT", p2: "Higher vocational education (YH)", p2s: "1–2 years including work placement",
+      p3: "University", p3s: "Bachelor's, master's, engineering degree", p4: "Bootcamp / career change", p4s: "3–12 months, for career changers",
+      types: { "Praktik/Internship": "Internship", "Examensarbete": "Thesis project", "Sommarjobb": "Summer job", "Studentjobb": "Student job", "Trainee": "Graduate programme" },
+    },
+  };
+  const LANGS = Object.keys(I18N);
+  const storedLang = () => { try { return localStorage.getItem("ts-lang"); } catch { return null; } };
+  let lang = [new URLSearchParams(location.search).get("lang"), storedLang(), "sv"].find((l) => LANGS.includes(l));
+  const T = (k) => I18N[lang][k];
+  const typeName = (t) => I18N[lang].types[t] || t;
+  const locale = () => (lang === "en" ? "en-GB" : "sv-SE");
+
+  function applyStatic() {
+    document.documentElement.lang = lang;
+    document.title = T("title");
+    document.querySelectorAll("[data-i18n]").forEach((el) => (el.textContent = T(el.dataset.i18n)));
+    document.querySelectorAll("[data-i18n-html]").forEach((el) => (el.innerHTML = T(el.dataset.i18nHtml)));
+    document.querySelectorAll("[data-i18n-ph]").forEach((el) => (el.placeholder = T(el.dataset.i18nPh)));
+    document.querySelectorAll("[data-i18n-aria]").forEach((el) => el.setAttribute("aria-label", T(el.dataset.i18nAria)));
+    document.querySelectorAll("[data-i18n-label]").forEach((el) => (el.dataset.label = T(el.dataset.i18nLabel)));
+    document.querySelectorAll(".path-tags a[data-type]").forEach((el) => (el.textContent = typeName(el.dataset.type)));
+    document.querySelectorAll("#lang button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.lang === lang));
+  }
+
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const safeUrl = (u) => (/^https?:\/\//i.test(String(u || "")) ? u : "#");   // bara http(s)-länkar
   const today = new Date(); today.setHours(0, 0, 0, 0);
   const dayMs = 864e5;
   const parse = (d) => (d ? new Date(d + "T00:00:00") : null);
-  const fmt = (d) => d ? parse(d).toLocaleDateString("sv-SE", { day: "numeric", month: "short", year: parse(d).getFullYear() === today.getFullYear() ? undefined : "numeric" }) : "";
+  const fmt = (d) => d ? parse(d).toLocaleDateString(locale(), { day: "numeric", month: "short", year: parse(d).getFullYear() === today.getFullYear() ? undefined : "numeric" }) : "";
   const daysLeft = (d) => Math.round((parse(d) - today) / dayMs);
   const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
   const city = (loc) => (loc || "").split(",")[0].trim();
@@ -325,20 +488,22 @@ footer .brand{color:#fff}
     if (state.due) p.set("sista", state.due);
     if (state.onlyNew) p.set("nya", "1");
     if (state.sort !== "published:desc") p.set("sort", state.sort);
+    if (lang !== "sv") p.set("lang", lang);
     const qs = p.toString();
     history.replaceState(null, "", qs ? "?" + qs : location.pathname);
   }
 
   // ---------- Statiska delar ----------
   function renderHeader() {
-    if (META.updated) $("updated").textContent = new Date(META.updated).toLocaleDateString("sv-SE", { day: "numeric", month: "long", year: "numeric" });
+    applyStatic();
+    if (META.updated) $("updated").textContent = new Date(META.updated).toLocaleDateString(locale(), { day: "numeric", month: "long", year: "numeric" });
     $("demo").hidden = !META.demo;
     const companies = new Set(JOBS.map((j) => j.company)).size;
     const newCount = JOBS.filter(isNew).length;
     const stats = [
-      [JOBS.length, "öppna annonser"],
-      [companies, "medlemsföretag annonserar"],
-      [newCount, "nya sedan förra månaden"],
+      [JOBS.length, T("statOpen")],
+      [companies, T("statCompanies")],
+      [newCount, T("statNew")],
     ];
     $("stats").innerHTML = stats.map(([n, l]) => `<div class="stat"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("");
 
@@ -348,12 +513,13 @@ footer .brand{color:#fff}
     const present = [...TYPES.filter(([t]) => counts[t]),
       ...Object.keys(counts).filter((t) => !known.has(t)).sort((a, b) => a.localeCompare(b, "sv")).map((t) => [t, "#1e1e1e"])];
     $("chips").innerHTML =
-      `<button class="chip" type="button" data-type="" aria-pressed="${!state.types.size}">Alla <span class="n">${JOBS.length}</span></button>` +
-      present.map(([t, c]) => `<button class="chip" type="button" data-type="${esc(t)}" style="--c:${c}" aria-pressed="${state.types.has(t)}"><span class="dot"></span>${esc(t)} <span class="n">${counts[t]}</span></button>`).join("");
+      `<button class="chip" type="button" data-type="" aria-pressed="${!state.types.size}">${esc(T("all"))} <span class="n">${JOBS.length}</span></button>` +
+      present.map(([t, c]) => `<button class="chip" type="button" data-type="${esc(t)}" style="--c:${c}" aria-pressed="${state.types.has(t)}"><span class="dot"></span>${esc(typeName(t))} <span class="n">${counts[t]}</span></button>`).join("");
 
     const cities = {};
     JOBS.forEach((j) => { const c = city(j.location); if (c) cities[c] = (cities[c] || 0) + 1; });
     const sel = $("place");
+    while (sel.options.length > 1) sel.remove(1);   // byggs om vid språkbyte
     Object.entries(cities).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "sv"))
       .forEach(([c, n]) => sel.insertAdjacentHTML("beforeend", `<option value="${esc(c)}">${esc(c)} (${n})</option>`));
 
@@ -371,7 +537,7 @@ footer .brand{color:#fff}
       if (state.due === "open" && j.deadline) return false;
       if ((state.due === "7" || state.due === "30") && (!j.deadline || daysLeft(j.deadline) > +state.due)) return false;
       if (q) {   // alla ord måste finnas, i valfri ordning
-        const hay = norm(`${j.title} ${j.company} ${j.location} ${j.type} ${j.source || ""} ${j.reason || ""}`);
+        const hay = norm(`${j.title} ${j.company} ${j.location} ${j.type} ${typeName(j.type)} ${j.source || ""} ${j.reason || ""}`);
         if (!q.split(/\s+/).every((w) => hay.includes(w))) return false;
       }
       return true;
@@ -389,9 +555,9 @@ footer .brand{color:#fff}
   }
 
   function deadlineCell(d) {
-    if (!d) return `<span class="muted">Löpande</span>`;
+    if (!d) return `<span class="muted">${esc(T("rolling"))}</span>`;
     const left = daysLeft(d);
-    const rel = left === 0 ? "sista dagen idag" : left === 1 ? "i morgon" : `om ${left} dagar`;
+    const rel = left === 0 ? T("today") : left === 1 ? T("tomorrow") : T("inDays")(left);
     return `<span class="nowrap">${esc(fmt(d))}</span><span class="due${left <= 7 ? " soon" : ""}">${esc(rel)}</span>`;
   }
 
@@ -402,24 +568,22 @@ footer .brand{color:#fff}
       const st = ts(j.type);
       const pub = j.published
         ? `<span class="nowrap">${esc(fmt(j.published))}</span>`
-        : `<span class="muted" title="Datum saknas i annonsen – hittades ${esc(fmt(j.first_seen))}">–</span>`;
+        : `<span class="muted" title="${esc(T("noDate")(fmt(j.first_seen)))}">–</span>`;
       return `<tr>
-        <td class="c-type"><span class="badge" style="--c:${st.c};--bg:${st.bg};--t:${st.tx}${st.bd ? ";--bd:" + st.bd : ""}">${esc(j.type)}</span></td>
+        <td class="c-type"><span class="badge" style="--c:${st.c};--bg:${st.bg};--t:${st.tx}${st.bd ? ";--bd:" + st.bd : ""}">${esc(typeName(j.type))}</span></td>
         <td class="c-role role"><a href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">${esc(j.title)}</a>${
-          isNew(j) || (j.source && j.source !== "Webbplats") ? `<span class="src">${isNew(j) ? '<span class="new">NY</span>' : ""}${j.source && j.source !== "Webbplats" ? `via ${esc(j.source)}` : ""}</span>` : ""}${
+          isNew(j) || (j.source && j.source !== "Webbplats") ? `<span class="src">${isNew(j) ? `<span class="new">${T("isNew")}</span>` : ""}${j.source && j.source !== "Webbplats" ? `${T("via")} ${esc(j.source)}` : ""}</span>` : ""}${
           j.reason ? `<span class="why">${esc(j.reason)}</span>` : ""}</td>
-        <td class="c-company company" data-label="Företag">${esc(j.company)}</td>
-        <td class="c-place" data-label="Plats">${j.location ? esc(j.location) : '<span class="muted">Ej angivet</span>'}</td>
-        <td class="c-pub" data-label="Publicerad">${pub}</td>
-        <td class="c-due" data-label="Sista ansökan">${deadlineCell(j.deadline)}</td>
-        <td class="c-link"><a class="open" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener" aria-label="Öppna annonsen ${esc(j.title)} hos ${esc(j.company)} i ny flik">Annons <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 2h6v6M10 2 3 9"/></svg></a></td>
+        <td class="c-company company" data-label="${esc(T("thCompany"))}">${esc(j.company)}</td>
+        <td class="c-place" data-label="${esc(T("place"))}">${j.location ? esc(j.location) : `<span class="muted">${esc(T("notGiven"))}</span>`}</td>
+        <td class="c-pub" data-label="${esc(T("thPub"))}">${pub}</td>
+        <td class="c-due" data-label="${esc(T("due"))}">${deadlineCell(j.deadline)}</td>
+        <td class="c-link"><a class="open" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener" aria-label="${esc(T("openAd")(j.title, j.company))}">${esc(T("ad"))} <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 2h6v6M10 2 3 9"/></svg></a></td>
       </tr>`;
     }).join("");
 
     $("empty").hidden = list.length > 0;
-    $("count").innerHTML = list.length === JOBS.length
-      ? `<strong>${JOBS.length}</strong> annonser`
-      : `Visar <strong>${list.length}</strong> av ${JOBS.length} annonser`;
+    $("count").innerHTML = list.length === JOBS.length ? T("count")(JOBS.length) : T("countOf")(list.length, JOBS.length);
     const active = state.types.size || state.q || state.place || state.due || state.onlyNew;
     $("reset").hidden = !active;
 
@@ -461,6 +625,13 @@ footer .brand{color:#fff}
   $("reset").addEventListener("click", () => {
     Object.assign(state, { q: "", place: "", due: "", onlyNew: false }); state.types.clear();
     $("q").value = ""; $("place").value = ""; $("due").value = ""; $("onlyNew").checked = false;
+    render();
+  });
+  $("lang").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-lang]"); if (!b || b.dataset.lang === lang) return;
+    lang = b.dataset.lang;
+    try { localStorage.setItem("ts-lang", lang); } catch {}
+    renderHeader();
     render();
   });
   document.addEventListener("keydown", (e) => {
