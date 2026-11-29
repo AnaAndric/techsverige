@@ -1,83 +1,433 @@
 {
  "meta": {
-  "updated": "2026-11-23T07:15+00:00",
-  "members_total": 1201,
-  "members_with_website": 940,
-  "members_with_career_page": 603,
-  "members_scraped_this_run": 1201,
-  "career_pages_unchanged": 248,
-  "companies_with_jobs": 56,
-  "jobs_total": 167,
-  "duration_min": 25.1,
+  "updated": "2026-11-29T14:16+00:00",
+  "members_total": 1204,
+  "members_with_website": 942,
+  "members_with_career_page": 548,
+  "members_scraped_this_run": 1204,
+  "career_pages_unchanged": 219,
+  "companies_with_jobs": 50,
+  "jobs_total": 132,
+  "duration_min": 21.1,
   "demo": false,
   "ats_signature": "8e8b713578f9",
   "ai": {
    "model": "claude-haiku-5-5",
-   "calls": 1833,
-   "cached": 2660,
+   "calls": 1431,
+   "cached": 2681,
    "errors": 0,
-   "input_tokens": 8740169,
-   "output_tokens": 561406,
-   "web_searches": 10,
-   "pages_rendered": 981,
-   "job_pages_unchanged": 179
+   "input_tokens": 6929082,
+   "output_tokens": 461424,
+   "web_searches": 4,
+   "pages_rendered": 935,
+   "job_pages_unchanged": 169
   }
  },
  "jobs": [
   {
-   "company": "Telenor Linx As",
-   "orgnr": "502062-0018",
+   "company": "CGI Sverige AB",
+   "orgnr": "556337-2191",
    "type": "Junior",
-   "title": "Butikssäljare till Borlänge",
-   "url": "https://www.telenor.com/career/open-positions/job-search-article.page?id=8364042",
+   "title": "Marketing and Communications Program Coordinator",
+   "url": "https://cgi.njoyn.com/corp/xweb/xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1126-2636&BRID=1353735&lang=1",
    "published": null,
    "deadline": null,
-   "location": "Borlänge",
-   "source": "Teamtailor",
-   "reason": "Entry-level butikssäljare-tjänst som bara kräver att man fyllt 18 och kan svenska, med kundkontakt som merit.",
-   "first_seen": "2026-11-23",
+   "location": "Stockholm",
+   "source": "Njoyn",
+   "reason": "Riktad till early-career professionals och nyexaminerade med cirka 1-3 års erfarenhet, vilket är en junior tjänst inom marknadsföring och kommunikation i ett techföretag.",
+   "first_seen": "2026-11-29",
    "is_new": true
   },
   {
-   "company": "Telenor Linx As",
-   "orgnr": "502062-0018",
-   "type": "Studentjobb",
-   "title": "Butikssäljare till Visby",
-   "url": "https://www.telenor.com/career/open-positions/job-search-article.page?id=8624082",
+   "company": "Sigma Industry Solutions AB",
+   "orgnr": "559165-1681",
+   "type": "Junior",
+   "title": "Junior elektronikingenjör – Kretskortskonstruktion / Hardware Development",
+   "url": "https://sigmaindustrysolutions.se/platsannons?id=profiler-position-8542",
    "published": null,
-   "deadline": null,
-   "location": "Visby",
-   "source": "Teamtailor",
-   "reason": "Tjänsten riktar sig till studenter med minst 6 månader kvar av studierna, och säljer Telenors egna tjänster och produkter i butik.",
-   "first_seen": "2026-11-23",
+   "deadline": "2027-01-01",
+   "location": "Jönköping",
+   "source": "Webbplats",
+   "reason": "Annonsen riktar sig till nyutexaminerade elektronikingenjörer och personer tidigt i karriären, och anställningen sker som konsult hos Sigma.",
+   "first_seen": "2026-11-29",
    "is_new": true
   },
   {
-   "company": "Coromatic AB",
-   "orgnr": "556578-6414",
+   "company": "Telia Towers AB",
+   "orgnr": "559196-5164",
    "type": "Junior",
-   "title": "Group Junior Quality & Sustainability Coordinator",
-   "url": "https://karriar.coromatic.se/jobs/321207-group-junior-quality-and-sustainability-coordinator",
+   "title": "Säljare till Telias butik i Örnsköldsvik",
+   "url": "https://www.teliacompany.com/en/careers/open-positions/Sljare-till-Telias-butik-i-rnskldsvik_63819-1",
    "published": null,
-   "deadline": "2026-12-06",
+   "deadline": "2026-12-10",
+   "location": "Örnsköldsvik",
+   "source": "Webbplats",
+   "reason": "Entry-level säljroll i Telias butik som kräver endast gymnasieexamen och där tidigare erfarenhet är en fördel.",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "company": "Leoware Sverige AB",
+   "orgnr": "559098-9058",
+   "type": "Junior",
+   "title": "IT-tekniker",
+   "url": "https://leowareit.com/jobs/it-tekniker/",
+   "published": null,
+   "deadline": null,
    "location": "Stockholm",
    "source": "Webbplats",
-   "reason": "Juniorroll med önskemål om cirka 1–3 års erfarenhet inom kvalitet, hållbarhet och ISO-arbete hos Coromatic AB.",
-   "first_seen": "2026-11-23",
+   "reason": "Tre juniora 1st line-tekniker i början av sin IT-karriär, med krav på avslutad utbildning men ingen erfarenhetskrav angivet utöver IT-support.",
+   "first_seen": "2026-11-29",
    "is_new": true
   },
   {
-   "company": "Telia Finance AB",
-   "orgnr": "556404-6661",
+   "company": "Nexer Insight AB",
+   "orgnr": "559217-9070",
    "type": "Junior",
-   "title": "Säljare till Telias butik i Borås",
-   "url": "https://www.teliacompany.com/en/careers/open-positions/Sljare-till-Telias-butik-i-Bors-_63735-2",
+   "title": "Ekonomiassistent till Finance – för dig som vill lära dig mer",
+   "url": "https://nexergroup.com/sv/karriar/lediga-jobb/8795452/",
    "published": null,
-   "deadline": "2026-12-02",
-   "location": "Borås",
+   "deadline": null,
+   "location": "Stockholm",
    "source": "Webbplats",
-   "reason": "Entry-level säljroll i Telias butik som kräver endast gymnasieexamen och där tidigare erfarenhet bara är en fördel.",
-   "first_seen": "2026-11-23",
+   "reason": "Rollen riktar sig till den som kan vara på sitt första jobb efter ekonomiutbildning eller har begränsad erfarenhet, och ingen längre erfarenhet krävs.",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "company": "Accenture Solutions AB",
+   "orgnr": "556593-0269",
+   "type": "Trainee",
+   "title": "Accenture Female Mentorship Programme 2027",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Accenture-Female-Mentorship-Programme-2027_R00375202",
+   "published": "2026-11-27",
+   "deadline": "2027-01-07",
+   "location": "Stockholm",
+   "source": "Workday",
+   "reason": "Mentorskapsprogram för studenter som läser master med examen 2028 inom IT, ekonomi eller management.",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "company": "Videnca AB",
+   "orgnr": "556539-6081",
+   "type": "Junior",
+   "title": "Security Operation Analyst",
+   "url": "https://karriar.videnca.se/jobs/8808095-security-operation-analyst",
+   "published": "2026-11-27",
+   "deadline": null,
+   "location": "Stockholm",
+   "source": "Teamtailor",
+   "reason": "Rollen kräver grundläggande kunskaper och utbildning inom IT-säkerhet utan krav på flera års erfarenhet, vilket gör den till en ingångsroll.",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "company": "Advania Sverige AB",
+   "orgnr": "556214-9996",
+   "type": "Junior",
+   "title": "Dansktalande IT-supporttekniker",
+   "url": "https://jobb.advania.se/jobs/8798744-dansktalande-it-supporttekniker",
+   "published": "2026-11-26",
+   "deadline": null,
+   "location": "Stockholm",
+   "source": "Teamtailor",
+   "reason": "Rollen riktar sig till personer med IT-intresse och utbildning eller begränsad erfarenhet, med introduktion och successiv utveckling.",
+   "first_seen": "2026-10-13",
+   "is_new": false
+  },
+  {
+   "company": "Ericsson AB",
+   "orgnr": "556056-6258",
+   "type": "Junior",
+   "title": "Entry level: Verification Developer",
+   "url": "https://jobs.ericsson.com/careers/job/563121777212620?domain=ericsson.com",
+   "published": "2026-11-26",
+   "deadline": null,
+   "location": "Stockholm",
+   "source": "Eightfold",
+   "reason": "Rollen riktar sig till nyexaminerade med kandidat- eller masterexamen i elektroteknik.",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "company": "Ericsson AB",
+   "orgnr": "556056-6258",
+   "type": "Junior",
+   "title": "Software Developer",
+   "url": "https://jobs.ericsson.com/careers/job/563121777619253?domain=ericsson.com",
+   "published": "2026-11-26",
+   "deadline": null,
+   "location": "Stockholm",
+   "source": "Eightfold",
+   "reason": "Tjänsten riktar sig till nyexaminerade eller personer med några års erfarenhet och betonar att bygga en grund för karriären.",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "company": "Ericsson AB",
+   "orgnr": "556056-6258",
+   "type": "Junior",
+   "title": "Software Developer",
+   "url": "https://jobs.ericsson.com/careers/job/563121777330079?domain=ericsson.com",
+   "published": "2026-11-26",
+   "deadline": null,
+   "location": "Linköping",
+   "source": "Eightfold",
+   "reason": "Öppen för dem som är i början av karriären och kräver endast M.Sc eller B.Sc-utbildning i datavetenskap.",
+   "first_seen": "2026-11-15",
+   "is_new": false
+  },
+  {
+   "company": "Data Ductus Holding AB",
+   "orgnr": "556615-3762",
+   "type": "Junior",
+   "title": "Junior Javautvecklare",
+   "url": "https://jobs.ductus.global/jobs/8801574-junior-javautvecklare",
+   "published": "2026-11-26",
+   "deadline": null,
+   "location": "Luleå",
+   "source": "Teamtailor",
+   "reason": "Rollen riktar sig till nyutexaminerade eller personer med cirka 1–2 års erfarenhet och uttryckligen i början av karriären.",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "company": "3",
+   "orgnr": "556593-4899",
+   "type": "Junior",
+   "title": "Säljare till 3Butiken Nacka Forum, timanställning",
+   "url": "https://emp.jobylon.com/jobs/400059-tre-saljare-till-3butiken-nacka-forum-timanstallning/",
+   "published": "2026-11-26",
+   "deadline": null,
+   "location": "Nacka",
+   "source": "Jobylon",
+   "reason": "Entry-level säljroll i Tres egen butik med krav på minst 18 år och inga krav på erfarenhet, och försäljning av egna telekomtjänster räknas som tech.",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "company": "Ericsson AB",
+   "orgnr": "556056-6258",
+   "type": "Junior",
+   "title": "Entry Level: DPD Developer",
+   "url": "https://jobs.ericsson.com/careers/job/563121777212615?domain=ericsson.com",
+   "published": "2026-11-25",
+   "deadline": null,
+   "location": "Stockholm",
+   "source": "Eightfold",
+   "reason": "Entry-level roll där tidigare DPD-kunskap inte krävs, med examen inom elektroteknik eller liknande som grund.",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "company": "Ericsson AB",
+   "orgnr": "556056-6258",
+   "type": "Trainee",
+   "title": "People Experience | Early Career Program",
+   "url": "https://jobs.ericsson.com/careers/job/563121777662084?domain=ericsson.com",
+   "published": "2026-11-25",
+   "deadline": null,
+   "location": "Stockholm",
+   "source": "Eightfold",
+   "reason": "Early career programme for students and new graduates; no prior experience required.",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "company": "Ericsson AB",
+   "orgnr": "556056-6258",
+   "type": "Junior",
+   "title": "Entry Level: Erlang Software Developer",
+   "url": "https://jobs.ericsson.com/careers/job/563121776836269?domain=ericsson.com",
+   "published": "2026-11-25",
+   "deadline": null,
+   "location": "Göteborg",
+   "source": "Eightfold",
+   "reason": "Uttrycklig ingångsroll för nyligen examinerade med MSc i datavetenskap.",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "company": "Accenture Solutions AB",
+   "orgnr": "556593-0269",
+   "type": "Junior",
+   "title": "Junior SAP Finance Consultant",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Junior-SAP-Finance-Consultant_R00372818",
+   "published": "2026-11-25",
+   "deadline": null,
+   "location": "Stockholm",
+   "source": "Workday",
+   "reason": "Annonsen är för en junior/entry-level-roll inom SAP-konsulting och beskriver sig själv som en early-career-tjänst, trots kravet på ”minst 2 års exponering”.",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "company": "3",
+   "orgnr": "556593-4899",
+   "type": "Junior",
+   "title": "Säljare till 3Butiken Överby, timanställning",
+   "url": "https://emp.jobylon.com/jobs/399615-tre-saljare-till-3butiken-overby-timanstallning/",
+   "published": "2026-11-25",
+   "deadline": "2026-12-09",
+   "location": "Trollhättan",
+   "source": "Jobylon",
+   "reason": "Entry-level säljtjänst i Tres egen butik utan krav på erfarenhet, vilket gör den lämpad för personer tidigt i karriären.",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "company": "Tele2 Sverige AB",
+   "orgnr": "556267-5164",
+   "type": "Junior",
+   "title": "Butikssäljare till vår nya Tele2-butik i Småland",
+   "url": "https://emp.jobylon.com/jobs/398435-tele2-butikssaljare-till-var-nya-tele2-butik-i-smaland/",
+   "published": "2026-11-25",
+   "deadline": null,
+   "location": "Småland",
+   "source": "Webbplats",
+   "reason": "Entry-level butikssäljare-roll med utbildning i introduktion, krav på gymnasieutbildning och ingen erfarenhet krävs, säljer Tele2:s egna tjänster.",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "company": "Tele2 Sverige AB",
+   "orgnr": "556267-5164",
+   "type": "Junior",
+   "title": "Butikssäljare till vår nya Tele2-butik i Norrland",
+   "url": "https://emp.jobylon.com/jobs/398438-tele2-butikssaljare-till-var-nya-tele2-butik-i-norrland/",
+   "published": "2026-11-25",
+   "deadline": null,
+   "location": "Norrland",
+   "source": "Webbplats",
+   "reason": "Entry-level butikssäljare-roll som kräver gymnasieutbildning och inga tidigare års erfarenhet, och säljer Tele2:s egna tjänster.",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "company": "Ericsson AB",
+   "orgnr": "556056-6258",
+   "type": "Junior",
+   "title": "Entry Level: Test & Systems Engineer - ISAC Over-the-Air Testing & Field Systems",
+   "url": "https://jobs.ericsson.com/careers/job/563121777619249?domain=ericsson.com",
+   "published": "2026-11-24",
+   "deadline": null,
+   "location": "Lund",
+   "source": "Eightfold",
+   "reason": "Titeln anger entry level och annonsen riktar sig till nyexaminerade ingenjörer utan krav på flera års erfarenhet.",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "company": "3",
+   "orgnr": "556593-4899",
+   "type": "Junior",
+   "title": "Säljare till 3Butiken Mall Of Scandinavia, timanställning",
+   "url": "https://emp.jobylon.com/jobs/399382-tre-saljare-till-3butiken-mall-of-scandinavia-timanstallning/",
+   "published": "2026-11-24",
+   "deadline": "2026-12-08",
+   "location": "Solna",
+   "source": "Jobylon",
+   "reason": "Entry-level säljroll i Tres egen butik utan krav på tidigare erfarenhet, med krav på minst 18 år.",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "company": "Tele2 Sverige AB",
+   "orgnr": "556267-5164",
+   "type": "Junior",
+   "title": "Butikssäljare på deltid till Tele2 i Visby",
+   "url": "https://emp.jobylon.com/jobs/399359-tele2-sweden-ab-butikssaljare-pa-deltid-till-tele2-i-visby/",
+   "published": "2026-11-24",
+   "deadline": null,
+   "location": "Visby",
+   "source": "Webbplats",
+   "reason": "Heltidsnära butiksroll för personer utan krav på erfarenhet, med gymnasieutbildning som krav och utbildning ingår, samt försäljning av Tele2:s egna produkter.",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "company": "Ericsson AB",
+   "orgnr": "556056-6258",
+   "type": "Junior",
+   "title": "Junior Baseband Software Developer",
+   "url": "https://jobs.ericsson.com/careers/job/563121777587440?domain=ericsson.com",
+   "published": "2026-11-23",
+   "deadline": null,
+   "location": "Stockholm",
+   "source": "Eightfold",
+   "reason": "Rollen riktar sig till nyutexaminerade med masterexamen och har ingen krav på år av erfarenhet, med stöd för att växa från dag ett.",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "company": "Ericsson AB",
+   "orgnr": "556056-6258",
+   "type": "Junior",
+   "title": "Junior Software Developer",
+   "url": "https://jobs.ericsson.com/careers/job/563121777619170?domain=ericsson.com",
+   "published": "2026-11-23",
+   "deadline": null,
+   "location": "Stockholm",
+   "source": "Eightfold",
+   "reason": "Riktad till nyutexaminerade och personer i början av karriären (NextGen Program), med krav på 'recent graduate or a few years of experience'.",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "company": "Ericsson AB",
+   "orgnr": "556056-6258",
+   "type": "Junior",
+   "title": "AI Lead Engineer",
+   "url": "https://jobs.ericsson.com/careers/job/563121777275133?domain=ericsson.com",
+   "published": "2026-11-23",
+   "deadline": null,
+   "location": "Linköping",
+   "source": "Eightfold",
+   "reason": "Early Career Program för nyexaminerade med upp till fem års erfarenhet, en 18-månaders trainee-satsning.",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "company": "Ericsson AB",
+   "orgnr": "556056-6258",
+   "type": "Junior",
+   "title": "AI Security Developer",
+   "url": "https://jobs.ericsson.com/careers/job/563121777571454?domain=ericsson.com",
+   "published": "2026-11-23",
+   "deadline": null,
+   "location": "Stockholm",
+   "source": "Eightfold",
+   "reason": "Rollen är uttryckligen en junior-utvecklartjänst för nyexaminerade eller personer tidigt i karriären.",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "company": "Tele2 Sverige AB",
+   "orgnr": "556267-5164",
+   "type": "Junior",
+   "title": "Butikssäljare på deltid till Tele2 i Gävle, Valbo",
+   "url": "https://emp.jobylon.com/jobs/399134-tele2-sweden-ab-butikssaljare-pa-deltid-till-tele2-i-gavle-valbo/",
+   "published": "2026-11-23",
+   "deadline": "2026-12-07",
+   "location": "Valbo",
+   "source": "Webbplats",
+   "reason": "Entry-level deltidstjänst för butikssäljare som kräver gymnasieutbildning och ingen tidigare erfarenhet, med introduktion utlovad.",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "company": "PTV Nordics AB",
+   "orgnr": "556488-6769",
+   "type": "Praktik/Internship",
+   "title": "Working Student (m/f/d) Sales Operations & AI",
+   "url": "https://jobs.deel.com/ptv-logistics/job-details/f438e930-e6b5-4c0c-8f5d-2dea12bdee36/overview",
+   "published": "2026-11-23",
+   "deadline": null,
+   "location": "Austria, Barcelona, Belgium, Birmingham, Campofilone, Courbevoie, Göteborg, Karlsruhe, Monza, Oosterzele, Perugia, Utrecht, Vienna, Warsaw, Distans",
+   "source": "Webbplats",
+   "reason": "Working student-tjänst för studenter inom Sales Operations och AI, vilket är en studentroll.",
+   "first_seen": "2026-11-29",
    "is_new": true
   },
   {
@@ -92,7 +442,7 @@
    "source": "Eightfold",
    "reason": "Early Career-program för nyexaminerade eller personer med upp till fem års erfarenhet, en roll inom Supply Strategy kopplad till teknikföretagets nätverksverksamhet.",
    "first_seen": "2026-11-23",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Iver Sverige AB",
@@ -106,7 +456,7 @@
    "source": "Teamtailor",
    "reason": "Tjänsten är en entry-level-roll i IT-support utan krav på flera års erfarenhet, och den är direkt anställning hos Iver.",
    "first_seen": "2026-11-23",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Capgemini Sverige AB",
@@ -137,48 +487,6 @@
    "is_new": false
   },
   {
-   "company": "Capgemini Sverige AB",
-   "orgnr": "556092-3053",
-   "type": "Junior",
-   "title": "Back Office Specialist",
-   "url": "https://careers.capgemini.com/job/G%C3%B6teborg-Back-Office-Specialist/1459131733/?feedId=388633&utm_source=CareerSite&tcsource=apply",
-   "published": "2026-11-20",
-   "deadline": null,
-   "location": "Göteborg, Stockholm",
-   "source": "Capgemini",
-   "reason": "Rollen kräver cirka 6–12 månaders arbetslivserfarenhet som är en fördel, vilket gör den till en ingångsroll.",
-   "first_seen": "2026-11-23",
-   "is_new": true
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Examensarbete",
-   "title": "Master Thesis: Evaluating AI-Generated Alternatives to Open-Source Dependencies",
-   "url": "https://jobs.ericsson.com/careers/job/563121777269910?domain=ericsson.com",
-   "published": "2026-11-20",
-   "deadline": null,
-   "location": "Linköping",
-   "source": "Eightfold",
-   "reason": "Examensarbete inom mjukvaruutveckling för studenter inom datavetenskap eller liknande.",
-   "first_seen": "2026-11-23",
-   "is_new": true
-  },
-  {
-   "company": "Nordlo Advance AB",
-   "orgnr": "556486-1689",
-   "type": "Junior",
-   "title": "Supporttekniker",
-   "url": "https://nordlo.varbi.com/se/what:job/jobID:993301/",
-   "published": "2026-11-20",
-   "deadline": null,
-   "location": "Stockholm, Göteborg",
-   "source": "Varbi",
-   "reason": "Supporttjänst som kräver 1-2 års erfarenhet, vilket räknas som tidig karriär.",
-   "first_seen": "2026-11-23",
-   "is_new": true
-  },
-  {
    "company": "Sogeti Sverige AB",
    "orgnr": "556631-4687",
    "type": "Junior",
@@ -190,7 +498,7 @@
    "source": "Capgemini",
    "reason": "Annonsen söker uttryckligen juniora utvecklare och kräver inga specifika års erfarenhet, men söker även seniora.",
    "first_seen": "2026-11-23",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Tele2 Sverige AB",
@@ -199,82 +507,26 @@
    "title": "Butikssäljare till Tele2 till Farsta Centrum",
    "url": "https://emp.jobylon.com/jobs/393424-tele2-butikssaljare-till-tele2-till-farsta-centrum/",
    "published": "2026-11-20",
-   "deadline": null,
+   "deadline": "2026-12-13",
    "location": "Farsta",
    "source": "Webbplats",
-   "reason": "Heltidstjänst i butik för nyanställda utan krav på tidigare erfarenhet, med introduktion och utbildning; säljer Tele2:s egna telekomtjänster.",
+   "reason": "Heltidstjänst för butikssäljare på Tele2 som kräver endast gymnasieutbildning och ingen tidigare erfarenhet, med introduktion och utbildning, och säljer företagets egna telekomtjänster.",
    "first_seen": "2026-11-23",
-   "is_new": true
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Junior",
-   "title": "Entry Level: Radio SW 5G Developer",
-   "url": "https://jobs.ericsson.com/careers/job/563121777201267?domain=ericsson.com",
-   "published": "2026-11-19",
-   "deadline": null,
-   "location": "Stockholm",
-   "source": "Eightfold",
-   "reason": "Annonsen riktar sig till personer i början av karriären med upp till 3 års erfarenhet inom C++ och 5G-radio-mjukvara.",
-   "first_seen": "2026-11-23",
-   "is_new": true
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Examensarbete",
-   "title": "Master Thesis: AI-driven Test Fault Classification",
-   "url": "https://jobs.ericsson.com/careers/job/563121777269912?domain=ericsson.com",
-   "published": "2026-11-19",
-   "deadline": null,
-   "location": "Linköping",
-   "source": "Eightfold",
-   "reason": "Examensarbete (masteruppsats) inom AI och mjukvarutestning, riktat till studenter.",
-   "first_seen": "2026-11-23",
-   "is_new": true
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Examensarbete",
-   "title": "Master Thesis: Mutation Testing using Large Language Models",
-   "url": "https://jobs.ericsson.com/careers/job/563121777269942?domain=ericsson.com",
-   "published": "2026-11-19",
-   "deadline": null,
-   "location": "Linköping",
-   "source": "Eightfold",
-   "reason": "Examensarbete för masterstudenter inom datavetenskap, vilket riktar sig till studenter.",
-   "first_seen": "2026-11-23",
-   "is_new": true
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Examensarbete",
-   "title": "Master Thesis: Energy-Aware Traffic Control in 6G",
-   "url": "https://jobs.ericsson.com/careers/job/563121777269909?domain=ericsson.com",
-   "published": "2026-11-19",
-   "deadline": null,
-   "location": "Linköping",
-   "source": "Eightfold",
-   "reason": "Examensarbete inom telekom/6G riktat till studenter, hos Ericsson AB i Linköping.",
-   "first_seen": "2026-11-23",
-   "is_new": true
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Examensarbete",
-   "title": "Master Thesis: Mapping the Unseen: Electromagnetic Effects on Measurements in Anechoic Chambers",
-   "url": "https://jobs.ericsson.com/careers/job/563121777197998?domain=ericsson.com",
-   "published": "2026-11-19",
-   "deadline": null,
-   "location": "Lund",
-   "source": "Eightfold",
-   "reason": "Examensarbete (masteruppsats) inom elektromagnetik och antennteknik hos Ericsson.",
-   "first_seen": "2026-11-08",
    "is_new": false
+  },
+  {
+   "company": "3",
+   "orgnr": "556593-4899",
+   "type": "Junior",
+   "title": "Säljare till 3Butiken Kista Galleria, timanställning",
+   "url": "https://emp.jobylon.com/jobs/398767-tre-saljare-till-3butiken-kista-galleria-timanstallning/",
+   "published": "2026-11-20",
+   "deadline": "2026-12-04",
+   "location": "Kista",
+   "source": "Jobylon",
+   "reason": "Entry-level säljroll i Tres egen butik utan krav på erfarenhet, med krav på minst 18 år och tjänsten gäller försäljning av företagets egna tjänster.",
+   "first_seen": "2026-11-29",
+   "is_new": true
   },
   {
    "company": "Tele2 Sverige AB",
@@ -286,9 +538,9 @@
    "deadline": null,
    "location": "Halmstad",
    "source": "Webbplats",
-   "reason": "Entry-level butikssäljare-roll för personer utan krav på erfarenhet, med gymnasieutbildning som krav och säljande av Tele2:s egna tjänster.",
+   "reason": "Entry-level heltidstjänst där endast gymnasieutbildning krävs och introduktion ges, hos Tele2 som telekomoperatör.",
    "first_seen": "2026-11-23",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Telia Cygate AB",
@@ -302,7 +554,7 @@
    "source": "Workday",
    "reason": "Entry-level säljroll i Telias butik som kräver endast gymnasieexamen och tidigare erfarenhet är en fördel.",
    "first_seen": "2026-11-23",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Telia Cygate AB",
@@ -316,35 +568,7 @@
    "source": "Workday",
    "reason": "Ny säljroll med gymnasieexamen som krav, tidigare säljerfarenhet är meriterande men inte nödvändig, vilket gör den till en ingångsroll.",
    "first_seen": "2026-11-23",
-   "is_new": true
-  },
-  {
-   "company": "Exobe AB",
-   "orgnr": "556769-5605",
-   "type": "Junior",
-   "title": "Junior konsult inom AI, lärande & adoption",
-   "url": "https://jobb.exobe.com/jobs/8759070-junior-konsult-inom-ai-larande-adoption",
-   "published": "2026-11-18",
-   "deadline": null,
-   "location": "Stockholm",
-   "source": "Teamtailor",
-   "reason": "Rollen riktar sig till personer i början av sin karriär och söker potential snarare than färdig expertis, med AI-fokus hos Exobe.",
-   "first_seen": "2026-11-23",
-   "is_new": true
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Examensarbete",
-   "title": "Master thesis: User protection during trimming of ceramic components",
-   "url": "https://jobs.ericsson.com/careers/job/563121777204737?domain=ericsson.com",
-   "published": "2026-11-18",
-   "deadline": null,
-   "location": "Stockholm",
-   "source": "Eightfold",
-   "reason": "Examensarbete för masterstudenter inom teknik hos Ericsson AB.",
-   "first_seen": "2026-11-23",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Ericsson AB",
@@ -358,7 +582,7 @@
    "source": "Eightfold",
    "reason": "Praktikplats för student som läser datavetenskap eller liknande, deltid vid studier.",
    "first_seen": "2026-11-23",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Ericsson AB",
@@ -372,7 +596,7 @@
    "source": "Eightfold",
    "reason": "Juniorroll med utbildningskrav inom IT och krav på grundläggande kunskaper, ingen erfarenhet av flera år angiven.",
    "first_seen": "2026-11-23",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Ericsson AB",
@@ -386,7 +610,7 @@
    "source": "Eightfold",
    "reason": "Annonsen riktar sig till nyexaminerade och personer med 0-2 års erfarenhet inom mjukvaruutveckling.",
    "first_seen": "2026-11-23",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Accenture Solutions AB",
@@ -412,9 +636,9 @@
    "deadline": "2026-12-02",
    "location": "Kungsbacka",
    "source": "Jobylon",
-   "reason": "Ingångsjobb i telekombutik utan krav på tidigare erfarenhet, med säljroll för företagets egna tjänster.",
+   "reason": "Ingångsroll i butik med krav på minst 18 år men ingen erfarenhet krävs, och rollen säljer Tres egna telekomtjänster.",
    "first_seen": "2026-11-23",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Telia Cygate AB",
@@ -428,35 +652,7 @@
    "source": "Workday",
    "reason": "Entry-level säljtjänst i Telias butik med krav på gymnasieexamen och tidigare erfarenhet som är en fördel, vilket gör den lämplig för personer tidigt i karriären.",
    "first_seen": "2026-11-23",
-   "is_new": true
-  },
-  {
-   "company": "Doktorse Nordic AB",
-   "orgnr": "559058-0089",
-   "type": "Junior",
-   "title": "Junior jurist med visst kontorsansvar till Doktor.Se",
-   "url": "https://jobs.doktor.se/jobs/8755963-junior-jurist-med-visst-kontorsansvar-till-doktor-se",
-   "published": "2026-11-17",
-   "deadline": null,
-   "location": "Stockholm",
-   "source": "Teamtailor",
-   "reason": "Rollen riktar sig till nyexaminerade jurister eller personer med några års erfarenhet och är en junior tjänst inom legal, en tech-adjacent funktion.",
-   "first_seen": "2026-11-23",
-   "is_new": true
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Examensarbete",
-   "title": "Learned Evidence Ranking for Failure Diagnosis and Automated Testbench Quality Assessment in UVM-Based ASIC Verification",
-   "url": "https://jobs.ericsson.com/careers/job/563121777283375?domain=ericsson.com",
-   "published": "2026-11-17",
-   "deadline": null,
-   "location": "Stockholm",
-   "source": "Eightfold",
-   "reason": "Examensarbete för masterstudenter inom elektronik/datavetenskap, vilket är en typisk junior-roll.",
-   "first_seen": "2026-11-23",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Ericsson AB",
@@ -468,22 +664,8 @@
    "deadline": null,
    "location": "Stockholm",
    "source": "Eightfold",
-   "reason": "Titeln är Junior och tjänsten beskrivs som för en early-career-jurist, trots att 2-3 års erfarenhet efterfrågas.",
+   "reason": "Rollen är märkt som junior och beskriver en early-career-jurist, trots att den nämner 2-3 års erfarenhet.",
    "first_seen": "2026-11-23",
-   "is_new": true
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Junior",
-   "title": "Entry level: Software Developer",
-   "url": "https://jobs.ericsson.com/careers/job/563121777201291?domain=ericsson.com",
-   "published": "2026-11-17",
-   "deadline": null,
-   "location": "Stockholm",
-   "source": "Eightfold",
-   "reason": "Söker nyexaminerade till Graduate Software Developer-roll inom C++ och 5G.",
-   "first_seen": "2026-11-15",
    "is_new": false
   },
   {
@@ -498,20 +680,20 @@
    "source": "Eightfold",
    "reason": "Annonsen riktar sig till juniora ingenjörer och nyexaminerade med 0 till 3 års erfarenhet inom kraftelektronik.",
    "first_seen": "2026-11-23",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "TelliQ",
    "orgnr": "556733-7430",
    "type": "Junior",
-   "title": "Account Executive - Infobric Workforce",
-   "url": "https://career.infobric.com/jobs/8756704-account-executive-infobric-workforce",
+   "title": "Account Executive",
+   "url": "https://career.infobric.com/jobs/8756704-account-executive",
    "published": "2026-11-17",
    "deadline": null,
    "location": "Jönköping",
    "source": "Teamtailor",
-   "reason": "Säljroll för digitala lösningar där man uttryckligen inte behöver lång erfarenhet, vilket gör den till ingångsnivå.",
-   "first_seen": "2026-11-23",
+   "reason": "Rollen säger uttryckligen att man inte behöver lång erfarenhet, vilket gör den till ett ingångsjobb inom försäljning av digitala lösningar.",
+   "first_seen": "2026-11-29",
    "is_new": true
   },
   {
@@ -519,18 +701,18 @@
    "orgnr": "556733-7430",
    "type": "Junior",
    "title": "Junior Account Executive",
-   "url": "https://career.infobric.com/jobs/8749369-junior-account-executive-infobric-workforce",
+   "url": "https://career.infobric.com/jobs/8749369-junior-account-executive",
    "published": "2026-11-16",
    "deadline": "2026-12-13",
    "location": "Göteborg",
    "source": "Teamtailor",
-   "reason": "Juniorroll inom försäljning av företagets egna SaaS-lösningar, där uttryckligen inte krävs lång erfarenhet.",
+   "reason": "Juniorroll i säljteamet för ett SaaS-bolag, där erfarenhetskravet betonas som mindre viktigt än inställning och vilja att utvecklas.",
    "first_seen": "2026-11-23",
-   "is_new": true
+   "is_new": false
   },
   {
-   "company": "Advania AB (publ)",
-   "orgnr": "556963-8991",
+   "company": "Advania Sverige AB",
+   "orgnr": "556214-9996",
    "type": "Junior",
    "title": "Application Support Technician",
    "url": "https://jobb.advania.se/jobs/8748072-application-support-technician",
@@ -540,21 +722,21 @@
    "source": "Teamtailor",
    "reason": "Rollen riktar sig till personer med grundläggande teknisk bakgrund som vill utvecklas, med upplärning under de första månaderna.",
    "first_seen": "2026-11-23",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Ericsson AB",
    "orgnr": "556056-6258",
    "type": "Examensarbete",
-   "title": "Master Thesis: Applied AI in Product Design",
+   "title": "Master Thesis Student",
    "url": "https://jobs.ericsson.com/careers/job/563121777398844?domain=ericsson.com",
    "published": "2026-11-16",
    "deadline": null,
    "location": "Stockholm",
    "source": "Eightfold",
-   "reason": "Examensarbete för masterstudent inom AI och mjukvaruutveckling hos Ericsson AB.",
+   "reason": "Examensarbete för masterstudenter inom datavetenskap/mjukvaruteknik hos Ericsson AB.",
    "first_seen": "2026-11-23",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Ericsson AB",
@@ -568,7 +750,7 @@
    "source": "Eightfold",
    "reason": "Early Career-program för nyexaminerade eller personer med upp till fem års erfarenhet, med tekniskt fokus inom telekom/mjukvara.",
    "first_seen": "2026-11-23",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "3",
@@ -582,7 +764,77 @@
    "source": "Jobylon",
    "reason": "Entry-level timanställning i säljroll i telekomoperatörens egen butik, med krav på 18 år och inga krav på erfarenhet.",
    "first_seen": "2026-11-23",
-   "is_new": true
+   "is_new": false
+  },
+  {
+   "company": "Atea Sverige AB",
+   "orgnr": "556448-0282",
+   "type": "Trainee",
+   "title": "Management Trainee på Atea – Inriktning Mjukvara & moln",
+   "url": "https://www.atea.se/karriar/ledigt-jobb/?id=3452&name=Management%2BTrainee%2Bpa%2BAtea%2B%E2%80%93%2BInriktning%2BMjukvara%2B%26%2Bmoln&type=Trainee",
+   "published": null,
+   "deadline": "2027-01-06",
+   "location": "Stockholm",
+   "source": "ReachMee",
+   "reason": "Traineeprogram för nyutexaminerade eller personer med högst två års arbetslivserfarenhet, med inriktning mot mjukvara och moln.",
+   "first_seen": "2026-11-15",
+   "is_new": false
+  },
+  {
+   "company": "Atea Sverige AB",
+   "orgnr": "556448-0282",
+   "type": "Trainee",
+   "title": "Management Trainee på Atea – Inriktning Hållbar it – Affärs- & verksamhetsutveckling",
+   "url": "https://www.atea.se/karriar/ledigt-jobb/?id=3453&name=Management%2BTrainee%2Bpa%2BAtea%2B%E2%80%93%2BInriktning%2BHallbar%2Bit%2B%E2%80%93%E2%80%AFAffars-%2B%26%2Bverksamhetsutveckling&type=Trainee",
+   "published": null,
+   "deadline": "2027-01-06",
+   "location": "Stockholm",
+   "source": "ReachMee",
+   "reason": "Traineeprogram för nyutexaminerade eller personer med högst två års arbetslivserfarenhet efter studier.",
+   "first_seen": "2026-11-15",
+   "is_new": false
+  },
+  {
+   "company": "Atea Sverige AB",
+   "orgnr": "556448-0282",
+   "type": "Trainee",
+   "title": "Management Trainee på Atea – Inriktning Försäljning & kundutveckling, Region Väst",
+   "url": "https://www.atea.se/karriar/ledigt-jobb/?id=3454&name=Management%2BTrainee%2Bpa%2BAtea%2B%E2%80%93%2BInriktning%2BForsaljning%2B%26%2Bkundutveckling%2C%2BRegion%2BVast&type=Trainee",
+   "published": null,
+   "deadline": "2027-01-06",
+   "location": "Stockholm",
+   "source": "ReachMee",
+   "reason": "Traineeprogram för nyutexaminerade eller personer med högst två års erfarenhet, med start i mitten av augusti.",
+   "first_seen": "2026-11-15",
+   "is_new": false
+  },
+  {
+   "company": "Atea Sverige AB",
+   "orgnr": "556448-0282",
+   "type": "Trainee",
+   "title": "Management Trainee på Atea – Inriktning Försäljning & kundutveckling, Region Norr",
+   "url": "https://www.atea.se/karriar/ledigt-jobb/?id=3455&name=Management%2BTrainee%2Bpa%2BAtea%2B%E2%80%93%2BInriktning%2BForsaljning%2B%26%2Bkundutveckling%2C%2BRegion%2BNorr&type=Trainee",
+   "published": null,
+   "deadline": "2027-01-06",
+   "location": "Stockholm",
+   "source": "ReachMee",
+   "reason": "Traineeprogram för nyutexaminerade eller personer med högst två års arbetslivserfarenhet, hos Atea Sverige AB själva.",
+   "first_seen": "2026-11-15",
+   "is_new": false
+  },
+  {
+   "company": "Atea Sverige AB",
+   "orgnr": "556448-0282",
+   "type": "Junior",
+   "title": "Systemkonsult inom nätverk",
+   "url": "https://www.atea.se/karriar/ledigt-jobb/?id=3403&name=Systemkonsult%2Binom%2Bnatverk&type=Country",
+   "published": null,
+   "deadline": "2026-12-15",
+   "location": "Borlänge",
+   "source": "ReachMee",
+   "reason": "Rollen riktar sig till personer i början av karriären med grundläggande nätverkskunskaper och inga krav på många års erfarenhet.",
+   "first_seen": "2026-11-15",
+   "is_new": false
   },
   {
    "company": "Aderian Stockholm AB",
@@ -599,106 +851,8 @@
    "is_new": false
   },
   {
-   "company": "Atea Sverige AB",
-   "orgnr": "556448-0282",
-   "type": "Trainee",
-   "title": "Management Trainee på Atea – Inriktning Mjukvara & moln",
-   "url": "https://www.atea.se/karriar/ledigt-jobb/?id=3452&name=Management%2BTrainee%2Bpa%2BAtea%2B%E2%80%93%2BInriktning%2BMjukvara%2B%26%2Bmoln&type=Trainee",
-   "published": null,
-   "deadline": "2027-01-06",
-   "location": "Stockholm",
-   "source": "ReachMee",
-   "reason": "Traineeprogram för nyutexaminerade eller personer med högst två års arbetslivserfarenhet inom mjukvara och moln.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
-   "company": "Atea Sverige AB",
-   "orgnr": "556448-0282",
-   "type": "Trainee",
-   "title": "Management Trainee på Atea – Inriktning Hållbar it – Affärs- & verksamhetsutveckling",
-   "url": "https://www.atea.se/karriar/ledigt-jobb/?id=3453&name=Management%2BTrainee%2Bpa%2BAtea%2B%E2%80%93%2BInriktning%2BHallbar%2Bit%2B%E2%80%93%E2%80%AFAffars-%2B%26%2Bverksamhetsutveckling&type=Trainee",
-   "published": null,
-   "deadline": "2027-01-06",
-   "location": "Stockholm",
-   "source": "ReachMee",
-   "reason": "Traineeprogram för nyutexaminerade eller personer med högst två års arbete efter studier.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
-   "company": "Atea Sverige AB",
-   "orgnr": "556448-0282",
-   "type": "Trainee",
-   "title": "Management Trainee på Atea – Inriktning Försäljning & kundutveckling, Region Väst",
-   "url": "https://www.atea.se/karriar/ledigt-jobb/?id=3454&name=Management%2BTrainee%2Bpa%2BAtea%2B%E2%80%93%2BInriktning%2BForsaljning%2B%26%2Bkundutveckling%2C%2BRegion%2BVast&type=Trainee",
-   "published": null,
-   "deadline": "2027-01-06",
-   "location": "Stockholm, Göteborg, Halmstad, Borås, Skara",
-   "source": "ReachMee",
-   "reason": "Traineeprogram för nyutexaminerade eller personer med högst två års erfarenhet, inom försäljning i IT-branschen.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
-   "company": "Atea Sverige AB",
-   "orgnr": "556448-0282",
-   "type": "Trainee",
-   "title": "Management Trainee på Atea – Inriktning Försäljning & kundutveckling, Region Norr",
-   "url": "https://www.atea.se/karriar/ledigt-jobb/?id=3455&name=Management%2BTrainee%2Bpa%2BAtea%2B%E2%80%93%2BInriktning%2BForsaljning%2B%26%2Bkundutveckling%2C%2BRegion%2BNorr&type=Trainee",
-   "published": null,
-   "deadline": "2027-01-06",
-   "location": "Stockholm",
-   "source": "ReachMee",
-   "reason": "Traineeprogram för nyutexaminerade eller personer med högst två års erfarenhet, med sälj- och kundutvecklingsinriktning inom IT.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
-   "company": "Atea Sverige AB",
-   "orgnr": "556448-0282",
-   "type": "Junior",
-   "title": "Systemkonsult inom nätverk",
-   "url": "https://www.atea.se/karriar/ledigt-jobb/?id=3403&name=Systemkonsult%2Binom%2Bnatverk&type=Country",
-   "published": null,
-   "deadline": "2026-12-15",
-   "location": "Borlänge",
-   "source": "ReachMee",
-   "reason": "Rollen riktar sig till personer i början av sin karriär inom nätverk och kräver inte många års erfarenhet.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Examensarbete",
-   "title": "Master Thesis: Integrating Quantum-Computing with Classical Compute for Telecom",
-   "url": "https://jobs.ericsson.com/careers/job/563121777223238?domain=ericsson.com",
-   "published": "2026-11-15",
-   "deadline": null,
-   "location": "Stockholm",
-   "source": "Eightfold",
-   "reason": "Examensarbete för masterstudenter inom telekom och kvantdatorer, vilket är en juniorroll.",
-   "first_seen": "2026-11-23",
-   "is_new": true
-  },
-  {
-   "company": "Capgemini Sverige AB",
-   "orgnr": "556092-3053",
-   "type": "Studentjobb",
-   "title": "Talent Acquisition Researcher",
-   "url": "https://careers.capgemini.com/job/G%C3%B6teborg-Talent-Acquisition-Researcher/1457094633/?feedId=388633&utm_source=CareerSite&tcsource=apply",
-   "published": "2026-11-13",
-   "deadline": null,
-   "location": "Göteborg",
-   "source": "Capgemini",
-   "reason": "Deltidstjänst för studenter som vill få praktisk erfarenhet av Talent Acquisition vid sidan av studierna.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
-   "company": "Evimeria EMR AB",
-   "orgnr": "556896-8001",
+   "company": "Metodika AB",
+   "orgnr": "556427-6300",
    "type": "Junior",
    "title": "SDR/Junior säljare – vårdgivare i Stockholm",
    "url": "https://careers.carasent.com/jobs/8741851-sdr-junior-saljare-vardgivare-i-stockholm",
@@ -706,49 +860,7 @@
    "deadline": null,
    "location": "Stockholm",
    "source": "Teamtailor",
-   "reason": "Inträdesroll för SDR/junior säljare med fokus på att boka möten, och sälj av koncernens egna SaaS-lösningar till vården.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Praktik/Internship",
-   "title": "Internship: Test Automation & Integration Testing (CPI Automation Portal)",
-   "url": "https://jobs.ericsson.com/careers/job/563121777415103?domain=ericsson.com",
-   "published": "2026-11-13",
-   "deadline": null,
-   "location": "Stockholm",
-   "source": "Eightfold",
-   "reason": "Praktikplats för student som studerar parallellt med arbete inom testautomation och integrationstestning.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Praktik/Internship",
-   "title": "Internship: AI & Cloud-Native Development (CPI Ecosystem)",
-   "url": "https://jobs.ericsson.com/careers/job/563121777415100?domain=ericsson.com",
-   "published": "2026-11-13",
-   "deadline": null,
-   "location": "Stockholm",
-   "source": "Eightfold",
-   "reason": "Praktikplats för student som studerar datavetenskap eller liknande, deltid vid studier.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Junior",
-   "title": "Junior Developer: Data Center Automation",
-   "url": "https://jobs.ericsson.com/careers/job/563121777519787?domain=ericsson.com",
-   "published": "2026-11-13",
-   "deadline": null,
-   "location": "Linköping",
-   "source": "Eightfold",
-   "reason": "Rollen riktar sig till en junior utvecklare som vill växa och lära sig, med krav på teknisk utbildning men inga års erfarenhet.",
+   "reason": "Inträdesroll i säljorganisationen för nyanställda utan krav på tidigare erfarenhet, med utvecklingsmöjligheter.",
    "first_seen": "2026-11-15",
    "is_new": false
   },
@@ -769,34 +881,6 @@
   {
    "company": "Ericsson AB",
    "orgnr": "556056-6258",
-   "type": "Examensarbete",
-   "title": "Master Thesis: A cross-industry framework for standardizing additive manufacturing",
-   "url": "https://jobs.ericsson.com/careers/job/563121777201288?domain=ericsson.com",
-   "published": "2026-11-12",
-   "deadline": null,
-   "location": "Stockholm",
-   "source": "Eightfold",
-   "reason": "Examensarbete inom teknik och additiv tillverkning hos Ericsson AB.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Examensarbete",
-   "title": "Master Thesis: Power-Level Optimization for Energy Saving in Testing Laboratory",
-   "url": "https://jobs.ericsson.com/careers/job/563121777228016?domain=ericsson.com",
-   "published": "2026-11-12",
-   "deadline": null,
-   "location": "Stockholm",
-   "source": "Eightfold",
-   "reason": "Examensarbete (masteruppsats) riktat till studenter i teknik, vilket gör tjänsten junior.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
    "type": "Junior",
    "title": "Digital Solutions Engineer",
    "url": "https://jobs.ericsson.com/careers/job/563121777555249?domain=ericsson.com",
@@ -811,14 +895,14 @@
   {
    "company": "Ericsson AB",
    "orgnr": "556056-6258",
-   "type": "Junior",
-   "title": "System engineer",
-   "url": "https://jobs.ericsson.com/careers/job/563121777330079?domain=ericsson.com",
-   "published": "2026-11-12",
+   "type": "Sommarjobb",
+   "title": "Summer Legal Intern - Commercial Law",
+   "url": "https://jobs.ericsson.com/careers/job/563121777556405?domain=ericsson.com",
+   "published": "2026-11-11",
    "deadline": null,
-   "location": "Linköping",
+   "location": "Stockholm",
    "source": "Eightfold",
-   "reason": "Öppen för dem som startar karriären, med krav på M.Sc eller B.Sc och ingen specificerad erfarenhetsnivå.",
+   "reason": "Sommarpraktik för juridikstudenter nära examen inom legal på ett techföretag.",
    "first_seen": "2026-11-15",
    "is_new": false
   },
@@ -833,48 +917,6 @@
    "location": "Södertälje",
    "source": "Teamtailor",
    "reason": "Tjänsten kräver cirka ett års erfarenhet, vilket räknas som ingångsnivå för en tekniker inom IT-support och hårdvara.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Trainee",
-   "title": "MCN Technical Support Strategic Driver",
-   "url": "https://jobs.ericsson.com/careers/job/563121777395396?domain=ericsson.com",
-   "published": "2026-11-11",
-   "deadline": null,
-   "location": "Stockholm",
-   "source": "Eightfold",
-   "reason": "Early Career Program för nyexaminerade och personer med upp till fem års erfarenhet, även om kraven nämner 3–5 års erfarenhet.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Trainee",
-   "title": "Strategy Manager | Early Career Program",
-   "url": "https://jobs.ericsson.com/careers/job/563121777438935?domain=ericsson.com",
-   "published": "2026-11-11",
-   "deadline": null,
-   "location": "Stockholm",
-   "source": "Eightfold",
-   "reason": "Early Career Program för nyutexaminerade och personer med upp till fem års erfarenhet; rollen är en strategiroll inom Ericsson Networks.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Sommarjobb",
-   "title": "Summer Legal Intern - Commercial Law",
-   "url": "https://jobs.ericsson.com/careers/job/563121777556405?domain=ericsson.com",
-   "published": "2026-11-11",
-   "deadline": null,
-   "location": "Stockholm",
-   "source": "Eightfold",
-   "reason": "Sommarpraktik för juridikstudenter nära examen inom legal på ett techföretag.",
    "first_seen": "2026-11-15",
    "is_new": false
   },
@@ -904,90 +946,6 @@
    "source": "Webbplats",
    "reason": "Deltidstjänst för butikssäljare som kräver gymnasieutbildning, inga tidigare erfarenheter krävs och introduktion ges, vilket gör den till ingångsroll.",
    "first_seen": "2026-11-23",
-   "is_new": true
-  },
-  {
-   "company": "3",
-   "orgnr": "556593-4899",
-   "type": "Junior",
-   "title": "Säljare till 3Butiken Frölunda, timanställning",
-   "url": "https://emp.jobylon.com/jobs/396760-tre-saljare-till-3butiken-frolunda-timanstallning/",
-   "published": "2026-11-11",
-   "deadline": "2026-11-25",
-   "location": "Västra Frölunda",
-   "source": "Jobylon",
-   "reason": "Entry-level säljroll i egen butik utan krav på erfarenhet, öppen för personer som är minst 18 år, och säljer Tres egna telekomtjänster.",
-   "first_seen": "2026-10-27",
-   "is_new": false
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Junior",
-   "title": "AI-Native CI/CD Engineer | Early Career Program",
-   "url": "https://jobs.ericsson.com/careers/job/563121777370335?domain=ericsson.com",
-   "published": "2026-11-10",
-   "deadline": null,
-   "location": "Stockholm",
-   "source": "Eightfold",
-   "reason": "Early Career-program för nyexaminerade med upp till fem års erfarenhet, roll som AI Native SW Engineer.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Junior",
-   "title": "Entry level: DevSecOps Engineer",
-   "url": "https://jobs.ericsson.com/careers/job/563121777429370?domain=ericsson.com",
-   "published": "2026-11-10",
-   "deadline": null,
-   "location": "Linköping",
-   "source": "Eightfold",
-   "reason": "Titeln anger entry level och kraven är MSc eller BSc i datavetenskap eller liknande, vilket riktar sig till nyutexaminerade.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Examensarbete",
-   "title": "Master Thesis: Adaptive Test Selection using Knowledge Bases and Code Property Graphs",
-   "url": "https://jobs.ericsson.com/careers/job/563121777429266?domain=ericsson.com",
-   "published": "2026-11-10",
-   "deadline": null,
-   "location": "Karlskrona",
-   "source": "Eightfold",
-   "reason": "Examensarbete inom mjukvarutestning hos Ericsson AB, riktat till masterstudenter.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Examensarbete",
-   "title": "Master Thesis: Reducing AI Fatigue in Developer-AI Review Interaction",
-   "url": "https://jobs.ericsson.com/careers/job/563121777429268?domain=ericsson.com",
-   "published": "2026-11-10",
-   "deadline": null,
-   "location": "Karlskrona",
-   "source": "Eightfold",
-   "reason": "Examensarbete (masteruppsats) inom AI och UX, riktat till studenter.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Junior",
-   "title": "Entry Level: 6G Baseband Software Engineer",
-   "url": "https://jobs.ericsson.com/careers/job/563121777330050?domain=ericsson.com",
-   "published": "2026-11-10",
-   "deadline": null,
-   "location": "Lund",
-   "source": "Eightfold",
-   "reason": "Rekryterar nyexaminerade ingenjörer i början av karriären till en tekniskt roll inom baseband-mjukvara.",
-   "first_seen": "2026-11-15",
    "is_new": false
   },
   {
@@ -1005,76 +963,6 @@
    "is_new": false
   },
   {
-   "company": "Tele2 Sverige AB",
-   "orgnr": "556267-5164",
-   "type": "Junior",
-   "title": "Butikssäljare till vår nya Tele2-butik i Helsingborg",
-   "url": "https://emp.jobylon.com/jobs/395333-tele2-butikssaljare-till-var-nya-tele2-butik-i-helsingborg/",
-   "published": "2026-11-10",
-   "deadline": null,
-   "location": "Helsingborg",
-   "source": "Webbplats",
-   "reason": "Entry-level butikssäljare-roll med introduktion och utbildning, utan krav på tidigare erfarenhet; säljer och servar Tele2:s egna tjänster.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Trainee",
-   "title": "Telecom Data Scientist | Early Career Program",
-   "url": "https://jobs.ericsson.com/careers/job/563121777274654?domain=ericsson.com",
-   "published": "2026-11-09",
-   "deadline": null,
-   "location": "Stockholm",
-   "source": "Eightfold",
-   "reason": "Ericsson Early Career Program för nyligen examinerade eller personer med upp till fem års erfarenhet, en traineeliknande 18-månaders satsning.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Junior",
-   "title": "SW Project Manager | Early Career Program",
-   "url": "https://jobs.ericsson.com/careers/job/563121777330071?domain=ericsson.com",
-   "published": "2026-11-09",
-   "deadline": null,
-   "location": "Stockholm",
-   "source": "Eightfold",
-   "reason": "Early Career Program för nyexaminerade eller personer med upp till fem års relevant erfarenhet, i en mjukvaruprojektledarroll inom tech.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Examensarbete",
-   "title": "Bachelor Thesis: AI-Assisted Rx Selection for 6G MIMO",
-   "url": "https://jobs.ericsson.com/careers/job/563121777508788?domain=ericsson.com",
-   "published": "2026-11-09",
-   "deadline": null,
-   "location": "Stockholm",
-   "source": "Eightfold",
-   "reason": "Examensarbete (kandidatuppsats) för studenter inom teknik eller datavetenskap, hos Ericsson AB.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
-   "company": "Ericsson AB",
-   "orgnr": "556056-6258",
-   "type": "Junior",
-   "title": "Test and Lab Transformation Driver",
-   "url": "https://jobs.ericsson.com/careers/job/563121777299096?domain=ericsson.com",
-   "published": "2026-11-09",
-   "deadline": null,
-   "location": "Göteborg",
-   "source": "Eightfold",
-   "reason": "Early Career Program för nyligen examinerade eller personer med upp till fem års erfarenhet inom ingenjörsteknik.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
    "company": "Atea Sverige AB",
    "orgnr": "556448-0282",
    "type": "Junior",
@@ -1085,20 +973,6 @@
    "location": "Växjö",
    "source": "ReachMee",
    "reason": "Ingångsroll inom kundsupport som kräver endast viss kundserviceerfarenhet och minst gymnasieexamen.",
-   "first_seen": "2026-11-08",
-   "is_new": false
-  },
-  {
-   "company": "ACM 2001 AB",
-   "orgnr": "556057-2850",
-   "type": "Junior",
-   "title": "Junior PHP-utvecklare till Omniway – Laravel",
-   "url": "https://academedia.onecruiter.com/jobs/320530-junior-php-utvecklare-till-omniway-laravel",
-   "published": null,
-   "deadline": "2026-11-28",
-   "location": "Umeå",
-   "source": "Onecruiter",
-   "reason": "Juniorroll för PHP-utvecklare med grundläggande kunskaper och handledning, anställning direkt hos Omniway (AcadeMedia EdTech).",
    "first_seen": "2026-11-08",
    "is_new": false
   },
@@ -1187,20 +1061,6 @@
    "is_new": false
   },
   {
-   "company": "Iver Sverige AB",
-   "orgnr": "556575-3042",
-   "type": "Junior",
-   "title": "Polsktalande Servicedesk tekniker",
-   "url": "https://karriar.iver.se/jobs/8670999-polsktalande-servicedesk-tekniker",
-   "published": "2026-11-05",
-   "deadline": "2026-12-31",
-   "location": "Göteborg",
-   "source": "Teamtailor",
-   "reason": "Rollen är IT supporttekniker som välkomnar personer tidigt i sin IT-karriär och där erfarenhet inte är ett krav.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
    "company": "Knightec Group Software and Cloud AB",
    "orgnr": "556403-0996",
    "type": "Examensarbete",
@@ -1218,27 +1078,13 @@
    "company": "Tele2 Sverige AB",
    "orgnr": "556267-5164",
    "type": "Junior",
-   "title": "Butikssäljare på deltid till Tele2 i Örebro, Marieberg",
-   "url": "https://emp.jobylon.com/jobs/394981-tele2-sweden-ab-butikssaljare-pa-deltid-till-tele2-i-orebro-marieberg/",
-   "published": "2026-11-04",
-   "deadline": "2026-11-24",
-   "location": "Örebro",
-   "source": "Webbplats",
-   "reason": "Entry-level butiksförsäljning hos Tele2 som kräver gymnasieutbildning och ingen tidigare erfarenhet, och säljer företagets egna telekomtjänster.",
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
-   "company": "Tele2 Sverige AB",
-   "orgnr": "556267-5164",
-   "type": "Junior",
    "title": "Butikssäljare till Tele2 i Göteborg, Kungsmässan",
    "url": "https://emp.jobylon.com/jobs/390189-tele2-butikssaljare-till-tele2-i-goteborg-kungsmassan/",
    "published": "2026-11-04",
    "deadline": null,
-   "location": "Göteborg, Kungsbacka",
+   "location": "Göteborg",
    "source": "Webbplats",
-   "reason": "Entry-level butikssäljare-roll som kräver gymnasieexamen, ingen tidigare erfarenhet krävs och utbildning ges, säljer Tele2:s egna tjänster.",
+   "reason": "Heltidstjänst för butikssäljare som kräver endast gymnasieexamen och inga års erfarenhet, med introduktion; säljer och servar Tele2:s egna telekomtjänster.",
    "first_seen": "2026-11-08",
    "is_new": false
   },
@@ -1254,7 +1100,7 @@
    "source": "Teamtailor",
    "reason": "Examensarbete för student i datavetenskap eller liknande, vilket är en juniorroll.",
    "first_seen": "2026-11-23",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Nexer Insight AB",
@@ -1268,48 +1114,6 @@
    "source": "Teamtailor",
    "reason": "Riktar sig till personer i början av karriären med kandidatexamen inom elektronik, och rollen är en konsultanställning hos Nexer Tech Talent i Nexer Group.",
    "first_seen": "2026-11-08",
-   "is_new": false
-  },
-  {
-   "company": "Nexer Insight AB",
-   "orgnr": "559217-9070",
-   "type": "Junior",
-   "title": "Data Architecture",
-   "url": "https://techtalent.nexergroup.com/jobs/8636482-data-architecture",
-   "published": "2026-10-29",
-   "deadline": null,
-   "location": "Stockholm",
-   "source": "Teamtailor",
-   "reason": "Rollen riktar sig till nyexaminerade civilingenjörer utan krav på antal års erfarenhet, och Nexer Tech Talent positionerar sig för att ge techtalanger starten på arbetslivet.",
-   "first_seen": "2026-11-08",
-   "is_new": false
-  },
-  {
-   "company": "Nexer Insight AB",
-   "orgnr": "559217-9070",
-   "type": "Junior",
-   "title": "AI Engineer",
-   "url": "https://techtalent.nexergroup.com/jobs/8636376-ai-engineer",
-   "published": "2026-10-29",
-   "deadline": null,
-   "location": "Stockholm",
-   "source": "Teamtailor",
-   "reason": "Rollen riktar sig till nyexaminerade och personer i början av karriären med civilingenjörs-, master- eller doktorsexamen.",
-   "first_seen": "2026-11-08",
-   "is_new": false
-  },
-  {
-   "company": "Miryen Nordics AB",
-   "orgnr": "559545-5030",
-   "type": "Junior",
-   "title": "Sales Development Representative",
-   "url": "https://edrmedeso.com/careers/sales-development-representative-3/",
-   "published": "2026-10-28",
-   "deadline": null,
-   "location": "Göteborg",
-   "source": "Webbplats",
-   "reason": "Ingångsnivå-tjänst som SDR utan krav på erfarenhet, och rollen säljer företagets Ansys-simuleringsprogramvara.",
-   "first_seen": "2026-11-01",
    "is_new": false
   },
   {
@@ -1397,20 +1201,6 @@
    "is_new": false
   },
   {
-   "company": "Zitac",
-   "orgnr": "556638-7139",
-   "type": "Junior",
-   "title": "ITSM/ESM-konsult inom integration & automation",
-   "url": "https://zitac.teamtailor.com/jobs/8594483-itsm-esm-konsult-inom-integration-automation",
-   "published": "2026-10-23",
-   "deadline": null,
-   "location": "Västra Frölunda, Malmö, Bromma",
-   "source": "Teamtailor",
-   "reason": "Rollen riktar sig till personer i början av sin tekniska karriär som börjar med avgränsade uppgifter under erfarna kollegor.",
-   "first_seen": "2026-10-25",
-   "is_new": false
-  },
-  {
    "company": "Knightec Group Software and Cloud AB",
    "orgnr": "556403-0996",
    "type": "Examensarbete",
@@ -1425,20 +1215,6 @@
    "is_new": false
   },
   {
-   "company": "Ants IT-support AB",
-   "orgnr": "556653-6230",
-   "type": "Junior",
-   "title": "Technology Administrator",
-   "url": "https://jobb.ants.se/jobs/8575437-technology-administrator",
-   "published": "2026-10-20",
-   "deadline": null,
-   "location": "Stockholm",
-   "source": "Teamtailor",
-   "reason": "Tjänsten riktar sig till dig i början av din IT-karriär med cirka 1–2 års erfarenhet av IT-support.",
-   "first_seen": "2026-10-27",
-   "is_new": false
-  },
-  {
    "company": "Tele2 Sverige AB",
    "orgnr": "556267-5164",
    "type": "Junior",
@@ -1448,21 +1224,7 @@
    "deadline": null,
    "location": "Uddevalla",
    "source": "Webbplats",
-   "reason": "Entry-level butikssäljare-roll hos Tele2 där gymnasieutbildning krävs och utbildning ges, och rollen säljer och servar företagets egna telekomtjänster.",
-   "first_seen": "2026-10-25",
-   "is_new": false
-  },
-  {
-   "company": "Sigma Industry West AB",
-   "orgnr": "556958-4096",
-   "type": "Examensarbete",
-   "title": "Master Thesis Opportunity: Development of a Human Body Model for FEM Simulations",
-   "url": "https://www.sigmaindustrywest.se/lediga-jobb/master-thesis-opportunity-development-of-a-human-body-model-for-fem-simulations/",
-   "published": "2026-10-18",
-   "deadline": null,
-   "location": "Göteborg",
-   "source": "Webbplats",
-   "reason": "Examensarbete för masterstudenter inom teknik, vilket riktar sig till studenter.",
+   "reason": "Entry-level butiksförsäljning hos Tele2 som kräver gymnasieexamen och inte kräver tidigare erfarenhet, med introduktion och utbildning, och säljer företagets egna telekomtjänster.",
    "first_seen": "2026-10-25",
    "is_new": false
   },
@@ -1476,7 +1238,7 @@
    "deadline": "2027-05-28",
    "location": "Eskilstuna, Kalmar, Karlskrona, Karlstad, Jönköping, Linköping, Norrköping, Nyköping, Skara, Västerås, Växjö, Örebro",
    "source": "ReachMee",
-   "reason": "Spontanansökan om LIA-praktik för studenter inom it, teknik och försäljning hos Atea Region Mitt.",
+   "reason": "Spontanansökan om LIA-plats för studenter inom it och teknik.",
    "first_seen": "2026-10-17",
    "is_new": false
   },
@@ -1504,7 +1266,7 @@
    "deadline": "2026-12-11",
    "location": "Stockholm, Göteborg",
    "source": "Webbplats",
-   "reason": "Riktar sig till nyutexaminerade med planerad examen 2027 och saknar krav på yrkeserfarenhet.",
+   "reason": "Riktar sig till nyutexaminerade med planerad examen 2027 och saknar krav på flera års erfarenhet.",
    "first_seen": "2026-10-17",
    "is_new": false
   },
@@ -1537,120 +1299,8 @@
    "is_new": false
   },
   {
-   "company": "Knightec Group Software and Cloud AB",
-   "orgnr": "556403-0996",
-   "type": "Examensarbete",
-   "title": "Thesis: Context Engineering for Autonomous Software Development: Bridging the Model Capability Gap",
-   "url": "https://career.knightecgroup.com/jobs/8546898-thesis-context-engineering-for-autonomous-software-development-bridging-the-model-capability-gap",
-   "published": "2026-10-14",
-   "deadline": "2026-11-30",
-   "location": "Sundsvall",
-   "source": "Teamtailor",
-   "reason": "Examensarbete för masterstudenter med planerad examen juni 2027, vilket gör det till en juniorroll.",
-   "first_seen": "2026-10-17",
-   "is_new": false
-  },
-  {
-   "company": "Knightec Group Software and Cloud AB",
-   "orgnr": "556403-0996",
-   "type": "Examensarbete",
-   "title": "Thesis: Design and evaluation of a voice AI agent for 24/7 structured support intake",
-   "url": "https://career.knightecgroup.com/jobs/8546843-thesis-design-and-evaluation-of-a-voice-ai-agent-for-24-7-structured-support-intake",
-   "published": "2026-10-14",
-   "deadline": "2026-11-30",
-   "location": "Sundsvall",
-   "source": "Teamtailor",
-   "reason": "Examensarbete för kandidat- eller masterstudenter inom datavetenskap/ingenjörsvetenskap.",
-   "first_seen": "2026-10-17",
-   "is_new": false
-  },
-  {
-   "company": "Knightec Group Software and Cloud AB",
-   "orgnr": "556403-0996",
-   "type": "Examensarbete",
-   "title": "Thesis: Single Prompt Application",
-   "url": "https://career.knightecgroup.com/jobs/8546793-thesis-single-prompt-application",
-   "published": "2026-10-14",
-   "deadline": "2026-11-30",
-   "location": "Sundsvall",
-   "source": "Teamtailor",
-   "reason": "Examensarbete inom mjukvaruutveckling för studenter på kandidat- eller masternivå.",
-   "first_seen": "2026-10-17",
-   "is_new": false
-  },
-  {
-   "company": "Knightec Group Software and Cloud AB",
-   "orgnr": "556403-0996",
-   "type": "Examensarbete",
-   "title": "Thesis: Hack Yourself First: Autonomous LLM Agents for Continuous Penetration Testing",
-   "url": "https://career.knightecgroup.com/jobs/8545106-thesis-hack-yourself-first-autonomous-llm-agents-for-continuous-penetration-testing",
-   "published": "2026-10-14",
-   "deadline": "2026-11-30",
-   "location": "Sundsvall",
-   "source": "Teamtailor",
-   "reason": "Examensarbete (thesis) med krav på kandidat- eller masterstudier i datavetenskap eller liknande.",
-   "first_seen": "2026-10-17",
-   "is_new": false
-  },
-  {
-   "company": "Knightec Group Software and Cloud AB",
-   "orgnr": "556403-0996",
-   "type": "Examensarbete",
-   "title": "Thesis: AI-Based Information Retrieval – A Comparison of Traditional and Modern Methods",
-   "url": "https://career.knightecgroup.com/jobs/8544554-thesis-ai-based-information-retrieval-a-comparison-of-traditional-and-modern-methods",
-   "published": "2026-10-14",
-   "deadline": "2026-11-30",
-   "location": "Sundsvall",
-   "source": "Teamtailor",
-   "reason": "Examensarbete för studenter i datavetenskap eller ingenjörsutbildning med examen juni 2027.",
-   "first_seen": "2026-10-17",
-   "is_new": false
-  },
-  {
-   "company": "Knightec Group Software and Cloud AB",
-   "orgnr": "556403-0996",
-   "type": "Examensarbete",
-   "title": "Thesis: AI-Assisted CI/CD Lifecycle: Development, Migration, and Maintenance Across Platforms",
-   "url": "https://career.knightecgroup.com/jobs/8544438-thesis-ai-assisted-ci-cd-lifecycle-development-migration-and-maintenance-across-platforms",
-   "published": "2026-10-14",
-   "deadline": "2026-11-30",
-   "location": "Sundsvall",
-   "source": "Teamtailor",
-   "reason": "Examensarbete för studenter med kandidat- eller masterexamen i datavetenskap eller liknande.",
-   "first_seen": "2026-10-17",
-   "is_new": false
-  },
-  {
-   "company": "Knightec Group Software and Cloud AB",
-   "orgnr": "556403-0996",
-   "type": "Examensarbete",
-   "title": "Thesis: Can AI Agents Replace the Tester? Comparing LLM Browser Agents and Scripted End-to-End Tests",
-   "url": "https://career.knightecgroup.com/jobs/8544339-thesis-can-ai-agents-replace-the-tester-comparing-llm-browser-agents-and-scripted-end-to-end-tests",
-   "published": "2026-10-14",
-   "deadline": "2026-11-30",
-   "location": "Sundsvall",
-   "source": "Teamtailor",
-   "reason": "Examensarbete för studenter med kandidat- eller masterexamen inom datavetenskap, med examen juni 2027.",
-   "first_seen": "2026-10-17",
-   "is_new": false
-  },
-  {
-   "company": "Knightec Group Software and Cloud AB",
-   "orgnr": "556403-0996",
-   "type": "Examensarbete",
-   "title": "Thesis: Agentic AI-Ops: Autonomous AI Agents for Production Infrastructure",
-   "url": "https://career.knightecgroup.com/jobs/8544204-thesis-agentic-ai-ops-autonomous-ai-agents-for-production-infrastructure",
-   "published": "2026-10-14",
-   "deadline": "2026-11-30",
-   "location": "Sundsvall",
-   "source": "Teamtailor",
-   "reason": "Examensarbete (thesis) for students graduating June 2027, within tech (AI/DevOps).",
-   "first_seen": "2026-10-17",
-   "is_new": false
-  },
-  {
-   "company": "Advania AB (publ)",
-   "orgnr": "556963-8991",
+   "company": "Advania Sverige AB",
+   "orgnr": "556214-9996",
    "type": "Junior",
    "title": "Onsite tekniker (mobil)",
    "url": "https://jobb.advania.se/jobs/8544737-onsite-tekniker-mobil",
@@ -1658,64 +1308,8 @@
    "deadline": null,
    "location": "Solna",
    "source": "Teamtailor",
-   "reason": "Rollen riktar sig till personer med grundläggande IT-förståelse och ingen krav på antal års erfarenhet, med stöd för utveckling.",
+   "reason": "Inget krav på antal års arbetslivserfarenhet och introduktionen anpassas efter erfarenhet, så rollen riktar sig till personer tidigt i karriären.",
    "first_seen": "2026-11-01",
-   "is_new": false
-  },
-  {
-   "company": "Atea Sverige AB",
-   "orgnr": "556448-0282",
-   "type": "Examensarbete",
-   "title": "Examensarbete - Från modern till autonom arbetsplats",
-   "url": "https://www.atea.se/karriar/ledigt-jobb/?id=3336&name=Examensarbete%2B-%2BFran%2Bmodern%2Btill%2Bautonom%2Barbetsplats&type=Country",
-   "published": null,
-   "deadline": "2026-11-25",
-   "location": "Eskilstuna, Kalmar, Karlskrona, Karlstad, Jönköping, Linköping, Norrköping, Nyköping, Skara, Västerås, Växjö, Örebro",
-   "source": "ReachMee",
-   "reason": "Examensarbete hos Atea med genomförande under våren 2027, riktat till studenter inom IT och liknande utbildningar.",
-   "first_seen": "2026-10-13",
-   "is_new": false
-  },
-  {
-   "company": "Atea Sverige AB",
-   "orgnr": "556448-0282",
-   "type": "Examensarbete",
-   "title": "Examensarbete - Rätt information till rätt person vid rätt tillfälle",
-   "url": "https://www.atea.se/karriar/ledigt-jobb/?id=3339&name=Examensarbete%2B-%2BRatt%2Binformation%2Btill%2Bratt%2Bperson%2Bvid%2Bratt%2Btillfalle&type=Country",
-   "published": null,
-   "deadline": "2026-11-25",
-   "location": "Eskilstuna, Kalmar, Karlskrona, Karlstad, Jönköping, Linköping, Norrköping, Nyköping, Skara, Västerås, Växjö, Örebro",
-   "source": "ReachMee",
-   "reason": "Examensarbete för studenter på högskola eller universitet inom digital arbetsplats och IT-relaterade områden.",
-   "first_seen": "2026-10-13",
-   "is_new": false
-  },
-  {
-   "company": "Atea Sverige AB",
-   "orgnr": "556448-0282",
-   "type": "Examensarbete",
-   "title": "Examensarbete - Hållbara datacenter",
-   "url": "https://www.atea.se/karriar/ledigt-jobb/?id=3340&name=Examensarbete%2B-%2BHallbara%2Bdatacenter&type=Country",
-   "published": null,
-   "deadline": "2026-11-25",
-   "location": "Eskilstuna, Kalmar, Karlskrona, Karlstad, Jönköping, Linköping, Norrköping, Nyköping, Skara, Västerås, Växjö, Örebro",
-   "source": "ReachMee",
-   "reason": "Examensarbete som riktar sig till högskolestudenter inom IT, industriell ekonomi eller statistik.",
-   "first_seen": "2026-10-13",
-   "is_new": false
-  },
-  {
-   "company": "Atea Sverige AB",
-   "orgnr": "556448-0282",
-   "type": "Examensarbete",
-   "title": "Examensarbete - Utredning av virtualisering i datacenter",
-   "url": "https://www.atea.se/karriar/ledigt-jobb/?id=3341&name=Examensarbete%2B-%2BUtredning%2Bav%2Bvirtualisering%2Bi%2Bdatacenter&type=Country",
-   "published": null,
-   "deadline": "2026-11-25",
-   "location": "Eskilstuna, Kalmar, Karlskrona, Karlstad, Jönköping, Linköping, Norrköping, Nyköping, Skara, Västerås, Växjö, Örebro",
-   "source": "ReachMee",
-   "reason": "Det är ett examensarbete riktat till studenter inom IT, vilket är en typ av junior-roll.",
-   "first_seen": "2026-10-13",
    "is_new": false
   },
   {
@@ -1770,35 +1364,7 @@
    "deadline": "2027-03-31",
    "location": "Stockholm, Göteborg",
    "source": "Webbplats",
-   "reason": "Traineeprogram för nyexaminerade med examen 2026 eller 2027 inom IT/teknik, anställd från dag ett.",
-   "first_seen": "2026-10-13",
-   "is_new": false
-  },
-  {
-   "company": "Exsitec Edge AB",
-   "orgnr": "559604-6598",
-   "type": "Studentjobb",
-   "title": "Digital Studentambassadör",
-   "url": "https://karriar.exsitec.se/jobs/797250-digital-studentambassador?teamtailor_job_id=797250",
-   "published": null,
-   "deadline": null,
-   "location": "Flera platser",
-   "source": "Webbplats",
-   "reason": "Extrajobb för studenter (år 1–5) inom IT/informatik och ekonomi, med kommunikations- och marknadsföringsfokus.",
-   "first_seen": "2026-10-13",
-   "is_new": false
-  },
-  {
-   "company": "Knowit AB",
-   "orgnr": "556391-0354",
-   "type": "Examensarbete",
-   "title": "Masteruppsats/examensarbete våren 2027 - Knowit Cybersecurity & Law",
-   "url": "https://www.knowit.se/karriar/lediga-jobb/masteruppsats-eller-examensarbete-varen-2027/",
-   "published": null,
-   "deadline": null,
-   "location": "Stockholm, Göteborg, Linköping, Karlskrona",
-   "source": "Webbplats",
-   "reason": "Examensarbete och praktik för studenter under våren 2027 inom cybersäkerhet och juridik hos Knowit-dotterbolag.",
+   "reason": "Traineeprogram för nyexaminerade med examen 2026 eller 2027, anställd från dag ett.",
    "first_seen": "2026-10-13",
    "is_new": false
   },
@@ -1812,13 +1378,27 @@
    "deadline": null,
    "location": "Sundsvall",
    "source": "Webbplats",
-   "reason": "Exjobb för studenter inom systemutveckling hos Knowit i Sundsvall.",
+   "reason": "Exjobb för studenter inom systemutveckling, vilket är en juniorroll.",
    "first_seen": "2026-10-13",
    "is_new": false
   },
   {
-   "company": "Telia Finance AB",
-   "orgnr": "556404-6661",
+   "company": "Knowit AB",
+   "orgnr": "556391-0354",
+   "type": "Examensarbete",
+   "title": "Masteruppsats/examensarbete våren 2027 - Knowit Cybersecurity & Law",
+   "url": "https://www.knowit.se/karriar/lediga-jobb/masteruppsats-eller-examensarbete-varen-2027/",
+   "published": null,
+   "deadline": null,
+   "location": "Stockholm, Göteborg, Linköping, Karlskrona",
+   "source": "Webbplats",
+   "reason": "Examensarbete och praktik för studenter inom cybersäkerhet och juridik hos Knowit Cybersecurity & Law.",
+   "first_seen": "2026-10-13",
+   "is_new": false
+  },
+  {
+   "company": "Telia Towers Sweden AB",
+   "orgnr": "559162-3342",
    "type": "Trainee",
    "title": "Executive Management Trainee 2027",
    "url": "https://www.teliacompany.com/en/careers/executive-management-trainee-program",
@@ -1826,7 +1406,7 @@
    "deadline": null,
    "location": "",
    "source": "Webbplats",
-   "reason": "Traineeprogram för framtida ledare hos Telia Sweden med anställning från start, riktad mot nyexaminerade och personer tidigt i karriären.",
+   "reason": "Traineeprogram för framtida ledare hos Telia Sweden med anställning från första dagen, riktad mot nyexaminerade och personer i början av karriären.",
    "first_seen": "2026-10-13",
    "is_new": false
   },
@@ -1842,20 +1422,6 @@
    "source": "Teamtailor",
    "reason": "Rollen är en entry-level-tjänst där man tränas från dag ett utan tidigare mekanisk erfarenhet krävd, men den kräver även viss erfarenhet av verktyg och reparationer.",
    "first_seen": "2026-11-08",
-   "is_new": false
-  },
-  {
-   "company": "3",
-   "orgnr": "556593-4899",
-   "type": "Junior",
-   "title": "Säljare till 3Butiken Skövde, timanställning",
-   "url": "https://emp.jobylon.com/jobs/389733-tre-saljare-till-3butiken-skovde-timanstallning/",
-   "published": "2026-10-12",
-   "deadline": "2026-11-30",
-   "location": "Skövde",
-   "source": "Jobylon",
-   "reason": "Entry-level timanställning i butiksförsäljning hos Tre, utan krav på tidigare erfarenhet och med minimiålder 18 år.",
-   "first_seen": "2026-10-25",
    "is_new": false
   },
   {
@@ -1887,8 +1453,8 @@
    "is_new": false
   },
   {
-   "company": "Advania AB (publ)",
-   "orgnr": "556963-8991",
+   "company": "Advania Sverige AB",
+   "orgnr": "556214-9996",
    "type": "Junior",
    "title": "Dansktalande IT-supporttekniker",
    "url": "https://jobb.advania.se/jobs/8507389-dansktalande-it-supporttekniker",
@@ -1896,7 +1462,7 @@
    "deadline": null,
    "location": "Solna",
    "source": "Teamtailor",
-   "reason": "Rollen riktar sig till personer med starkt IT-intresse och gärna begynnande erfarenhet, med stöd och introduktion, utan krav på flera års erfarenhet.",
+   "reason": "Rollen riktar sig till personer med ett starkt IT-intresse och tekniskt grundkunnande som kan komma in i yrket, utan krav på flera års erfarenhet.",
    "first_seen": "2026-10-13",
    "is_new": false
   },
@@ -1945,20 +1511,6 @@
   {
    "company": "Accenture Solutions AB",
    "orgnr": "556593-0269",
-   "type": "Praktik/Internship",
-   "title": "Accenture Spring Internship 2027",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Accenture-Spring-Internship-2027_R00358147",
-   "published": "2026-09-25",
-   "deadline": "2026-11-29",
-   "location": "Stockholm",
-   "source": "Workday",
-   "reason": "Praktikplats (Spring Internship) för studenter inom strategi, consulting och AI & Data hos Accenture Solutions AB.",
-   "first_seen": "2026-10-13",
-   "is_new": false
-  },
-  {
-   "company": "Accenture Solutions AB",
-   "orgnr": "556593-0269",
    "type": "Trainee",
    "title": "Graduate & Junior Consulting Professionals",
    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Graduate---Junior-Consulting-Professionals---Industry---Process-Consulting_R00358073",
@@ -1996,7 +1548,7 @@
    "source": "Teamtailor",
    "reason": "Riktar sig till nyexaminerade och personer i början av karriären med 0-3 års erfarenhet, och anställningen sker hos Nexer Tech Talent som konsult.",
    "first_seen": "2026-11-23",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Tendium AB",
@@ -2024,20 +1576,6 @@
    "source": "Capgemini",
    "reason": "Riktar sig till nyexaminerade med 0-3 års erfarenhet, med start hösten 2027 inom data och AI.",
    "first_seen": "2026-10-27",
-   "is_new": false
-  },
-  {
-   "company": "Addnode Group Aktiebolag (publ)",
-   "orgnr": "556291-3185",
-   "type": "Junior",
-   "title": "Junior Sales Executive",
-   "url": "https://emp.jobylon.com/jobs/368365-tribia-as-sales-executive/",
-   "published": "2026-06-25",
-   "deadline": null,
-   "location": "Stockholm",
-   "source": "Teamtailor",
-   "reason": "Juniorroll för någon med första steg i B2B-försäljning hos Tribia, ett SaaS-bolag inom Addnode Group.",
-   "first_seen": "2026-11-08",
    "is_new": false
   },
   {
@@ -2107,20 +1645,6 @@
    "location": "Göteborg",
    "source": "Teamtailor",
    "reason": "Juniorroll som installationstekniker för LAN och fiber med praktiskt lärande och ingen krävd lång erfarenhet.",
-   "first_seen": "2026-10-13",
-   "is_new": false
-  },
-  {
-   "company": "Softronic Dokumenthantering AB",
-   "orgnr": "556483-8349",
-   "type": "Praktik/Internship",
-   "title": "Praktikant inom marknadsföring",
-   "url": "https://jobb.softronic.se/jobs/7577628-praktikant-inom-marknadsforing-softronic-cm1",
-   "published": "2026-04-16",
-   "deadline": null,
-   "location": "Stockholm",
-   "source": "Teamtailor",
-   "reason": "Praktikplats inom marknadsföring för studenter som ska göra praktik/LIA, och marknadsföring inom B2B-tech räknas som tech-närliggande.",
    "first_seen": "2026-10-13",
    "is_new": false
   },
@@ -2279,20 +1803,6 @@
    "is_new": false
   },
   {
-   "company": "dizparc",
-   "orgnr": "559064-2699",
-   "type": "Praktik/Internship",
-   "title": "LIA Halmstad 2027",
-   "url": "https://jobb.dizparc.se/jobs/3519127-lia-halmstad-2027",
-   "published": "2024-01-15",
-   "deadline": null,
-   "location": "Halmstad",
-   "source": "Teamtailor",
-   "reason": "Praktik (LIA) och examensarbete för nyexaminerade studenter inom systemutveckling.",
-   "first_seen": "2026-10-13",
-   "is_new": false
-  },
-  {
    "company": "Pulsen Omsorg AB",
    "orgnr": "556120-0881",
    "type": "Junior",
@@ -2367,37 +1877,37 @@
   {
    "company": "Ericsson AB",
    "url": "https://jobs.ericsson.com/careers?domain=ericsson.com",
-   "open_total": 73,
-   "junior": 37,
+   "open_total": 51,
+   "junior": 21,
    "ats": "Eightfold"
-  },
-  {
-   "company": "Knightec Group Software and Cloud AB",
-   "url": "https://career.knightecgroup.com/",
-   "open_total": 77,
-   "junior": 10,
-   "ats": "Teamtailor"
-  },
-  {
-   "company": "Atea Logistics AB",
-   "url": "https://www.atea.com/why-work-in-atea/",
-   "open_total": 70,
-   "junior": 10,
-   "ats": "ReachMee"
   },
   {
    "company": "Tele2 Sverige AB",
    "url": "https://www.tele2.com/join-us/",
-   "open_total": 48,
-   "junior": 8,
+   "open_total": 53,
+   "junior": 10,
    "ats": ""
   },
   {
    "company": "3",
    "url": "https://www.tre.se/om-tre/karriar/lediga-jobb",
-   "open_total": 19,
-   "junior": 6,
+   "open_total": 20,
+   "junior": 8,
    "ats": "Jobylon"
+  },
+  {
+   "company": "Atea Sverige AB",
+   "url": "https://www.atea.se/karriar/",
+   "open_total": 73,
+   "junior": 7,
+   "ats": "ReachMee"
+  },
+  {
+   "company": "Accenture Solutions AB",
+   "url": "https://www.accenture.com/se-en/careers/jobsearch",
+   "open_total": 48,
+   "junior": 6,
+   "ats": "Workday"
   },
   {
    "company": "Tendium AB",
@@ -2407,29 +1917,15 @@
    "ats": "Teamtailor"
   },
   {
-   "company": "Capgemini Sverige AB",
-   "url": "https://www.capgemini.com/se-en/careers/join-capgemini/job-search/?country_code=se-en&brand=Capgemini,Sogeti,Capgemini+Invent",
-   "open_total": 164,
-   "junior": 5,
-   "ats": "Capgemini"
-  },
-  {
-   "company": "Accenture Solutions AB",
-   "url": "https://www.accenture.com/se-en/careers/jobsearch",
-   "open_total": 46,
-   "junior": 5,
-   "ats": "Workday"
+   "company": "Advania Sverige AB",
+   "url": "https://jobb.advania.se/",
+   "open_total": 37,
+   "junior": 4,
+   "ats": "Teamtailor"
   },
   {
    "company": "dizparc",
    "url": "https://dizparc.se/jobb",
-   "open_total": 20,
-   "junior": 5,
-   "ats": "Teamtailor"
-  },
-  {
-   "company": "Nexer Insight AB",
-   "url": "https://nexergroup.com/sv/karriar/lediga-jobb/",
    "open_total": 19,
    "junior": 4,
    "ats": "Teamtailor"
@@ -2437,30 +1933,30 @@
   {
    "company": "Knowit AB",
    "url": "https://www.knowit.se/karriar/lediga-jobb/",
-   "open_total": 15,
+   "open_total": 14,
    "junior": 4,
    "ats": "Teamtailor"
   },
   {
-   "company": "Advania AB (publ)",
-   "url": "https://jobb.advania.se/",
-   "open_total": 35,
+   "company": "Capgemini Sverige AB",
+   "url": "https://www.capgemini.com/se-en/careers/join-capgemini/job-search/?country_code=se-en&brand=Capgemini,Sogeti,Capgemini+Invent",
+   "open_total": 163,
+   "junior": 3,
+   "ats": "Capgemini"
+  },
+  {
+   "company": "Nexer Insight AB",
+   "url": "https://nexergroup.com/sv/karriar/lediga-jobb/",
+   "open_total": 22,
    "junior": 3,
    "ats": "Teamtailor"
   },
   {
    "company": "Telia Cygate AB",
    "url": "https://www.teliacygate.se/karriar/lediga-jobb",
-   "open_total": 15,
+   "open_total": 16,
    "junior": 3,
    "ats": "Workday"
-  },
-  {
-   "company": "Exsitec Edge AB",
-   "url": "https://www.exsitec.se/karriar/lediga-jobb",
-   "open_total": 7,
-   "junior": 3,
-   "ats": ""
   },
   {
    "company": "TelliQ",
@@ -2477,64 +1973,64 @@
    "ats": "Teamtailor"
   },
   {
-   "company": "ACM 2001 AB",
-   "url": "https://academedia.se/jobba-hos-oss/lediga-jobb/",
-   "open_total": 116,
+   "company": "CGI Sverige AB",
+   "url": "https://cgi.njoyn.com/corp/xweb/xweb.asp?CLID=21001&page=joblisting&lang=1",
+   "open_total": 322,
    "junior": 2,
-   "ats": "Jobylon"
+   "ats": "Njoyn"
   },
   {
-   "company": "Telia Finance AB",
-   "url": "https://www.teliacompany.com/en/careers/open-positions",
-   "open_total": 21,
+   "company": "Knightec Group Software and Cloud AB",
+   "url": "https://career.knightecgroup.com/",
+   "open_total": 74,
+   "junior": 2,
+   "ats": "Teamtailor"
+  },
+  {
+   "company": "Sigma Industry Solutions AB",
+   "url": "https://sigmaindustrysolutions.se/karriar",
+   "open_total": 18,
    "junior": 2,
    "ats": ""
   },
   {
+   "company": "SOPRA STERIA SWEDEN AB",
+   "url": "https://careers.soprasteria.se/jobs",
+   "open_total": 18,
+   "junior": 2,
+   "ats": "SmartRecruiters"
+  },
+  {
    "company": "Humanit X AB",
    "url": "https://career.humanit.se",
-   "open_total": 15,
+   "open_total": 17,
    "junior": 2,
    "ats": "Teamtailor"
   },
   {
    "company": "Aderian Stockholm AB",
    "url": "https://web103.reachmee.com/ext/I023/2696/main?site=7&validator=c50954ee76ac7d5e1489644ef8aa592a&lang=SE",
-   "open_total": 13,
+   "open_total": 12,
    "junior": 2,
    "ats": "ReachMee"
   },
   {
-   "company": "Addnode Group Aktiebolag (publ)",
-   "url": "https://www.addnodegroup.com/career/open-positions-at-addnode-groups-subsidiaries/",
-   "open_total": 11,
+   "company": "Data Ductus Holding AB",
+   "url": "https://jobs.ductus.global/",
+   "open_total": 10,
    "junior": 2,
    "ats": "Teamtailor"
   },
   {
-   "company": "Iver Sverige AB",
-   "url": "https://iver.com/sv/karriar",
-   "open_total": 8,
+   "company": "Exsitec Edge AB",
+   "url": "https://www.exsitec.se/karriar/lediga-jobb",
+   "open_total": 9,
    "junior": 2,
-   "ats": "Teamtailor"
-  },
-  {
-   "company": "SOPRA STERIA SWEDEN AB",
-   "url": "https://careers.soprasteria.se/jobs",
-   "open_total": 8,
-   "junior": 2,
-   "ats": "SmartRecruiters"
+   "ats": ""
   },
   {
    "company": "Axians AB",
    "url": "https://karriar.axians.se/",
-   "open_total": 7,
-   "junior": 2,
-   "ats": "Teamtailor"
-  },
-  {
-   "company": "Telenor Linx As",
-   "url": "https://www.telenor.com/career/open-positions/",
    "open_total": 7,
    "junior": 2,
    "ats": "Teamtailor"
@@ -2554,13 +2050,6 @@
    "ats": ""
   },
   {
-   "company": "CGI Sverige AB",
-   "url": "https://cgi.njoyn.com/corp/xweb/xweb.asp?CLID=21001&page=joblisting&lang=1",
-   "open_total": 314,
-   "junior": 1,
-   "ats": "Njoyn"
-  },
-  {
    "company": "Sogeti Sverige AB",
    "url": "https://www.sogeti.se/karriar/lediga-jobb/?size=11&country_code=se-en%2Cen-se%2CSE&page=1",
    "open_total": 230,
@@ -2568,39 +2057,25 @@
    "ats": "Capgemini"
   },
   {
-   "company": "Atea Sverige AB",
-   "url": "https://www.atea.se/karriar/",
-   "open_total": 65,
+   "company": "ACM 2001 AB",
+   "url": "https://academedia.se/jobba-hos-oss/lediga-jobb/",
+   "open_total": 102,
    "junior": 1,
-   "ats": "ReachMee"
-  },
-  {
-   "company": "Ants IT-support AB",
-   "url": "https://jobb.ants.se/",
-   "open_total": 47,
-   "junior": 1,
-   "ats": "Teamtailor"
-  },
-  {
-   "company": "Doktorse Nordic AB",
-   "url": "https://jobs.doktor.se/jobs",
-   "open_total": 46,
-   "junior": 1,
-   "ats": "Teamtailor"
-  },
-  {
-   "company": "Sigma Industry West AB",
-   "url": "https://www.sigmaindustrywest.se/jobbamedoss/",
-   "open_total": 22,
-   "junior": 1,
-   "ats": ""
+   "ats": "Jobylon"
   },
   {
    "company": "Voi Technology AB",
    "url": "https://careers.voi.com/",
-   "open_total": 21,
+   "open_total": 24,
    "junior": 1,
    "ats": "Teamtailor"
+  },
+  {
+   "company": "Telia Towers AB",
+   "url": "https://www.teliacompany.com/en/careers/open-positions",
+   "open_total": 21,
+   "junior": 1,
+   "ats": ""
   },
   {
    "company": "Camai Consulting AB",
@@ -2610,25 +2085,18 @@
    "ats": "Teamtailor"
   },
   {
-   "company": "Sigma Industry Solutions AB",
-   "url": "https://sigmaindustrysolutions.se/karriar",
-   "open_total": 20,
-   "junior": 1,
-   "ats": ""
-  },
-  {
-   "company": "Softronic Dokumenthantering AB",
-   "url": "https://jobb.softronic.se/",
-   "open_total": 19,
+   "company": "Addnode Group Aktiebolag (publ)",
+   "url": "https://www.addnodegroup.com/career/open-positions-at-addnode-groups-subsidiaries/",
+   "open_total": 11,
    "junior": 1,
    "ats": "Teamtailor"
   },
   {
-   "company": "Nordlo Advance AB",
-   "url": "https://nordlo.com/karriar/lediga-jobb",
-   "open_total": 16,
+   "company": "ECIT Services AB",
+   "url": "https://www.ecit.com/se/karriar/",
+   "open_total": 11,
    "junior": 1,
-   "ats": "Varbi"
+   "ats": "Teamtailor"
   },
   {
    "company": "Fellowmind Sweden AB",
@@ -2638,32 +2106,39 @@
    "ats": "Teamtailor"
   },
   {
-   "company": "Data Ductus Holding AB",
-   "url": "https://jobs.ductus.global/",
+   "company": "PTV Nordics AB",
+   "url": "https://www.ptvlogistics.com/en/about-ptv-logistics/careers",
+   "open_total": 11,
+   "junior": 1,
+   "ats": "Personio"
+  },
+  {
+   "company": "Leoware Sverige AB",
+   "url": "https://leowareit.com/job-listing/",
    "open_total": 10,
+   "junior": 1,
+   "ats": ""
+  },
+  {
+   "company": "Iver Sverige AB",
+   "url": "https://iver.com/sv/karriar",
+   "open_total": 8,
    "junior": 1,
    "ats": "Teamtailor"
   },
   {
    "company": "Pulsen Omsorg AB",
    "url": "https://karriar.pulsengroup.se/",
-   "open_total": 10,
+   "open_total": 6,
    "junior": 1,
    "ats": "Jobylon"
   },
   {
-   "company": "ECIT Services AB",
-   "url": "https://www.ecit.com/se/karriar/",
-   "open_total": 9,
-   "junior": 1,
-   "ats": "Teamtailor"
-  },
-  {
-   "company": "Coromatic AB",
-   "url": "https://karriar.coromatic.se/",
+   "company": "Visma Spiris AB",
+   "url": "https://www.spiris.se/om-oss/lediga-jobb",
    "open_total": 6,
    "junior": 1,
-   "ats": ""
+   "ats": "Teamtailor"
   },
   {
    "company": "Siemens Industry Software AB",
@@ -2673,23 +2148,16 @@
    "ats": ""
   },
   {
-   "company": "Vitec Energy AB",
-   "url": "https://www.vitec-energy.com/career/",
+   "company": "Videnca AB",
+   "url": "https://karriar.videnca.se/",
    "open_total": 5,
    "junior": 1,
    "ats": "Teamtailor"
   },
   {
-   "company": "Miryen Nordics AB",
-   "url": "https://edrmedeso.com/careers/",
+   "company": "Vitec Energy AB",
+   "url": "https://www.vitec-energy.com/career/",
    "open_total": 4,
-   "junior": 1,
-   "ats": ""
-  },
-  {
-   "company": "Foxway AB",
-   "url": "https://jobs.foxway.com/",
-   "open_total": 3,
    "junior": 1,
    "ats": "Teamtailor"
   },
@@ -2708,29 +2176,15 @@
    "ats": "Teamtailor"
   },
   {
-   "company": "Visma Spiris AB",
-   "url": "https://www.spiris.se/om-oss/lediga-jobb",
-   "open_total": 3,
-   "junior": 1,
-   "ats": "Teamtailor"
-  },
-  {
-   "company": "Evimeria EMR AB",
-   "url": "https://careers.carasent.com/",
+   "company": "Foxway AB",
+   "url": "https://jobs.foxway.com/",
    "open_total": 2,
    "junior": 1,
    "ats": "Teamtailor"
   },
   {
-   "company": "Exobe AB",
-   "url": "https://jobb.exobe.com/jobs",
-   "open_total": 2,
-   "junior": 1,
-   "ats": "Teamtailor"
-  },
-  {
-   "company": "Zitac",
-   "url": "https://zitac.teamtailor.com/jobs",
+   "company": "K3 Nordic AB",
+   "url": "https://jobb.k3nordic.com/",
    "open_total": 2,
    "junior": 1,
    "ats": "Teamtailor"
@@ -2743,8 +2197,8 @@
    "ats": "Workspace Recruit"
   },
   {
-   "company": "K3 Nordic AB",
-   "url": "https://jobb.k3nordic.com/",
+   "company": "Metodika AB",
+   "url": "https://careers.carasent.com/",
    "open_total": 1,
    "junior": 1,
    "ats": "Teamtailor"
@@ -2773,7 +2227,7 @@
   {
    "company": "TopWork Digital Sverige AB",
    "url": "https://jobb.topwork.se/jobb",
-   "open_total": 95,
+   "open_total": 102,
    "junior": 0,
    "ats": ""
   },
@@ -2785,22 +2239,22 @@
    "ats": "Teamtailor"
   },
   {
-   "company": "Sigma Industry Power and Energy AB",
-   "url": "https://sigmaindustrype.se/sv/karriar",
-   "open_total": 66,
-   "junior": 0,
-   "ats": ""
-  },
-  {
    "company": "Orientalent AB",
    "url": "https://careers.ultragroup.se/",
-   "open_total": 63,
+   "open_total": 65,
    "junior": 0,
    "ats": "Teamtailor"
   },
   {
-   "company": "IBM Svenska AB",
+   "company": "Nordcloud Hosting Sweden AB",
    "url": "https://www.ibm.com/careers",
+   "open_total": 60,
+   "junior": 0,
+   "ats": ""
+  },
+  {
+   "company": "Sigma Industry Power and Energy AB",
+   "url": "https://sigmaindustrype.se/sv/karriar",
    "open_total": 60,
    "junior": 0,
    "ats": ""
@@ -2808,7 +2262,7 @@
   {
    "company": "Capgemini Engineering Sverige AB",
    "url": "https://www.capgemini.com/se-en/careers/join-capgemini/job-search/?country_code=se-en&brand=Capgemini+Engineering",
-   "open_total": 56,
+   "open_total": 57,
    "junior": 0,
    "ats": "Capgemini"
   },
@@ -2827,78 +2281,106 @@
    "ats": "Teamtailor"
   },
   {
-   "company": "Sigma Industry Evolution AB",
-   "url": "https://sigmaindustryevolution.se/sv/karriar",
-   "open_total": 44,
-   "junior": 0,
-   "ats": ""
-  },
-  {
-   "company": "Kyndryl Svenska Aktiebolag",
-   "url": "https://www.kyndryl.com/us/en/careers",
-   "open_total": 40,
-   "junior": 0,
-   "ats": "Workday"
-  },
-  {
    "company": "IGT Sweden Interactive AB",
    "url": "https://jobs.igt.com/",
-   "open_total": 39,
+   "open_total": 50,
    "junior": 0,
    "ats": ""
   },
   {
-   "company": "Consid S5 AB",
-   "url": "https://www.consid.com/sv/karriar/lediga-tjanster/",
-   "open_total": 36,
+   "company": "Doktorse Nordic AB",
+   "url": "https://jobs.doktor.se/jobs",
+   "open_total": 46,
+   "junior": 0,
+   "ats": "Teamtailor"
+  },
+  {
+   "company": "Ants IT-support AB",
+   "url": "https://jobb.ants.se/",
+   "open_total": 43,
+   "junior": 0,
+   "ats": "Teamtailor"
+  },
+  {
+   "company": "Boomi",
+   "url": "https://boomi.com/company/careers/",
+   "open_total": 43,
+   "junior": 0,
+   "ats": "Greenhouse"
+  },
+  {
+   "company": "ADP Employer Services Sweden",
+   "url": "https://jobs.adp.com/en/?rb=ADP_COM",
+   "open_total": 41,
+   "junior": 0,
+   "ats": ""
+  },
+  {
+   "company": "Atea Logistics AB",
+   "url": "https://www.atea.com/why-work-in-atea/",
+   "open_total": 40,
+   "junior": 0,
+   "ats": "ReachMee"
+  },
+  {
+   "company": "Sigma Industry Evolution AB",
+   "url": "https://sigmaindustryevolution.se/sv/karriar",
+   "open_total": 40,
    "junior": 0,
    "ats": ""
   },
   {
    "company": "Airbus Defence and Space, Secure Land Communication",
    "url": "https://www.airbus.com/en/careers",
-   "open_total": 33,
+   "open_total": 38,
    "junior": 0,
    "ats": "Workday"
   },
   {
    "company": "Essiq AB",
    "url": "https://careers.essiq.se/",
-   "open_total": 33,
+   "open_total": 35,
+   "junior": 0,
+   "ats": "Teamtailor"
+  },
+  {
+   "company": "Truesec Detect AB",
+   "url": "https://www.truesec.com/jobs",
+   "open_total": 35,
+   "junior": 0,
+   "ats": "Teamtailor"
+  },
+  {
+   "company": "Consid S5 AB",
+   "url": "https://www.consid.com/sv/karriar/lediga-tjanster/",
+   "open_total": 34,
+   "junior": 0,
+   "ats": ""
+  },
+  {
+   "company": "XLENT Analytics Syd AB",
+   "url": "https://jobb.xlent.se/",
+   "open_total": 31,
    "junior": 0,
    "ats": "Teamtailor"
   },
   {
    "company": "Cree Sweden AB",
    "url": "https://www.wolfspeed.com/careers/",
-   "open_total": 30,
+   "open_total": 28,
    "junior": 0,
    "ats": "Workday"
   },
   {
-   "company": "Truesec Detect AB",
-   "url": "https://www.truesec.com/jobs",
-   "open_total": 30,
-   "junior": 0,
-   "ats": "Teamtailor"
-  },
-  {
-   "company": "XLENT Analytics Syd AB",
-   "url": "https://jobb.xlent.se/",
-   "open_total": 30,
-   "junior": 0,
-   "ats": "Teamtailor"
-  },
-  {
    "company": "QESTIT Utbildning AB",
    "url": "https://qestit.com/en/careers",
-   "open_total": 29,
+   "open_total": 28,
    "junior": 0,
    "ats": ""
   },
   {
-   "company": "Sagem",
-   "url": "https://careers.sagemcom.com/job/list-of-jobs.aspx?LCID=1033",
+   "company": "Kodak Nordic AB",
+   "url": "https://careers.kodak.com/?utm_source=corpsite",
    "open_total": 27,
    "junior": 0,
    "ats": ""
@@ -2911,30 +2393,9 @@
    "ats": ""
   },
   {
-   "company": "Sigma Industry Recruit AB",
-   "url": "https://www.sigma.se/career/jobs/",
-   "open_total": 26,
-   "junior": 0,
-   "ats": ""
-  },
-  {
-   "company": "Giesecke+Devrient Mobile Security Sweden AB",
-   "url": "https://www.gi-de.com/en/careers",
-   "open_total": 25,
-   "junior": 0,
-   "ats": ""
-  },
-  {
-   "company": "Kodak Nordic AB",
-   "url": "https://careers.kodak.com/?utm_source=corpsite",
-   "open_total": 25,
-   "junior": 0,
-   "ats": ""
-  },
-  {
    "company": "DXC Technology Sverige AB",
    "url": "https://careers.dxc.com/",
-   "open_total": 23,
+   "open_total": 22,
    "junior": 0,
    "ats": "Workday"
   },
@@ -2953,7 +2414,7 @@
    "ats": "Teamtailor"
   },
   {
-   "company": "Amazon EU S.à r.l., Sverige Filial",
+   "company": "Amazon Corporate Services Sweden AB",
    "url": "https://www.amazon.jobs/en/",
    "open_total": 20,
    "junior": 0,
@@ -2988,6 +2449,13 @@
    "ats": ""
   },
   {
+   "company": "Sagem",
+   "url": "https://careers.sagemcom.com/job/list-of-jobs.aspx?LCID=1033",
+   "open_total": 20,
+   "junior": 0,
+   "ats": ""
+  },
+  {
    "company": "Tieto Card Services AB",
    "url": "https://careers.tieto.com/",
    "open_total": 20,
@@ -3002,6 +2470,13 @@
    "ats": "SmartRecruiters"
   },
   {
+   "company": "Roche Diagnostics Scandinavia AB",
+   "url": "https://careers.roche.com/global/en",
+   "open_total": 19,
+   "junior": 0,
+   "ats": "Workday"
+  },
+  {
    "company": "GlobalConnect AB",
    "url": "https://globalconnect.jobylon.com/",
    "open_total": 18,
@@ -3009,46 +2484,25 @@
    "ats": "Jobylon"
   },
   {
-   "company": "Imployy AB",
-   "url": "https://imployy.com/lediga-jobb/",
-   "open_total": 18,
-   "junior": 0,
-   "ats": ""
-  },
-  {
-   "company": "Retail Logistics Excellence AB",
-   "url": "https://www.relexsolutions.com/careers/",
-   "open_total": 18,
-   "junior": 0,
-   "ats": ""
-  },
-  {
    "company": "Humanit Stockholm AB",
    "url": "https://career.humanit.se/jobs",
-   "open_total": 15,
+   "open_total": 17,
    "junior": 0,
    "ats": "Teamtailor"
   },
   {
-   "company": "Roche Diagnostics Scandinavia AB",
-   "url": "https://careers.roche.com/global/en",
-   "open_total": 15,
-   "junior": 0,
-   "ats": "Workday"
-  },
-  {
-   "company": "OneCo Networks AB",
-   "url": "https://oneco.se/en/karriar/",
-   "open_total": 14,
-   "junior": 0,
-   "ats": "HR Manager"
-  },
-  {
-   "company": "Adlede AB",
-   "url": "https://careers.atom.com/atom-com",
-   "open_total": 12,
+   "company": "Retail Logistics Excellence AB",
+   "url": "https://www.relexsolutions.com/careers/",
+   "open_total": 17,
    "junior": 0,
    "ats": ""
+  },
+  {
+   "company": "Telenor",
+   "url": "https://www.telenor.com/career/open-positions/",
+   "open_total": 16,
+   "junior": 0,
+   "ats": "Teamtailor"
   },
   {
    "company": "Hemmersbach Sweden AB",
@@ -3065,18 +2519,11 @@
    "ats": ""
   },
   {
-   "company": "Toshiba Tec Nordic AB",
-   "url": "https://www.toshiba.eu/about-toshiba-europe/careers-toshiba-europe/",
-   "open_total": 12,
-   "junior": 0,
-   "ats": ""
-  },
-  {
-   "company": "Eltel AB",
-   "url": "https://www.eltelnetworks.se/sv/lediga-tjanster/",
+   "company": "Arelion AB",
+   "url": "https://www.arelion.com/why-arelion/about-us/join-us/open-positions",
    "open_total": 11,
    "junior": 0,
-   "ats": "Jobylon"
+   "ats": ""
   },
   {
    "company": "Telia Company AB",
@@ -3093,11 +2540,11 @@
    "ats": ""
   },
   {
-   "company": "HiQ Mälardalen AB",
-   "url": "https://hiq.se/karriar/",
+   "company": "Eltel AB",
+   "url": "https://www.eltelnetworks.se/sv/lediga-tjanster/",
    "open_total": 10,
    "junior": 0,
-   "ats": ""
+   "ats": "Jobylon"
   },
   {
    "company": "JMA Maskindata",
@@ -3109,13 +2556,6 @@
   {
    "company": "Lenovo (Sweden) AB",
    "url": "https://jobs.lenovo.com/en_US/careers",
-   "open_total": 10,
-   "junior": 0,
-   "ats": ""
-  },
-  {
-   "company": "Leoware Sverige AB",
-   "url": "https://leowareit.com/job-listing/",
    "open_total": 10,
    "junior": 0,
    "ats": ""
@@ -3135,13 +2575,6 @@
    "ats": ""
   },
   {
-   "company": "PTV Nordics AB",
-   "url": "https://www.ptvlogistics.com/en/about-ptv-logistics/careers",
-   "open_total": 10,
-   "junior": 0,
-   "ats": "Personio"
-  },
-  {
    "company": "Quadruped Rekrytering",
    "url": "https://quadruped.se/aktuella-rekryteringar/",
    "open_total": 10,
@@ -3149,16 +2582,16 @@
    "ats": ""
   },
   {
-   "company": "Arelion AB",
-   "url": "https://www.arelion.com/why-arelion/about-us/join-us/open-positions",
+   "company": "Install Fiber I Norr AB",
+   "url": "https://install.se/jobba-hos-oss-se-vara-lediga-tjanster/",
    "open_total": 9,
    "junior": 0,
    "ats": ""
   },
   {
-   "company": "Install Fiber I Norr AB",
-   "url": "https://install.se/jobba-hos-oss-se-vara-lediga-tjanster/",
-   "open_total": 9,
+   "company": "Azets Solutions AB",
+   "url": "https://www.azets.com/sv-se/karriar/lediga-tjanster",
+   "open_total": 8,
    "junior": 0,
    "ats": ""
   },
@@ -3184,20 +2617,6 @@
    "ats": "Teamtailor"
   },
   {
-   "company": "ADP Employer Services Sweden",
-   "url": "https://jobs.adp.com/en/?rb=ADP_COM",
-   "open_total": 7,
-   "junior": 0,
-   "ats": ""
-  },
-  {
-   "company": "Amanzia Consulting AB",
-   "url": "https://karriar.amanzia.se/jobs",
-   "open_total": 7,
-   "junior": 0,
-   "ats": "Teamtailor"
-  },
-  {
    "company": "Business Engagement Group Always On AB",
    "url": "https://engagenow.com/career/",
    "open_total": 7,
@@ -3212,18 +2631,25 @@
    "ats": ""
   },
   {
-   "company": "Extenda Retail AB",
-   "url": "https://career.extendaretail.com/",
-   "open_total": 7,
-   "junior": 0,
-   "ats": "Teamtailor"
-  },
-  {
    "company": "Fluido Sweden AB",
    "url": "https://www.fluidogroup.com/career/",
    "open_total": 7,
    "junior": 0,
    "ats": ""
+  },
+  {
+   "company": "HMS Industrial Networks AB",
+   "url": "https://www.hms-networks.com/sv/open-positions",
+   "open_total": 7,
+   "junior": 0,
+   "ats": "ReachMee"
+  },
+  {
+   "company": "Mercell Sverige AB",
+   "url": "https://career.mercell.com/",
+   "open_total": 7,
+   "junior": 0,
+   "ats": "Teamtailor"
   },
   {
    "company": "Nordlo Nethouse AB",
@@ -3261,8 +2687,8 @@
    "ats": "ReachMee"
   },
   {
-   "company": "Certified Konsult Sweden AB",
-   "url": "https://www.certifiedkonsult.com/jobs/",
+   "company": "Coromatic AB",
+   "url": "https://karriar.coromatic.se/",
    "open_total": 6,
    "junior": 0,
    "ats": ""
@@ -3275,32 +2701,11 @@
    "ats": ""
   },
   {
-   "company": "HMS Industrial Networks AB",
-   "url": "https://www.hms-networks.com/sv/open-positions",
-   "open_total": 6,
-   "junior": 0,
-   "ats": "ReachMee"
-  },
-  {
    "company": "Innofactor AB",
    "url": "https://cinteros.se/om/karriar/lediga-tjanster/",
    "open_total": 6,
    "junior": 0,
    "ats": ""
-  },
-  {
-   "company": "Mercell Sverige AB",
-   "url": "https://career.mercell.com/",
-   "open_total": 6,
-   "junior": 0,
-   "ats": "Teamtailor"
-  },
-  {
-   "company": "PrimeQ",
-   "url": "https://viewgroupsverige.teamtailor.com/",
-   "open_total": 6,
-   "junior": 0,
-   "ats": "Teamtailor"
   },
   {
    "company": "AddSecure AB",
@@ -3317,8 +2722,8 @@
    "ats": "Teamtailor"
   },
   {
-   "company": "Azets Solutions AB",
-   "url": "https://www.azets.com/sv-se/karriar/lediga-tjanster",
+   "company": "Adlede AB",
+   "url": "https://careers.atom.com/atom-com",
    "open_total": 5,
    "junior": 0,
    "ats": ""
@@ -3338,13 +2743,6 @@
    "ats": ""
   },
   {
-   "company": "BRON Innovation AB (svb)",
-   "url": "https://www.broninnovation.se/aw-techstudenter",
-   "open_total": 5,
-   "junior": 0,
-   "ats": "Teamtailor"
-  },
-  {
    "company": "Cognizant",
    "url": "https://careers.cognizant.com/emea-en/",
    "open_total": 5,
@@ -3352,29 +2750,22 @@
    "ats": ""
   },
   {
-   "company": "Complete Synergi AB",
-   "url": "https://synergi.se/careers/",
-   "open_total": 5,
-   "junior": 0,
-   "ats": "BambooHR"
-  },
-  {
-   "company": "Gibon Eskilstuna AB",
+   "company": "ELSIG AB",
    "url": "https://karriar.jobbet.se/gibon",
    "open_total": 5,
    "junior": 0,
    "ats": "Jobbet"
   },
   {
-   "company": "Microsoft AB",
-   "url": "https://careers.microsoft.com/v2/global/en/home.html",
-   "open_total": 5,
-   "junior": 0,
-   "ats": ""
-  },
-  {
    "company": "mnemonic AB",
    "url": "https://www.mnemonic.io/careers/open-positions/internships/",
+   "open_total": 5,
+   "junior": 0,
+   "ats": "Teamtailor"
+  },
+  {
+   "company": "PrimeQ",
+   "url": "https://viewgroupsverige.teamtailor.com/",
    "open_total": 5,
    "junior": 0,
    "ats": "Teamtailor"
@@ -3385,6 +2776,13 @@
    "open_total": 5,
    "junior": 0,
    "ats": "Teamtailor"
+  },
+  {
+   "company": "Vend Marketplaces AB",
+   "url": "https://vend.com/career",
+   "open_total": 5,
+   "junior": 0,
+   "ats": ""
   },
   {
    "company": "8 Bits Code AB",
@@ -3406,6 +2804,13 @@
    "open_total": 4,
    "junior": 0,
    "ats": ""
+  },
+  {
+   "company": "Complete Synergi AB",
+   "url": "https://synergi.se/careers/",
+   "open_total": 4,
+   "junior": 0,
+   "ats": "BambooHR"
   },
   {
    "company": "Construct IT",
@@ -3443,8 +2848,15 @@
    "ats": "Talentech"
   },
   {
-   "company": "Epical Sweden AB",
-   "url": "https://careers.epicalgroup.com/jobs",
+   "company": "Hogia HR Consulting",
+   "url": "https://www.hogia.se/om-hogia/karriar",
+   "open_total": 4,
+   "junior": 0,
+   "ats": "Teamtailor"
+  },
+  {
+   "company": "Kivra",
+   "url": "https://jobs.kivra.dev/",
    "open_total": 4,
    "junior": 0,
    "ats": "Teamtailor"
@@ -3455,6 +2867,13 @@
    "open_total": 4,
    "junior": 0,
    "ats": "Teamtailor"
+  },
+  {
+   "company": "Q-Free Sverige AB",
+   "url": "https://www.q-free.com/careers/open-positions/",
+   "open_total": 4,
+   "junior": 0,
+   "ats": ""
   },
   {
    "company": "Singula AB",
@@ -3492,11 +2911,25 @@
    "ats": ""
   },
   {
+   "company": "Alfa eCare AB",
+   "url": "https://alfaecare.teamtailor.com/jobs",
+   "open_total": 3,
+   "junior": 0,
+   "ats": "Teamtailor"
+  },
+  {
    "company": "Arctic Group AB",
    "url": "https://www.arcticgroup.se/lediga-tjanster/",
    "open_total": 3,
    "junior": 0,
    "ats": "HR Manager"
+  },
+  {
+   "company": "BRON Innovation AB (svb)",
+   "url": "https://www.broninnovation.se/aw-techstudenter",
+   "open_total": 3,
+   "junior": 0,
+   "ats": "Teamtailor"
   },
   {
    "company": "Cepheo Sverige AB",
@@ -3520,6 +2953,20 @@
    "ats": ""
   },
   {
+   "company": "Epical Sweden AB",
+   "url": "https://careers.epicalgroup.com/jobs",
+   "open_total": 3,
+   "junior": 0,
+   "ats": "Teamtailor"
+  },
+  {
+   "company": "Glow Technology AB",
+   "url": "https://www.bring.se/jobb",
+   "open_total": 3,
+   "junior": 0,
+   "ats": "Oracle"
+  },
+  {
    "company": "Hoist Group AB",
    "url": "https://www.weareplanet.com/careers",
    "open_total": 3,
@@ -3527,15 +2974,15 @@
    "ats": "Workday"
   },
   {
-   "company": "ICT Additude AB",
-   "url": "https://ictnordics.teamtailor.com/",
+   "company": "Icomera AB",
+   "url": "https://www.icomera.com/careers/",
    "open_total": 3,
    "junior": 0,
-   "ats": "Teamtailor"
+   "ats": ""
   },
   {
-   "company": "IMPACT Commerce AB",
-   "url": "https://impact-1612791409.teamtailor.com/jobs",
+   "company": "ICT Additude AB",
+   "url": "https://ictnordics.teamtailor.com/",
    "open_total": 3,
    "junior": 0,
    "ats": "Teamtailor"
@@ -3548,6 +2995,13 @@
    "ats": ""
   },
   {
+   "company": "INVID Globen",
+   "url": "https://invid.se/sv/karriar/lediga-jobb/",
+   "open_total": 3,
+   "junior": 0,
+   "ats": ""
+  },
+  {
    "company": "IST Group AB",
    "url": "https://career.ist.com/",
    "open_total": 3,
@@ -3555,15 +3009,15 @@
    "ats": ""
   },
   {
-   "company": "Kivra",
-   "url": "https://jobs.kivra.dev/",
-   "open_total": 3,
-   "junior": 0,
-   "ats": "Teamtailor"
-  },
-  {
    "company": "MATERNA Sweden AB",
    "url": "https://www.materna.de/se/karriaer/",
+   "open_total": 3,
+   "junior": 0,
+   "ats": ""
+  },
+  {
+   "company": "Microsoft AB",
+   "url": "https://careers.microsoft.com/v2/global/en/home.html",
    "open_total": 3,
    "junior": 0,
    "ats": ""
@@ -3583,13 +3037,6 @@
    "ats": "BambooHR"
   },
   {
-   "company": "Videnca AB",
-   "url": "https://karriar.videnca.se/",
-   "open_total": 3,
-   "junior": 0,
-   "ats": "Teamtailor"
-  },
-  {
    "company": "AB Stokab",
    "url": "https://stokab.se/det-har-ar-stokab/arbeta-hos-oss/lediga-tjanster",
    "open_total": 2,
@@ -3604,13 +3051,6 @@
    "ats": ""
   },
   {
-   "company": "Aponsa AB",
-   "url": "https://www.solteq.com/en/careers",
-   "open_total": 2,
-   "junior": 0,
-   "ats": "Teamtailor"
-  },
-  {
    "company": "Aranya AB",
    "url": "https://aranya.teamtailor.com/",
    "open_total": 2,
@@ -3618,15 +3058,15 @@
    "ats": "Teamtailor"
   },
   {
-   "company": "Bitaddict AB",
-   "url": "https://bitaddict.se/karriar/",
+   "company": "B2B Automation i Sverige AB",
+   "url": "https://b2bautomation.se/lediga-tjanster/",
    "open_total": 2,
    "junior": 0,
    "ats": ""
   },
   {
-   "company": "Carmenta Geospatial Technologies AB",
-   "url": "https://carmenta.com/career",
+   "company": "Bitaddict AB",
+   "url": "https://bitaddict.se/karriar/",
    "open_total": 2,
    "junior": 0,
    "ats": ""
@@ -3681,6 +3121,13 @@
    "ats": "Jobbet"
   },
   {
+   "company": "Flex Applications Sverige AB",
+   "url": "https://career.flexhrm.com/",
+   "open_total": 2,
+   "junior": 0,
+   "ats": "Teamtailor"
+  },
+  {
    "company": "Forss IT AB",
    "url": "https://www.forss.se/om-forss/jobba-hos-forss/",
    "open_total": 2,
@@ -3690,20 +3137,6 @@
   {
    "company": "Gisys AB",
    "url": "https://www.gisys.se/karri%C3%A4r/s%C3%B6k-anst%C3%A4llning",
-   "open_total": 2,
-   "junior": 0,
-   "ats": "Teamtailor"
-  },
-  {
-   "company": "Gs1 Sweden AB",
-   "url": "https://gs1.se/jobb/",
-   "open_total": 2,
-   "junior": 0,
-   "ats": "Weselect"
-  },
-  {
-   "company": "Hogia AB",
-   "url": "https://www.hogia.se/om-hogia/karriar",
    "open_total": 2,
    "junior": 0,
    "ats": "Teamtailor"
@@ -3730,13 +3163,6 @@
    "ats": "Teamtailor"
   },
   {
-   "company": "HPI Health Profile Institute AB",
-   "url": "https://www.hpi-plustoo.com/jobba-hos-hpi",
-   "open_total": 2,
-   "junior": 0,
-   "ats": "Teamtailor"
-  },
-  {
    "company": "Hypergene AB",
    "url": "https://careers.hypergene.se/",
    "open_total": 2,
@@ -3751,11 +3177,11 @@
    "ats": ""
   },
   {
-   "company": "Icomera AB",
-   "url": "https://www.icomera.com/careers/",
+   "company": "IMPACT Commerce AB",
+   "url": "https://impact-1612791409.teamtailor.com/jobs",
    "open_total": 2,
    "junior": 0,
-   "ats": ""
+   "ats": "Teamtailor"
   },
   {
    "company": "Intric AB",
@@ -3763,13 +3189,6 @@
    "open_total": 2,
    "junior": 0,
    "ats": "Teamtailor"
-  },
-  {
-   "company": "INVID Globen",
-   "url": "https://invid.se/sv/karriar/lediga-jobb/",
-   "open_total": 2,
-   "junior": 0,
-   "ats": ""
   },
   {
    "company": "Iptor Sweden AB",
@@ -3815,28 +3234,21 @@
   },
   {
    "company": "Macsupport AB",
-   "url": "https://se.cec.com/jobba-hos-oss",
+   "url": "https://mstore.se/i/jobba-hos-mstore.html",
    "open_total": 2,
    "junior": 0,
    "ats": "ReachMee"
   },
   {
+   "company": "Miryen Nordics AB",
+   "url": "https://edrmedeso.com/careers/",
+   "open_total": 2,
+   "junior": 0,
+   "ats": ""
+  },
+  {
    "company": "Mobilexpense Nordics AB",
    "url": "https://ebuilder.com/vacancies/",
-   "open_total": 2,
-   "junior": 0,
-   "ats": ""
-  },
-  {
-   "company": "Network Projectum",
-   "url": "https://networkprojectum.se/karriar/",
-   "open_total": 2,
-   "junior": 0,
-   "ats": ""
-  },
-  {
-   "company": "Novator Solutions AB",
-   "url": "https://novatorsolutions.com/sv/karriar/",
    "open_total": 2,
    "junior": 0,
    "ats": ""
@@ -3863,11 +3275,18 @@
    "ats": ""
   },
   {
-   "company": "STV",
-   "url": "https://stv.se/lediga-tjanster/",
+   "company": "Randstad AB",
+   "url": "https://jobba-internt.randstad.se/",
    "open_total": 2,
    "junior": 0,
-   "ats": ""
+   "ats": "Teamtailor"
+  },
+  {
+   "company": "Randstad Consulting AB",
+   "url": "https://www.randstad.se/jobb/",
+   "open_total": 2,
+   "junior": 0,
+   "ats": "Teamtailor"
   },
   {
    "company": "Techstep AB",
@@ -3891,13 +3310,6 @@
    "ats": "Teamtailor"
   },
   {
-   "company": "Vend Marketplaces AB",
-   "url": "https://vend.com/career",
-   "open_total": 2,
-   "junior": 0,
-   "ats": ""
-  },
-  {
    "company": "Vitec Samfundssystem AB",
    "url": "https://vitecsamfundssystem.se/karriar",
    "open_total": 2,
@@ -3919,13 +3331,6 @@
    "ats": ""
   },
   {
-   "company": "Camelonta AB",
-   "url": "https://career.camelonta.se/jobs",
-   "open_total": 1,
-   "junior": 0,
-   "ats": "Teamtailor"
-  },
-  {
    "company": "Canon Center",
    "url": "https://www.canonbusinesscenter.se/tjanster",
    "open_total": 1,
@@ -3933,11 +3338,11 @@
    "ats": ""
   },
   {
-   "company": "Catalystone Solutions AB",
-   "url": "https://careers.catalystone.com/",
+   "company": "Carmenta Geospatial Technologies AB",
+   "url": "https://carmenta.com/career",
    "open_total": 1,
    "junior": 0,
-   "ats": "Teamtailor"
+   "ats": ""
   },
   {
    "company": "Crosskey",
@@ -3975,6 +3380,13 @@
    "ats": "Teamtailor"
   },
   {
+   "company": "Exobe AB",
+   "url": "https://jobb.exobe.com/jobs",
+   "open_total": 1,
+   "junior": 0,
+   "ats": "Teamtailor"
+  },
+  {
    "company": "Fidesmo",
    "url": "https://fidesmo.com/about-us/",
    "open_total": 1,
@@ -3989,13 +3401,6 @@
    "ats": ""
   },
   {
-   "company": "Flex Applications Sverige AB",
-   "url": "https://career.flexhrm.com/",
-   "open_total": 1,
-   "junior": 0,
-   "ats": "Teamtailor"
-  },
-  {
    "company": "Gaia System AB",
    "url": "https://www.gaia.se/jobba-hos-oss",
    "open_total": 1,
@@ -4003,18 +3408,18 @@
    "ats": ""
   },
   {
-   "company": "Glow Technology AB",
-   "url": "https://www.bring.se/jobb",
-   "open_total": 1,
-   "junior": 0,
-   "ats": "Oracle"
-  },
-  {
    "company": "Griffel AB",
    "url": "https://www.griffel.se/lediga-jobb",
    "open_total": 1,
    "junior": 0,
    "ats": ""
+  },
+  {
+   "company": "HPI Health Profile Institute AB",
+   "url": "https://www.hpi-plustoo.com/jobba-hos-hpi",
+   "open_total": 1,
+   "junior": 0,
+   "ats": "Teamtailor"
   },
   {
    "company": "Humap Software AB",
@@ -4045,18 +3450,11 @@
    "ats": ""
   },
   {
-   "company": "LanGate System AB",
-   "url": "https://langate.se/om-langate/karriar-hos-langate",
+   "company": "Kyndryl Svenska Aktiebolag",
+   "url": "https://www.kyndryl.com/us/en/careers",
    "open_total": 1,
    "junior": 0,
-   "ats": "Teamtailor"
-  },
-  {
-   "company": "Larm & Säkerhet",
-   "url": "https://www.larm-sakerhet.se/arbeta-hos-oss/",
-   "open_total": 1,
-   "junior": 0,
-   "ats": ""
+   "ats": "Workday"
   },
   {
    "company": "Lingio AB",
@@ -4101,29 +3499,8 @@
    "ats": ""
   },
   {
-   "company": "Multisoft AB",
-   "url": "https://www.multisoft.se/karriar/",
-   "open_total": 1,
-   "junior": 0,
-   "ats": ""
-  },
-  {
    "company": "Netadmin System i Sverige AB",
    "url": "https://career.netadminsystems.com/jobs",
-   "open_total": 1,
-   "junior": 0,
-   "ats": "Teamtailor"
-  },
-  {
-   "company": "One CC AB",
-   "url": "https://onecontact.se/jobb",
-   "open_total": 1,
-   "junior": 0,
-   "ats": ""
-  },
-  {
-   "company": "Prog-It AB",
-   "url": "https://careers.prog-it.net/",
    "open_total": 1,
    "junior": 0,
    "ats": "Teamtailor"
@@ -4143,20 +3520,6 @@
    "ats": ""
   },
   {
-   "company": "Randstad AB",
-   "url": "https://jobba-internt.randstad.se/",
-   "open_total": 1,
-   "junior": 0,
-   "ats": "Teamtailor"
-  },
-  {
-   "company": "Randstad Consulting AB",
-   "url": "https://www.randstad.se/jobb/",
-   "open_total": 1,
-   "junior": 0,
-   "ats": "Teamtailor"
-  },
-  {
    "company": "Safespring AB",
    "url": "https://www.safespring.com/career/",
    "open_total": 1,
@@ -4173,13 +3536,6 @@
   {
    "company": "Soleil AB",
    "url": "https://www.soleil.se/vilka-vi-ar/karriar/lediga-tjanster.html",
-   "open_total": 1,
-   "junior": 0,
-   "ats": ""
-  },
-  {
-   "company": "StjärnaFyrkant Umeå/Skellefteå",
-   "url": "https://stjarnafyrkant.se/karriar/",
    "open_total": 1,
    "junior": 0,
    "ats": ""
@@ -4241,13 +3597,6 @@
    "ats": "Teamtailor"
   },
   {
-   "company": "Aditor AB",
-   "url": "https://aditor.se/karriar/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": ""
-  },
-  {
    "company": "Adminsure AB",
    "url": "https://adminsure.se/karri-r",
    "open_total": 0,
@@ -4262,13 +3611,6 @@
    "ats": ""
   },
   {
-   "company": "Alfa eCare AB",
-   "url": "https://alfaecare.teamtailor.com/jobs",
-   "open_total": 0,
-   "junior": 0,
-   "ats": "Teamtailor"
-  },
-  {
    "company": "Am Hultdin System AB",
    "url": "https://amsystem.com/sv/karriar",
    "open_total": 0,
@@ -4278,13 +3620,6 @@
   {
    "company": "Ampstek Sweden AB",
    "url": "https://www.ampstek.com/careers",
-   "open_total": 0,
-   "junior": 0,
-   "ats": ""
-  },
-  {
-   "company": "Amtech Nordic AB",
-   "url": "https://amtech.se/lediga-tjanster/",
    "open_total": 0,
    "junior": 0,
    "ats": ""
@@ -4302,6 +3637,13 @@
    "open_total": 0,
    "junior": 0,
    "ats": ""
+  },
+  {
+   "company": "Aponsa AB",
+   "url": "https://www.solteq.com/en/careers",
+   "open_total": 0,
+   "junior": 0,
+   "ats": "Teamtailor"
   },
   {
    "company": "Aptik",
@@ -4353,22 +3695,8 @@
    "ats": "Workday"
   },
   {
-   "company": "Atex Media Command AB",
-   "url": "https://www.atex.com/resources/careers/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": "BambooHR"
-  },
-  {
    "company": "Athega AB",
    "url": "https://athega.se/jobba/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": ""
-  },
-  {
-   "company": "Attollo",
-   "url": "https://www.attollo.se/jobba-hos-oss/",
    "open_total": 0,
    "junior": 0,
    "ats": ""
@@ -4388,25 +3716,11 @@
    "ats": "BambooHR"
   },
   {
-   "company": "B2B IT-Partner AB",
-   "url": "https://www.b2bitpartner.se/om-oss/karriar/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": ""
-  },
-  {
    "company": "Benifex",
    "url": "https://benifex.com/about-us/careers",
    "open_total": 0,
    "junior": 0,
    "ats": ""
-  },
-  {
-   "company": "Berotec AB",
-   "url": "https://karriar.berotec.se/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": "Teamtailor"
   },
   {
    "company": "Binar Solutions AB",
@@ -4423,22 +3737,15 @@
    "ats": ""
   },
   {
-   "company": "Boomi",
-   "url": "https://boomi.com/company/careers/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": "Greenhouse"
-  },
-  {
-   "company": "Butiksdatagården",
-   "url": "https://bedege.se/karriar/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": ""
-  },
-  {
    "company": "CAG Group AB",
    "url": "https://www.cag.se/karriar/",
+   "open_total": 0,
+   "junior": 0,
+   "ats": "Teamtailor"
+  },
+  {
+   "company": "Camelonta AB",
+   "url": "https://career.camelonta.se/jobs",
    "open_total": 0,
    "junior": 0,
    "ats": "Teamtailor"
@@ -4449,6 +3756,13 @@
    "open_total": 0,
    "junior": 0,
    "ats": ""
+  },
+  {
+   "company": "Catalystone Solutions AB",
+   "url": "https://careers.catalystone.com/",
+   "open_total": 0,
+   "junior": 0,
+   "ats": "Teamtailor"
   },
   {
    "company": "Cellnex",
@@ -4500,15 +3814,8 @@
    "ats": ""
   },
   {
-   "company": "CogWork",
-   "url": "https://cogwork.se/om/lediga/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": ""
-  },
-  {
    "company": "Compodium International AB",
-   "url": "https://compodium.weselect.com/",
+   "url": "https://career.weselect.com/",
    "open_total": 0,
    "junior": 0,
    "ats": "Weselect"
@@ -4626,13 +3933,6 @@
    "ats": ""
   },
   {
-   "company": "Digpro Solutions",
-   "url": "https://digpro.com/job-openings/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": ""
-  },
-  {
    "company": "DL Industrial Automation AB",
    "url": "https://www.datalogic.com/eng/company/careers-ca-26.html",
    "open_total": 0,
@@ -4669,7 +3969,7 @@
   },
   {
    "company": "Eccera IT Solutions AB",
-   "url": "https://eccera.com/careers/",
+   "url": "https://eccerafinance.recman.io/login",
    "open_total": 0,
    "junior": 0,
    "ats": "Recman"
@@ -4680,13 +3980,6 @@
    "open_total": 0,
    "junior": 0,
    "ats": "Teamtailor"
-  },
-  {
-   "company": "EDP Consult AB",
-   "url": "https://www.vertigis.com/about-us/careers/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": "Recruitee"
   },
   {
    "company": "Ehra Talent Solutions AB",
@@ -4724,20 +4017,6 @@
    "ats": ""
   },
   {
-   "company": "Euronics",
-   "url": "https://euronics.weselect.com/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": "Weselect"
-  },
-  {
-   "company": "Euvic AB",
-   "url": "https://euvic.weselect.com/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": "Weselect"
-  },
-  {
    "company": "Everyday",
    "url": "https://www.need2code.se/karriar",
    "open_total": 0,
@@ -4773,13 +4052,6 @@
    "ats": ""
   },
   {
-   "company": "Further AB",
-   "url": "https://further.se/jobb/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": ""
-  },
-  {
    "company": "GDM",
    "url": "https://gdm.se/karriar",
    "open_total": 0,
@@ -4787,8 +4059,8 @@
    "ats": "ReachMee"
   },
   {
-   "company": "goFRST AB",
-   "url": "https://frst.world/se/career",
+   "company": "Giesecke+Devrient Mobile Security Sweden AB",
+   "url": "https://www.gi-de.com/en/careers",
    "open_total": 0,
    "junior": 0,
    "ats": ""
@@ -4822,25 +4094,11 @@
    "ats": ""
   },
   {
-   "company": "Hjtech",
-   "url": "https://hjtech.se/karriar/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": ""
-  },
-  {
    "company": "Hoist Group Holding Intressenter AB",
    "url": "https://careers.smartrecruiters.com/Hoistgroup",
    "open_total": 0,
    "junior": 0,
    "ats": "SmartRecruiters"
-  },
-  {
-   "company": "Hovstadius Gruppen AB",
-   "url": "https://www.minitsupport.se/Kundservice/Karriar/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": ""
   },
   {
    "company": "HR Fokus AB",
@@ -4948,22 +4206,8 @@
    "ats": ""
   },
   {
-   "company": "International Computer Development Icd i Skellef",
-   "url": "https://www.icd.se/om-oss/jobba-hos-oss/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": ""
-  },
-  {
    "company": "Internetport",
    "url": "https://internetport.se/karriar",
-   "open_total": 0,
-   "junior": 0,
-   "ats": ""
-  },
-  {
-   "company": "ITC Network",
-   "url": "https://itcnetwork.se/oppna-uppdrag/",
    "open_total": 0,
    "junior": 0,
    "ats": ""
@@ -5025,13 +4269,6 @@
    "ats": "Emply"
   },
   {
-   "company": "Kringdata AB",
-   "url": "https://www.kringdata.se/karriar/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": ""
-  },
-  {
    "company": "Kund-O AB",
    "url": "https://jobb.kundo.se/",
    "open_total": 0,
@@ -5046,11 +4283,11 @@
    "ats": ""
   },
   {
-   "company": "LANCom",
-   "url": "https://lancom.se/om-lancom/lediga-tjanster/",
+   "company": "LanGate System AB",
+   "url": "https://langate.se/om-langate/karriar-hos-langate",
    "open_total": 0,
    "junior": 0,
-   "ats": ""
+   "ats": "Teamtailor"
   },
   {
    "company": "Layer  10",
@@ -5088,15 +4325,15 @@
    "ats": ""
   },
   {
-   "company": "Lecip Arcontia AB",
-   "url": "https://leciparcontia.se/company/careers/",
+   "company": "Ledaco AB",
+   "url": "https://ledaco.se/jobba-hos-oss/",
    "open_total": 0,
    "junior": 0,
    "ats": ""
   },
   {
-   "company": "Ledaco AB",
-   "url": "https://ledaco.se/jobba-hos-oss/",
+   "company": "LEDtec",
+   "url": "https://ledtec.se/jobba-hos-oss/",
    "open_total": 0,
    "junior": 0,
    "ats": ""
@@ -5193,13 +4430,6 @@
    "ats": ""
   },
   {
-   "company": "Mividas Video Solutions AB",
-   "url": "https://www.mividas.com/about/careers/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": ""
-  },
-  {
    "company": "Momentum Software AB",
    "url": "https://www.momentum.se/karriar/",
    "open_total": 0,
@@ -5284,27 +4514,6 @@
    "ats": ""
   },
   {
-   "company": "Nordigate AB",
-   "url": "https://nordigate.com/careers/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": ""
-  },
-  {
-   "company": "NovaCast Systems AB",
-   "url": "https://www.novacast.se/career/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": ""
-  },
-  {
-   "company": "NTEKRL AB",
-   "url": "https://ntekab.com/spontan-ansokan/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": ""
-  },
-  {
    "company": "Nutid AB",
    "url": "https://crona.se/lia-student/",
    "open_total": 0,
@@ -5347,13 +4556,6 @@
    "ats": ""
   },
   {
-   "company": "Opticon Sensors Nordic AB",
-   "url": "https://opticon.com/our-story/join-the-team/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": ""
-  },
-  {
    "company": "Origum Distribution AB",
    "url": "https://www.origum.se/jobb",
    "open_total": 0,
@@ -5375,22 +4577,8 @@
    "ats": "Teamtailor"
   },
   {
-   "company": "Pedab Solution Sales AB",
-   "url": "https://www.pedab.se/about-pedab-2/karriar/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": ""
-  },
-  {
    "company": "Phoniro AB",
    "url": "https://www.intelligentcare.com/se/sv/about-us/career",
-   "open_total": 0,
-   "junior": 0,
-   "ats": ""
-  },
-  {
-   "company": "Pilotfish Networks AB",
-   "url": "https://www.pilotfish.se/hiring/",
    "open_total": 0,
    "junior": 0,
    "ats": ""
@@ -5443,13 +4631,6 @@
    "open_total": 0,
    "junior": 0,
    "ats": "Teamtailor"
-  },
-  {
-   "company": "Rationell Mikro Teknik Rolf Ohlsson AB",
-   "url": "https://rmt.se/jobba-hos-oss/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": ""
   },
   {
    "company": "Rely",
@@ -5515,8 +4696,22 @@
    "ats": ""
   },
   {
+   "company": "Sigma Connectivity AB",
+   "url": "https://www.sigma.se/career/",
+   "open_total": 0,
+   "junior": 0,
+   "ats": ""
+  },
+  {
    "company": "Sigma Connectivity Medtech AB",
-   "url": "https://www.sigmaconnectivity.com/open-positions",
+   "url": "https://www.sigmaconnectivity.com/career",
+   "open_total": 0,
+   "junior": 0,
+   "ats": ""
+  },
+  {
+   "company": "Sigma Industry Recruit AB",
+   "url": "https://www.sigma.se/career/assignments/",
    "open_total": 0,
    "junior": 0,
    "ats": ""
@@ -5548,6 +4743,13 @@
    "open_total": 0,
    "junior": 0,
    "ats": "Teamtailor"
+  },
+  {
+   "company": "Solid Networks",
+   "url": "https://solidnetworks.se/ledigatjanster",
+   "open_total": 0,
+   "junior": 0,
+   "ats": ""
   },
   {
    "company": "Sony Network Communications Europe",
@@ -5585,15 +4787,15 @@
    "ats": ""
   },
   {
-   "company": "Sunstone Systems AB",
-   "url": "https://www.sunstone.se/rekrytering/heltidsarbete",
+   "company": "Stride Commerce AB",
+   "url": "https://stride.se/pages/medarbetare",
    "open_total": 0,
    "junior": 0,
    "ats": ""
   },
   {
-   "company": "Sverok Admin AB",
-   "url": "https://sverokadmin.se/om-oss/praktik-exjobb/",
+   "company": "Sunstone Systems AB",
+   "url": "https://www.sunstone.se/rekrytering/heltidsarbete",
    "open_total": 0,
    "junior": 0,
    "ats": ""
@@ -5608,13 +4810,6 @@
   {
    "company": "Talex",
    "url": "https://talex.se/lediga-tjanster",
-   "open_total": 0,
-   "junior": 0,
-   "ats": ""
-  },
-  {
-   "company": "Team Mate Communication AB",
-   "url": "https://team8.se/jobb/",
    "open_total": 0,
    "junior": 0,
    "ats": ""
@@ -5655,22 +4850,8 @@
    "ats": ""
   },
   {
-   "company": "Telenor Connexion AB",
-   "url": "https://iot.telenor.com/company/career/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": "Teamtailor"
-  },
-  {
    "company": "Telit IoT Solutions Filial",
    "url": "https://www.telit.com/about/careers/",
-   "open_total": 0,
-   "junior": 0,
-   "ats": ""
-  },
-  {
-   "company": "TellusTalk",
-   "url": "https://tellustalk.com/vill-du-jobba-hos-oss/",
    "open_total": 0,
    "junior": 0,
    "ats": ""
@@ -5788,7 +4969,7 @@
    "ats": ""
   },
   {
-   "company": "Visma PubliTech AB",
+   "company": "Visma Software",
    "url": "https://vismasoftwareinternationalas.teamtailor.com/jobs",
    "open_total": 0,
    "junior": 0,

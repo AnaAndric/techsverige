@@ -560,6 +560,11 @@
   "domain": "www.arifiq.se"
  },
  {
+  "name": "B2B Automation i Sverige AB",
+  "orgnr": "559530-8619",
+  "domain": "www.b2bautomation.se"
+ },
+ {
   "name": "B2B IT-Partner AB",
   "orgnr": "556593-0996",
   "domain": "www.b2bitpartner.se"
@@ -1545,6 +1550,11 @@
   "domain": "www.elprocad.com"
  },
  {
+  "name": "ELSIG AB",
+  "orgnr": "559154-9562",
+  "domain": "Www.gibon.se"
+ },
+ {
   "name": "EPI-USE Sweden 2 AB",
   "orgnr": "559176-9285",
   "domain": "www.epuise.dk"
@@ -1955,6 +1965,11 @@
   "domain": "www.gaia.se"
  },
  {
+  "name": "Geins Solutions AB",
+  "orgnr": "556691-7422",
+  "domain": ""
+ },
+ {
   "name": "Generic Sweden AB (publ)",
   "orgnr": "556472-3632",
   "domain": "www.generic.se"
@@ -2053,11 +2068,6 @@
   "name": "Götalandsnätet AB",
   "orgnr": "556543-5921",
   "domain": "www.leissner.se"
- },
- {
-  "name": "goFRST AB",
-  "orgnr": "559456-7686",
-  "domain": "www.gofrst.com"
  },
  {
   "name": "HMS Industrial Networks AB",
@@ -3375,11 +3385,6 @@
   "domain": "mwfieldservices.se"
  },
  {
-  "name": "MW Group Bidco VI AB",
-  "orgnr": "559575-1016",
-  "domain": ""
- },
- {
   "name": "MW Sverige AB",
   "orgnr": "556892-5415",
   "domain": "Mwfieldservice.se"
@@ -3413,6 +3418,11 @@
   "name": "Marlink AB",
   "orgnr": "556456-1669",
   "domain": "www.telemar.se"
+ },
+ {
+  "name": "MastIT Field Service AB",
+  "orgnr": "559575-1016",
+  "domain": ""
  },
  {
   "name": "MastIT Sweden AB",
@@ -4348,6 +4358,11 @@
   "name": "Qualipro AB",
   "orgnr": "559055-1692",
   "domain": "www.qualipro.se"
+ },
+ {
+  "name": "Qualipro Consulting AB",
+  "orgnr": "559456-7686",
+  "domain": "www.gofrst.com"
  },
  {
   "name": "Quest Software AB",
@@ -5580,6 +5595,11 @@
   "domain": "verapolicy.se"
  },
  {
+  "name": "Visma Software",
+  "orgnr": "556567-5906",
+  "domain": "www.visma.se"
+ },
+ {
   "name": "VISER AB",
   "orgnr": "556610-2439",
   "domain": "www.viser.se"
@@ -5662,11 +5682,6 @@
  {
   "name": "Visma PubliTech AB",
   "orgnr": "556515-6196",
-  "domain": "www.visma.se"
- },
- {
-  "name": "Visma Software",
-  "orgnr": "556567-5906",
   "domain": "www.visma.se"
  },
  {

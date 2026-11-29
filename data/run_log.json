@@ -1,41 +1,44 @@
 {
  "meta": {
-  "updated": "2026-11-23T07:15+00:00",
-  "members_total": 1201,
-  "members_with_website": 940,
-  "members_with_career_page": 603,
-  "members_scraped_this_run": 1201,
-  "career_pages_unchanged": 248,
-  "companies_with_jobs": 57,
-  "jobs_total": 167,
-  "duration_min": 25.1,
+  "updated": "2026-11-29T14:16+00:00",
+  "members_total": 1204,
+  "members_with_website": 942,
+  "members_with_career_page": 548,
+  "members_scraped_this_run": 1204,
+  "career_pages_unchanged": 219,
+  "companies_with_jobs": 50,
+  "jobs_total": 132,
+  "duration_min": 21.1,
   "demo": false,
   "ats_signature": "8e8b713578f9",
   "ai": {
    "model": "claude-haiku-5-5",
-   "calls": 1833,
-   "cached": 2660,
+   "calls": 1431,
+   "cached": 2681,
    "errors": 0,
-   "input_tokens": 8740169,
-   "output_tokens": 561406,
-   "web_searches": 10,
-   "pages_rendered": 981,
-   "job_pages_unchanged": 179
+   "input_tokens": 6929082,
+   "output_tokens": 461424,
+   "web_searches": 4,
+   "pages_rendered": 935,
+   "job_pages_unchanged": 169
   }
  },
  "notes": {
+  "AddSecure AB": [
+   "6 tjänster utanför Sverige i Teamtailor hoppades över"
+  ],
   "Adapta AB": [
-   "webbplats svarar inte"
+   "webbplatsen blockerar automatiska besök"
   ],
   "A Metering AB": [
    "webbplats svarar inte"
   ],
-  "AddSecure AB": [
-   "7 tjänster utanför Sverige i Teamtailor hoppades över"
+  "Aditor AB": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "AddSecure Group Services AB": [
-   "7 tjänster utanför Sverige i Teamtailor hoppades över",
-   "7 tjänster utanför Sverige i Teamtailor hoppades över"
+   "6 tjänster utanför Sverige i Teamtailor hoppades över",
+   "6 tjänster utanför Sverige i Teamtailor hoppades över"
   ],
   "Addgile AB": [
    "ingen karriärsida hittad"
@@ -49,34 +52,40 @@
   "Aliaro AB": [
    "ingen karriärsida hittad"
   ],
-  "Addoro": [
-   "ingen karriärsida hittad"
+  "Amanzia Consulting AB": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "Admincontrol Sweden AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Abc Rix AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Agero AB": [
    "ingen karriärsida hittad"
   ],
   "Aditso AB": [
    "ingen karriärsida hittad"
   ],
+  "Agero AB": [
+   "ingen karriärsida hittad"
+  ],
   "Agero Innovation AB": [
    "ingen karriärsida hittad"
+  ],
+  "Abc Rix AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Amtech Nordic AB": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "Apira Solutions KB": [
    "webbplats svarar inte"
   ],
-  "Analysbolaget Svenska Konsult AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Antenn-zon": [
+  "Addoro": [
    "ingen karriärsida hittad"
   ],
   "Agical AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Aponsa AB": [
+   "1 tjänster utanför Sverige i Teamtailor hoppades över"
+  ],
+  "Antenn-zon": [
    "ingen karriärsida hittad"
   ],
   "Arbetsrättsbyrån MBL 11 digitala tjänster AB": [
@@ -88,6 +97,12 @@
   "Arkimera Robotics AB": [
    "ingen karriärsida hittad"
   ],
+  "Atex Media Command AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Analysbolaget Svenska Konsult AB": [
+   "ingen karriärsida hittad"
+  ],
   "Artilect AB": [
    "ingen karriärsida hittad"
   ],
@@ -95,35 +110,41 @@
    "webbplatsen i medlemslistan svarar inte – använde atlanticsecurity.com (kontrollera)",
    "ingen karriärsida hittad"
   ],
-  "ADP Employer Services Sweden": [
-   "5 tjänster utanför Sverige bortfiltrerade"
-  ],
   "Avantime": [
-   "ingen karriärsida hittad"
-  ],
-  "Autodesk AB": [
-   "webbplatsen blockerar automatiska besök"
-  ],
-  "Aviseq Critical Communications AB": [
-   "webbplats svarar inte"
-  ],
-  "Azolver Svenska AB": [
-   "11 tjänster utanför Sverige i BambooHR hoppades över"
-  ],
-  "Anysystems i Sverige AB": [
-   "webbplatsen i medlemslistan svarar inte – hittade anysys.se via webbsökning (kontrollera)"
-  ],
-  "alxias AB": [
    "ingen karriärsida hittad"
   ],
   "ARODIS AB": [
    "ingen karriärsida hittad"
   ],
-  "Aura Strategic Consulting AB": [
+  "Attollo": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Awiwo AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "alxias AB": [
    "ingen karriärsida hittad"
+  ],
+  "Aviseq Critical Communications AB": [
+   "webbplats svarar inte"
+  ],
+  "Azolver Svenska AB": [
+   "12 tjänster utanför Sverige i BambooHR hoppades över"
+  ],
+  "Autodesk AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Anysystems i Sverige AB": [
+   "webbplatsen i medlemslistan svarar inte – hittade anysys.se via webbsökning (kontrollera)"
   ],
   "AddCIT AB": [
    "ingen karriärsida hittad"
+  ],
+  "Acrelec": [
+   "webbplatsen i medlemslistan svarar inte – använde acrelec.com (kontrollera)"
+  ],
+  "Adlede AB": [
+   "1 annonser för andra arbetsgivare (kunder) bortfiltrerade"
   ],
   "BM System AB": [
    "webbplats svarar inte"
@@ -131,46 +152,66 @@
   "arifiQ Development AB": [
    "ingen karriärsida hittad"
   ],
-  "Awiwo AB": [
+  "B2B IT-Partner AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "ADP Employer Services Sweden": [
+   "6 tjänster utanför Sverige bortfiltrerade"
+  ],
+  "Aura Strategic Consulting AB": [
    "ingen karriärsida hittad"
   ],
   "BeeSmarter AB": [
    "webbplats svarar inte"
   ],
+  "Butiksdatagården": [
+   "webbplatsen blockerar automatiska besök"
+  ],
   "Baltic Spot AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Boomi": [
-   "39 tjänster utanför Sverige i Greenhouse hoppades över",
-   "39 tjänster utanför Sverige i Greenhouse hoppades över"
-  ],
-  "Bredband2 Allmänna IT AB": [
-   "webbplats svarar inte"
-  ],
-  "Broker Mark1 AB": [
-   "ingen karriärsida hittad"
-  ],
-  "BonMill Solutions AB": [
    "ingen karriärsida hittad"
   ],
   "Accenture Solutions AB": [
    "2 annonser utanför tech och angränsande yrken bortfiltrerade"
   ],
-  "Beijmo Intangible Services and Goods AB": [
-   "ingen karriärsida hittad"
+  "Berotec AB": [
+   "webbplatsen blockerar automatiska besök"
   ],
-  "Bxo Solutions AB": [
-   "ingen karriärsida hittad"
+  "Bredband2 Allmänna IT AB": [
+   "webbplats svarar inte"
   ],
-  "Brave Operations AB": [
-   "ingen karriärsida hittad"
+  "Beslutsdata AB": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "BaniTech": [
    "webbplatsen i medlemslistan svarar inte – använde banitech.se (kontrollera)",
    "ingen karriärsida hittad"
   ],
+  "Brave Operations AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "BonMill Solutions AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Beijmo Intangible Services and Goods AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Broker Mark1 AB": [
+   "ingen karriärsida hittad"
+  ],
   "bSeolized AB": [
    "ingen karriärsida hittad"
+  ],
+  "Bxo Solutions AB": [
+   "ingen karriärsida hittad"
+  ],
+  "byBrick Sthlm AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Bluecall app": [
+   "ingen karriärsida hittad"
+  ],
+  "COS Systems AB": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "BRS Software": [
    "webbplatsen i medlemslistan svarar inte – använde brssoftware.com (kontrollera)",
@@ -179,98 +220,89 @@
   "byTrust AB": [
    "ingen karriärsida hittad"
   ],
-  "BRS Networks AB": [
-   "ingen karriärsida hittad"
-  ],
   "CAG MER Consulting AB": [
    "ingen karriärsida hittad"
   ],
-  "Acrelec": [
-   "webbplatsen i medlemslistan svarar inte – använde acrelec.com (kontrollera)"
-  ],
-  "byBrick Sthlm AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Azets Solutions AB": [
-   "1 annonser utanför tech och angränsande yrken bortfiltrerade"
+  "Catalystone Solutions AB": [
+   "1 tjänster utanför Sverige i Teamtailor hoppades över"
   ],
   "Cepheo Sverige AB": [
-   "13 tjänster utanför Sverige i Teamtailor hoppades över"
+   "14 tjänster utanför Sverige i Teamtailor hoppades över"
   ],
   "BT Nordics Sweden AB": [
-   "2 annonser för andra arbetsgivare (kunder) bortfiltrerade",
-   "1 annonser utanför tech och angränsande yrken bortfiltrerade",
-   "1 tjänster utanför Sverige bortfiltrerade"
-  ],
-  "Bluecall app": [
-   "ingen karriärsida hittad"
-  ],
-  "Cardsandmore": [
-   "ingen karriärsida hittad"
+   "1 annonser för andra arbetsgivare (kunder) bortfiltrerade"
   ],
   "Canon Svenska AB": [
    "webbplatsen blockerar automatiska besök"
   ],
-  "COS Systems AB": [
+  "Cardsandmore": [
+   "ingen karriärsida hittad"
+  ],
+  "BRS Networks AB": [
    "ingen karriärsida hittad"
   ],
   "CR Electric Fiber & Kabelteknik AB": [
    "ingen karriärsida hittad"
   ],
-  "City Telecom AB": [
+  "CloCom AB": [
    "ingen karriärsida hittad"
   ],
-  "CloCom AB": [
+  "City Telecom AB": [
    "ingen karriärsida hittad"
   ],
   "Centric Retail Solutions Nordic AB": [
    "ingen karriärsida hittad"
   ],
+  "Azets Solutions AB": [
+   "1 annonser utanför tech och angränsande yrken bortfiltrerade"
+  ],
   "Communisis Sverige AB": [
+   "ingen karriärsida hittad"
+  ],
+  "CogWork": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Clira AB": [
    "ingen karriärsida hittad"
   ],
   "Coment AB": [
    "ingen karriärsida hittad"
   ],
-  "Comintelli Sverige AB": [
-   "webbplats svarar inte"
-  ],
-  "Beslutsdata AB": [
-   "ingen karriärsida hittad"
-  ],
   "Cloud Connected Sweden AB": [
    "ingen karriärsida hittad"
+  ],
+  "Comintelli Sverige AB": [
+   "webbplats svarar inte"
   ],
   "Ciceronen Telekom AB": [
    "ingen karriärsida hittad"
   ],
-  "Com7 Stockholm AB": [
+  "Certified Konsult Sweden AB": [
+   "webbplats svarar inte"
+  ],
+  "Combain Mobile": [
    "ingen karriärsida hittad"
   ],
   "CityFlow Technologies AB": [
    "1 annonser för andra arbetsgivare (kunder) bortfiltrerade"
   ],
-  "Combain Mobile": [
-   "ingen karriärsida hittad"
-  ],
-  "Comaea ECT AB": [
+  "Com7 Stockholm AB": [
    "ingen karriärsida hittad"
   ],
   "Compose Group International AB": [
    "ingen karriärsida hittad"
   ],
-  "Clira AB": [
+  "Controlkeeper AB": [
    "ingen karriärsida hittad"
-  ],
-  "Complete Synergi AB": [
-   "5 tjänster utanför Sverige i BambooHR hoppades över",
-   "5 tjänster utanför Sverige i BambooHR hoppades över"
   ],
   "Compose IT": [
    "ingen karriärsida hittad"
   ],
-  "Controlkeeper AB": [
+  "Comaea ECT AB": [
    "ingen karriärsida hittad"
+  ],
+  "Capgemini Sverige AB": [
+   "1 annonser utanför tech och angränsande yrken bortfiltrerade"
   ],
   "Cygrids Communications AB": [
    "ingen karriärsida hittad"
@@ -278,95 +310,92 @@
   "Crosskey": [
    "2 tjänster utanför Sverige i HR Manager hoppades över"
   ],
+  "CompuGroup Medical Sweden AB": [
+   "webbplatsen i medlemslistan svarar inte – använde cgm.com (kontrollera)"
+  ],
   "DataNova": [
    "ingen karriärsida hittad"
-  ],
-  "Atea Logistics AB": [
-   "22 oklara annonser lästes inte (max 30 per företag)"
   ],
   "Dedicatum Consulting AB": [
    "ingen karriärsida hittad"
   ],
-  "Customer First AB": [
-   "webbplatsen i medlemslistan svarar inte – använde customerfirst.se (kontrollera)"
-  ],
   "Datile IT AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Digital Workforce Svenska AB": [
-   "1 tjänster utanför Sverige i Teamtailor hoppades över"
-  ],
-  "Concentrix IT Services Sweden AB": [
    "ingen karriärsida hittad"
   ],
   "Datacenter Uppsala AB": [
    "ingen karriärsida hittad"
   ],
-  "Atea Sverige AB": [
-   "17 oklara annonser lästes inte (max 30 per företag)"
+  "Digital Workforce Svenska AB": [
+   "1 tjänster utanför Sverige i Teamtailor hoppades över"
   ],
-  "Atea Finance AB": [
-   "17 oklara annonser lästes inte (max 30 per företag)"
+  "Complete Synergi AB": [
+   "3 tjänster utanför Sverige i BambooHR hoppades över",
+   "3 tjänster utanför Sverige i BambooHR hoppades över"
   ],
-  "DriveQ AB": [
-   "webbplats svarar inte"
-  ],
-  "Digital Strategi Skandinavien AB": [
+  "Concentrix IT Services Sweden AB": [
    "ingen karriärsida hittad"
   ],
-  "Adlede AB": [
-   "2 annonser för andra arbetsgivare (kunder) bortfiltrerade",
-   "5 tjänster utanför Sverige bortfiltrerade"
-  ],
-  "DigFab AB": [
+  "Digitraffic infrastruktur AB": [
    "ingen karriärsida hittad"
   ],
   "Delegia AB": [
    "ingen karriärsida hittad"
   ],
-  "Ecoonline AB": [
-   "5 tjänster utanför Sverige i Teamtailor hoppades över",
-   "5 tjänster utanför Sverige i Teamtailor hoppades över",
-   "5 tjänster utanför Sverige i Teamtailor hoppades över"
+  "Digpro Solutions": [
+   "webbplatsen blockerar automatiska besök"
   ],
-  "Digitraffic infrastruktur AB": [
+  "Digital Strategi Skandinavien AB": [
    "ingen karriärsida hittad"
   ],
-  "Careium Sweden AB": [
-   "2 tjänster utanför Sverige bortfiltrerade"
+  "DriveQ AB": [
+   "webbplats svarar inte"
   ],
-  "EKAB Systemservice AB": [
+  "DigFab AB": [
    "ingen karriärsida hittad"
-  ],
-  "CompuGroup Medical Sweden AB": [
-   "webbplatsen i medlemslistan svarar inte – använde cgm.com (kontrollera)"
   ],
   "Dekiru Solutions AB": [
    "ingen karriärsida hittad"
   ],
-  "Capgemini Sverige AB": [
-   "1 annonser utanför tech och angränsande yrken bortfiltrerade"
+  "Ecoonline AB": [
+   "4 tjänster utanför Sverige i Teamtailor hoppades över",
+   "4 tjänster utanför Sverige i Teamtailor hoppades över",
+   "4 tjänster utanför Sverige i Teamtailor hoppades över"
   ],
-  "Enea AB": [
-   "5 tjänster utanför Sverige i Teamtailor hoppades över"
-  ],
-  "Dantek AB": [
+  "EKAB Systemservice AB": [
    "ingen karriärsida hittad"
+  ],
+  "Careium Sweden AB": [
+   "3 tjänster utanför Sverige bortfiltrerade"
+  ],
+  "Atea Finance AB": [
+   "13 oklara annonser lästes inte (max 30 per företag)"
+  ],
+  "Evimeria EMR AB": [
+   "webbplats svarar inte"
   ],
   "Ehra Talent Solutions AB": [
    "2 tjänster utanför Sverige i Teamtailor hoppades över",
    "1 tjänster utanför Sverige i Teamtailor hoppades över",
-   "1 tjänster utanför Sverige i Teamtailor hoppades över"
+   "6 tjänster utanför Sverige i Teamtailor hoppades över"
   ],
-  "eParkera": [
-   "ingen karriärsida hittad"
+  "Enea AB": [
+   "4 tjänster utanför Sverige i Teamtailor hoppades över"
   ],
   "Dustin Sverige AB": [
    "ingen karriärsida hittad"
   ],
-  "Educateit AB": [
-   "webbplatsen i medlemslistan svarar inte – använde educateit.se (kontrollera)",
+  "eParkera": [
    "ingen karriärsida hittad"
+  ],
+  "Enghouse Interactive AB": [
+   "webbplats svarar inte"
+  ],
+  "DXC Technology Sverige AB": [
+   "1 annonser för andra arbetsgivare (kunder) bortfiltrerade",
+   "10 tjänster utanför Sverige bortfiltrerade"
+  ],
+  "Educateit AB": [
+   "webbplats svarar inte"
   ],
   "El-Info i Växjö AB": [
    "ingen karriärsida hittad"
@@ -374,41 +403,38 @@
   "Evidente Sweden AB": [
    "webbplats svarar inte"
   ],
+  "Atea Sverige AB": [
+   "11 oklara annonser lästes inte (max 30 per företag)"
+  ],
   "Everspring": [
-   "ingen karriärsida hittad"
-  ],
-  "Evimeria EMR AB": [
-   "webbplatsen i medlemslistan svarar inte – hittade webdoc.com via webbsökning (kontrollera)"
-  ],
-  "Excosoft AB": [
    "ingen karriärsida hittad"
   ],
   "Everon Sverige AB": [
    "ingen karriärsida hittad"
   ],
-  "Extenda Retail AB": [
-   "1 tjänster utanför Sverige i Teamtailor hoppades över"
+  "Excosoft AB": [
+   "ingen karriärsida hittad"
   ],
-  "EDP Consult AB": [
-   "16 tjänster utanför Sverige i Recruitee hoppades över"
+  "Extenda Retail AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Facebook": [
+   "webbplats svarar inte"
   ],
   "Epitech AB": [
    "ingen karriärsida hittad"
   ],
-  "Facebook": [
+  "Dantek AB": [
    "webbplats svarar inte"
+  ],
+  "EDP Consult AB": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "eXtraOrdinary service Sweden AB": [
    "ingen karriärsida hittad"
   ],
   "Financial Solutions Metafore AB": [
    "ingen karriärsida hittad"
-  ],
-  "DF IT AB": [
-   "3 annonser för andra arbetsgivare (kunder) bortfiltrerade"
-  ],
-  "DXC Technology Sverige AB": [
-   "13 tjänster utanför Sverige bortfiltrerade"
   ],
   "FP Digital AB": [
    "ingen karriärsida hittad"
@@ -422,27 +448,26 @@
   "Flattr AB": [
    "ingen karriärsida hittad"
   ],
-  "Foxway AB": [
-   "9 tjänster utanför Sverige i Teamtailor hoppades över"
-  ],
-  "Freja eID": [
-   "ingen karriärsida hittad"
-  ],
   "Fusion Support AB": [
    "ingen karriärsida hittad"
   ],
   "Fujitsu Sweden AB": [
    "webbplatsen blockerar automatiska besök"
   ],
+  "Freja eID": [
+   "ingen karriärsida hittad"
+  ],
+  "Epical Sweden AB": [
+   "webbplatsen i medlemslistan svarar inte – hittade epicalgroup.com via webbsökning (kontrollera)"
+  ],
   "Frontwalker ADM AB": [
    "ingen karriärsida hittad"
   ],
-  "Enghouse Interactive AB": [
-   "webbplatsen i medlemslistan svarar inte – hittade enghouseinteractive.com via webbsökning (kontrollera)",
-   "ingen karriärsida hittad"
+  "Further AB": [
+   "webbplatsen blockerar automatiska besök"
   ],
-  "Generic Sweden AB (publ)": [
-   "ingen karriärsida hittad"
+  "Foxway AB": [
+   "9 tjänster utanför Sverige i Teamtailor hoppades över"
   ],
   "Google": [
    "webbplats svarar inte"
@@ -450,50 +475,69 @@
   "Geomatikk": [
    "webbplats svarar inte"
   ],
+  "Generic Sweden AB (publ)": [
+   "ingen karriärsida hittad"
+  ],
   "Gulliksen Consulting AB": [
    "ingen karriärsida hittad"
   ],
   "HOUSE OF SRI LANKA AB": [
    "ingen karriärsida hittad"
   ],
-  "Epical Sweden AB": [
-   "webbplatsen i medlemslistan svarar inte – hittade epicalgroup.com via webbsökning (kontrollera)"
-  ],
-  "Gopio Holding AB": [
-   "ingen karriärsida hittad"
-  ],
   "Habbie HealthTech AB": [
    "ingen karriärsida hittad"
   ],
-  "HPI Health Profile Institute AB": [
-   "webbplatsen i medlemslistan svarar inte – hittade hpi.se via webbsökning (kontrollera)"
+  "Gs1 Sweden AB": [
+   "webbplatsen blockerar automatiska besök"
   ],
-  "Hepro Care AB": [
+  "Gopio Holding AB": [
    "ingen karriärsida hittad"
   ],
   "Hillside Nordic": [
    "ingen karriärsida hittad"
   ],
-  "High Performance Systems Svenska AB": [
+  "Hepro Care AB": [
    "ingen karriärsida hittad"
+  ],
+  "High Performance Systems Svenska AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "HiQ Mälardalen AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "HPI Health Profile Institute AB": [
+   "webbplatsen i medlemslistan svarar inte – hittade hpi.se via webbsökning (kontrollera)"
   ],
   "Hexaware Technologies Nordic AB": [
    "webbplats svarar inte"
   ],
-  "Flowy Information AB": [
-   "webbplats svarar inte"
+  "Hjtech": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Giesecke+Devrient Mobile Security Sweden AB": [
+   "webbplatsen i medlemslistan svarar inte – hittade gi-de.com via webbsökning (kontrollera)"
   ],
   "Hoist Group Holding Intressenter AB": [
    "11 tjänster utanför Sverige i SmartRecruiters hoppades över"
   ],
-  "Hemmersbach Sweden AB": [
-   "4 tjänster utanför Sverige bortfiltrerade"
+  "Flowy Information AB": [
+   "webbplats svarar inte"
+  ],
+  "Hovstadius Gruppen AB": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "Hypernode AB": [
    "ingen karriärsida hittad"
   ],
   "Humanit Stockholm AB": [
    "webbplatsen i medlemslistan svarar inte – hittade humanit.se via webbsökning (kontrollera)"
+  ],
+  "Boomi": [
+   "43 tjänster utanför Sverige i Greenhouse hoppades över",
+   "43 tjänster utanför Sverige i Greenhouse hoppades över",
+   "43 tjänster utanför Sverige i Greenhouse hoppades över",
+   "43 tjänster utanför Sverige i Greenhouse hoppades över",
+   "1 tjänster utanför Sverige bortfiltrerade"
   ],
   "IMPACT Commerce AB": [
    "6 tjänster utanför Sverige i Teamtailor hoppades över",
@@ -503,11 +547,20 @@
   "Hybrid Solutions AB": [
    "ingen karriärsida hittad"
   ],
+  "Hemmersbach Sweden AB": [
+   "3 tjänster utanför Sverige bortfiltrerade"
+  ],
   "Institutet för informationsteknologi": [
-   "ingen karriärsida hittad"
+   "webbplatsen blockerar automatiska besök"
   ],
   "ITM Centina Consult AB": [
    "webbplats svarar inte"
+  ],
+  "Inexchange Factorum AB": [
+   "1 tjänster utanför Sverige i Teamtailor hoppades över"
+  ],
+  "IT System i Dalarna AB": [
+   "ingen karriärsida hittad"
   ],
   "IFS Sverige AB": [
    "webbplatsen blockerar automatiska besök"
@@ -515,17 +568,22 @@
   "IFS": [
    "webbplatsen blockerar automatiska besök"
   ],
-  "IT System i Dalarna AB": [
-   "ingen karriärsida hittad"
+  "ITC Network": [
+   "webbplatsen blockerar automatiska besök"
   ],
-  "Giesecke+Devrient Mobile Security Sweden AB": [
-   "webbplatsen i medlemslistan svarar inte – hittade gi-de.com via webbsökning (kontrollera)",
-   "3 tjänster utanför Sverige bortfiltrerade"
+  "Consid S5 AB": [
+   "webbplatsen i medlemslistan svarar inte – hittade consid.com via webbsökning (kontrollera)"
   ],
-  "ITM Nordic AB": [
-   "ingen karriärsida hittad"
+  "Imployy AB": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "InfoURGE AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Infodesk Sweden AB": [
+   "ingen karriärsida hittad"
+  ],
+  "ITM Nordic AB": [
    "ingen karriärsida hittad"
   ],
   "ITmaskinen.se AB": [
@@ -534,57 +592,51 @@
   "Industrial And Financial Systems, Ifs AB": [
    "webbplatsen blockerar automatiska besök"
   ],
-  "Infodesk Sweden AB": [
+  "Innotel AB": [
+   "webbplats svarar inte"
+  ],
+  "Infostat AB": [
    "ingen karriärsida hittad"
+  ],
+  "Airbus Defence and Space, Secure Land Communication": [
+   "1 annonser för andra arbetsgivare (kunder) bortfiltrerade",
+   "4 tjänster utanför Sverige bortfiltrerade"
+  ],
+  "Infrasec Sweden AB": [
+   "ingen karriärsida hittad"
+  ],
+  "CGI Sverige AB": [
+   "1 tjänster utanför Sverige i Njoyn hoppades över",
+   "1 tjänster utanför Sverige i Njoyn hoppades över",
+   "47 tjänster utanför Sverige i Njoyn hoppades över",
+   "53 oklara annonser lästes inte (max 30 per företag)",
+   "3 tjänster utanför Sverige bortfiltrerade"
+  ],
+  "InfraCom Zedcom AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Infosys": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Interactive Health Group In Stockholm AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Iptor Sweden AB": [
+   "2 tjänster utanför Sverige i Teamtailor hoppades över",
+   "2 tjänster utanför Sverige i Teamtailor hoppades över"
   ],
   "GlobalConnect AB": [
    "1 annonser utanför tech och angränsande yrken bortfiltrerade",
    "1 tjänster utanför Sverige bortfiltrerade"
   ],
-  "Infostat AB": [
-   "ingen karriärsida hittad"
+  "International Computer Development Icd i Skellef": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "Hos Bois AB": [
    "webbplatsen i medlemslistan svarar inte – hittade hosbois.se via webbsökning (kontrollera)",
    "ingen karriärsida hittad"
   ],
-  "Innotel AB": [
-   "webbplats svarar inte"
-  ],
-  "Infosys": [
-   "webbplatsen blockerar automatiska besök"
-  ],
-  "Infrasec Sweden AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Hewlett Packard Enterprise Sverige AB": [
-   "webbplats svarar inte"
-  ],
-  "InfraCom Zedcom AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Airbus Defence and Space, Secure Land Communication": [
-   "1 annonser för andra arbetsgivare (kunder) bortfiltrerade",
-   "2 tjänster utanför Sverige bortfiltrerade"
-  ],
-  "IGT Sweden Interactive AB": [
-   "webbplatsen i medlemslistan svarar inte – hittade igt.com via webbsökning (kontrollera)"
-  ],
-  "Interactive Health Group In Stockholm AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Consid S5 AB": [
-   "webbplatsen i medlemslistan svarar inte – hittade consid.com via webbsökning (kontrollera)"
-  ],
-  "Infosoc Rättsdata AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Iptor Sweden AB": [
-   "1 tjänster utanför Sverige i Teamtailor hoppades över",
-   "1 tjänster utanför Sverige i Teamtailor hoppades över"
-  ],
-  "Infosoc Quality AB": [
-   "webbplatsen i medlemslistan svarar inte – hittade infosoc.se via webbsökning (kontrollera)",
+  "IntraPhone Solutions AB": [
    "ingen karriärsida hittad"
   ],
   "Infor (Sweden) AB": [
@@ -593,237 +645,238 @@
   "InformationsTeknik i Norrbotten AB": [
    "ingen karriärsida hittad"
   ],
-  "Ideact AB": [
-   "ingen karriärsida hittad"
-  ],
-  "IntraPhone Solutions AB": [
-   "ingen karriärsida hittad"
-  ],
   "Inserve Technology AB": [
    "ingen karriärsida hittad"
   ],
-  "IBM Svenska AB": [
-   "28 oklara annonser lästes inte (max 30 per företag)"
-  ],
   "Intric AB": [
-   "2 tjänster utanför Sverige i Teamtailor hoppades över"
+   "3 tjänster utanför Sverige i Teamtailor hoppades över"
   ],
-  "Hydratronics AB": [
-   "webbplatsen i medlemslistan svarar inte – använde hydratronics.com (kontrollera)"
+  "Infosoc Quality AB": [
+   "webbplatsen i medlemslistan svarar inte – hittade infosoc.se via webbsökning (kontrollera)",
+   "ingen karriärsida hittad"
   ],
-  "Infometric": [
+  "Infosoc Rättsdata AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Cree Sweden AB": [
+   "4 annonser för andra arbetsgivare (kunder) bortfiltrerade",
+   "4 tjänster utanför Sverige bortfiltrerade"
+  ],
+  "Itelligence": [
    "webbplats svarar inte"
   ],
-  "Installationsgruppen i Stockholm AB": [
+  "Ideact AB": [
    "ingen karriärsida hittad"
   ],
   "IntraKey": [
    "ingen karriärsida hittad"
+  ],
+  "Infometric": [
+   "webbplats svarar inte"
+  ],
+  "Hewlett Packard Enterprise Sverige AB": [
+   "webbplats svarar inte"
+  ],
+  "IoT Open AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Kleri StorSafe AB": [
+   "3 tjänster utanför Sverige i Teamtailor hoppades över"
   ],
   "JG Optotech AB": [
    "webbplatsen i medlemslistan svarar inte – använde jgoptotech.com (kontrollera)",
    "ingen karriärsida hittad"
   ],
   "JobOffice AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Interdo Aktiebolag": [
    "ingen karriärsida hittad"
   ],
-  "Junglemap AB": [
-   "ingen karriärsida hittad"
-  ],
-  "IoT Open AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Infobyte": [
+  "Installationsgruppen i Stockholm AB": [
    "ingen karriärsida hittad"
   ],
   "Keynet Sweden AB": [
    "ingen karriärsida hittad"
   ],
-  "iBinder Sverige AB": [
-   "ingen karriärsida hittad"
+  "Hydratronics AB": [
+   "webbplatsen i medlemslistan svarar inte – använde hydratronics.com (kontrollera)"
   ],
-  "Interdo Aktiebolag": [
-   "ingen karriärsida hittad"
+  "Iver Sverige AB": [
+   "webbplatsen i medlemslistan svarar inte – använde iver.com (kontrollera)"
   ],
-  "Itelligence": [
+  "Infobyte": [
    "ingen karriärsida hittad"
   ],
   "itm8 Sverige AB": [
    "webbplatsen i medlemslistan svarar inte – använde itm8.se (kontrollera)"
   ],
-  "Iver Sverige AB": [
-   "webbplatsen i medlemslistan svarar inte – använde iver.com (kontrollera)"
+  "IGT Sweden Interactive AB": [
+   "webbplatsen i medlemslistan svarar inte – hittade igt.com via webbsökning (kontrollera)",
+   "1 tjänster utanför Sverige bortfiltrerade"
   ],
-  "Jahopp AB": [
+  "Junglemap AB": [
+   "ingen karriärsida hittad"
+  ],
+  "iBinder Sverige AB": [
    "ingen karriärsida hittad"
   ],
   "Kafit AB": [
    "ingen karriärsida hittad"
   ],
+  "Jahopp AB": [
+   "ingen karriärsida hittad"
+  ],
   "Knightec Group Software and Cloud AB": [
-   "23 tjänster utanför Sverige i Teamtailor hoppades över"
-  ],
-  "Helmsman Consulting AB": [
-   "webbplatsen i medlemslistan svarar inte – hittade helmsman.se via webbsökning (kontrollera)",
-   "ingen karriärsida hittad"
-  ],
-  "Flowbird AB": [
-   "59 tjänster utanför Sverige i Ashby hoppades över",
-   "59 tjänster utanför Sverige i Ashby hoppades över",
-   "2 annonser för andra arbetsgivare (kunder) bortfiltrerade",
-   "2 tjänster utanför Sverige bortfiltrerade"
-  ],
-  "Cree Sweden AB": [
-   "3 annonser för andra arbetsgivare (kunder) bortfiltrerade",
-   "5 tjänster utanför Sverige bortfiltrerade"
-  ],
-  "Kompetensvy AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Knowit Core Syd AB": [
-   "1 annonser utanför tech och angränsande yrken bortfiltrerade"
-  ],
-  "Komplett.se": [
-   "ingen karriärsida hittad"
-  ],
-  "LEDtec": [
-   "ingen karriärsida hittad"
-  ],
-  "Knowit Connectivity AB": [
-   "1 annonser utanför tech och angränsande yrken bortfiltrerade"
-  ],
-  "LENVO AB": [
-   "ingen karriärsida hittad"
-  ],
-  "LNW Sweden AB": [
-   "webbplatsen i medlemslistan svarar inte – hittade lnw.com via webbsökning (kontrollera)"
-  ],
-  "LM Layer & Mesh AB": [
-   "ingen karriärsida hittad"
+   "26 tjänster utanför Sverige i Teamtailor hoppades över"
   ],
   "Kodak Nordic AB": [
    "webbplatsen i medlemslistan svarar inte – använde kodak.com (kontrollera)",
    "2 tjänster utanför Sverige bortfiltrerade"
   ],
-  "Lantero Visselblåsarsystem": [
+  "Kompetensvy AB": [
    "ingen karriärsida hittad"
   ],
-  "Knowit Secure Solutions AB": [
-   "1 annonser utanför tech och angränsande yrken bortfiltrerade"
+  "Kringdata AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Komplett.se": [
+   "ingen karriärsida hittad"
+  ],
+  "Larm & Säkerhet": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Flowbird AB": [
+   "60 tjänster utanför Sverige i Ashby hoppades över",
+   "60 tjänster utanför Sverige i Ashby hoppades över",
+   "2 annonser för andra arbetsgivare (kunder) bortfiltrerade",
+   "2 tjänster utanför Sverige bortfiltrerade"
+  ],
+  "LENVO AB": [
+   "ingen karriärsida hittad"
+  ],
+  "LM Layer & Mesh AB": [
+   "ingen karriärsida hittad"
+  ],
+  "LNW Sweden AB": [
+   "webbplatsen i medlemslistan svarar inte – hittade lnw.com via webbsökning (kontrollera)"
+  ],
+  "LANCom": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Helmsman Consulting AB": [
+   "webbplatsen i medlemslistan svarar inte – hittade helmsman.se via webbsökning (kontrollera)",
+   "ingen karriärsida hittad"
+  ],
+  "Lecip Arcontia AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Lantero Visselblåsarsystem": [
+   "ingen karriärsida hittad"
   ],
   "Left is Right": [
    "ingen karriärsida hittad"
   ],
-  "Limavi AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Knowit": [
-   "1 annonser utanför tech och angränsande yrken bortfiltrerade"
-  ],
   "Locka Software AB": [
    "webbplats svarar inte"
   ],
-  "Knowit Digital Management AB": [
-   "1 annonser utanför tech och angränsande yrken bortfiltrerade"
-  ],
-  "Knowit Cybersecurity & Law": [
-   "1 annonser utanför tech och angränsande yrken bortfiltrerade"
-  ],
-  "LNKW Entreprenad AB": [
+  "Limavi AB": [
    "ingen karriärsida hittad"
   ],
-  "Lumera AB": [
-   "webbplats svarar inte"
-  ],
-  "Knowit Solutions Linköping Aktiebolag": [
-   "1 annonser utanför tech och angränsande yrken bortfiltrerade"
-  ],
-  "MLT = ML TeleCom AB": [
+  "LNKW Entreprenad AB": [
    "ingen karriärsida hittad"
   ],
   "LogTrade Technology AB": [
    "ingen karriärsida hittad"
   ],
-  "Mercell Sverige AB": [
-   "5 tjänster utanför Sverige i Teamtailor hoppades över"
+  "MLT = ML TeleCom AB": [
+   "ingen karriärsida hittad"
   ],
-  "Knowit Test Solutions AB": [
-   "1 annonser utanför tech och angränsande yrken bortfiltrerade"
+  "Lumera AB": [
+   "webbplats svarar inte"
   ],
-  "Meditude": [
+  "MSTV": [
    "ingen karriärsida hittad"
   ],
   "Mediateknik i Varberg AB": [
    "ingen karriärsida hittad"
   ],
-  "MSTV": [
+  "Lenovo (Sweden) AB": [
+   "1 tjänster utanför Sverige bortfiltrerade"
+  ],
+  "Meditude": [
    "ingen karriärsida hittad"
   ],
   "MagiCAD Group AB": [
    "webbplats svarar inte"
   ],
+  "Mercell Sverige AB": [
+   "5 tjänster utanför Sverige i Teamtailor hoppades över"
+  ],
+  "Linköping Science Park AB": [
+   "ingen karriärsida hittad"
+  ],
   "Modern IT i Stockholm AB": [
    "webbplats svarar inte"
   ],
-  "Linköping Science Park AB": [
+  "Mividas Video Solutions AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Multisoft AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Melius IT AB": [
    "ingen karriärsida hittad"
   ],
   "Moonlighting Industries AB": [
    "ingen karriärsida hittad"
   ],
+  "NYCE Solutions AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
   "mySafety Group AB": [
    "ingen karriärsida hittad"
   ],
-  "Melius IT AB": [
+  "NTEKRL AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Netropolis Aktiebolag": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Mon 7 Consulting AB": [
    "ingen karriärsida hittad"
   ],
   "Mysoft AB": [
    "ingen karriärsida hittad"
   ],
-  "Mon 7 Consulting AB": [
-   "ingen karriärsida hittad"
+  "Network Projectum": [
+   "webbplatsen blockerar automatiska besök"
   ],
-  "NYCE Solutions AB": [
-   "1 tjänster utanför Sverige i Teamtailor hoppades över"
-  ],
-  "Netsmart AB": [
-   "ingen karriärsida hittad"
+  "NewsMachine AB": [
+   "webbplats svarar inte"
   ],
   "N'gager": [
    "ingen karriärsida hittad"
   ],
-  "Mitronic AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Mitronic IT Services AB": [
-   "webbplatsen i medlemslistan svarar inte – hittade mitronic.se via webbsökning (kontrollera)",
-   "ingen karriärsida hittad"
-  ],
-  "CGI Sverige AB": [
-   "1 tjänster utanför Sverige i Njoyn hoppades över",
-   "1 tjänster utanför Sverige i Njoyn hoppades över",
-   "50 tjänster utanför Sverige i Njoyn hoppades över",
-   "40 oklara annonser lästes inte (max 30 per företag)",
-   "1 tjänster utanför Sverige bortfiltrerade"
-  ],
-  "mnemonic AB": [
-   "5 tjänster utanför Sverige i Teamtailor hoppades över",
-   "5 tjänster utanför Sverige i Teamtailor hoppades över"
-  ],
-  "NewsMachine AB": [
-   "webbplatsen i medlemslistan svarar inte – hittade market.newsmachine.com via webbsökning (kontrollera)",
+  "Netsmart AB": [
    "ingen karriärsida hittad"
   ],
   "Network Expertise Sweden AB": [
    "ingen karriärsida hittad"
   ],
+  "mnemonic AB": [
+   "5 tjänster utanför Sverige i Teamtailor hoppades över"
+  ],
+  "Mic Nordic AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Nilex i Helsingborg AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
   "Mobilaris": [
    "webbplatsen blockerar automatiska besök"
   ],
-  "Netropolis Aktiebolag": [
-   "ingen karriärsida hittad"
-  ],
-  "Mic Nordic AB": [
+  "Nez AB": [
    "ingen karriärsida hittad"
   ],
   "Netpublicator": [
@@ -832,32 +885,41 @@
   "NILAN Engineering AB": [
    "ingen karriärsida hittad"
   ],
-  "Nez AB": [
-   "ingen karriärsida hittad"
+  "Nordlo Advance AB": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "Nore Technology AB": [
-   "ingen karriärsida hittad"
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Nordigate AB": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "Nokia": [
    "webbplatsen blockerar automatiska besök"
   ],
-  "Nordic Integration-Works AB": [
+  "Northfork AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Mitronic AB": [
    "ingen karriärsida hittad"
   ],
-  "Nordic Defender AB": [
-   "webbplatsen i medlemslistan svarar inte – hittade nordicdefender.com via webbsökning (kontrollera)",
+  "NovaCast Systems AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Mitronic IT Services AB": [
+   "webbplatsen i medlemslistan svarar inte – hittade mitronic.se via webbsökning (kontrollera)",
+   "ingen karriärsida hittad"
+  ],
+  "Novator Solutions AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Nordic Integration-Works AB": [
    "ingen karriärsida hittad"
   ],
   "NSI": [
    "ingen karriärsida hittad"
   ],
   "Nevecka AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Nilex i Helsingborg AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Nobicon Nordic AB": [
    "ingen karriärsida hittad"
   ],
   "OED Blockchain AB": [
@@ -867,10 +929,17 @@
    "webbplatsen i medlemslistan svarar inte – använde marlink.se (kontrollera)",
    "ingen karriärsida hittad"
   ],
-  "OPEN POS Sweden AB": [
+  "Nobicon Nordic AB": [
    "ingen karriärsida hittad"
   ],
-  "Northfork AB": [
+  "One CC AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "OneCo Networks AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Nordic Defender AB": [
+   "webbplatsen i medlemslistan svarar inte – hittade nordicdefender.com via webbsökning (kontrollera)",
    "ingen karriärsida hittad"
   ],
   "Nova Software AB": [
@@ -880,67 +949,103 @@
   "Omnitor AB": [
    "ingen karriärsida hittad"
   ],
-  "Orange Business Sweden AB": [
-   "23 tjänster utanför Sverige i Teamtailor hoppades över"
+  "OPEN POS Sweden AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Pedab Solution Sales AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "PEDAB Group AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "PEDAB Sweden AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Onitio Solutions Sverige AB": [
+   "webbplats svarar inte"
+  ],
+  "PEDAB Finance AB": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "OGRAFY Group AB": [
    "webbplatsen i medlemslistan svarar inte – använde ografy.com (kontrollera)",
    "ingen karriärsida hittad"
   ],
-  "Ntt Security (Sweden) AB": [
-   "webbplatsen i medlemslistan svarar inte – hittade samurai.by.security.ntt via webbsökning (kontrollera)",
+  "Projektorspecialisten i Sverige AB": [
    "ingen karriärsida hittad"
+  ],
+  "Opticon Sensors Nordic AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Pedab Logistics AB": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "Papirfly AB": [
    "5 tjänster utanför Sverige i Teamtailor hoppades över"
   ],
-  "PartnerSec AB": [
-   "ingen karriärsida hittad"
+  "Pedab Retail Services AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Pilotfish Networks AB": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "PLM Group Sverige AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Nexer Insight AB": [
+   "1 annonser för andra arbetsgivare (kunder) bortfiltrerade"
+  ],
+  "Orientalent AB": [
+   "1 annonser för andra arbetsgivare (kunder) bortfiltrerade"
+  ],
+  "Ntt Security (Sweden) AB": [
+   "webbplatsen i medlemslistan svarar inte – hittade samurai.by.security.ntt via webbsökning (kontrollera)",
+   "ingen karriärsida hittad"
+  ],
+  "PartnerSec AB": [
    "ingen karriärsida hittad"
   ],
   "Pausit AB": [
    "ingen karriärsida hittad"
   ],
-  "Onitio Solutions Sverige AB": [
-   "webbplats svarar inte"
+  "Prime Mobile": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Presector AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Prog-It AB": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "Mashie FoodTech Solutions AB": [
    "webbplats svarar inte"
   ],
-  "Phoniro AB": [
-   "webbplatsen i medlemslistan svarar inte – hittade intelligentcare.com via webbsökning (kontrollera)"
-  ],
-  "Projektorspecialisten i Sverige AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Prog-It AB": [
-   "2 tjänster utanför Sverige i Teamtailor hoppades över"
-  ],
   "OptoSweden AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Presector AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Prime Mobile": [
-   "webbplatsen blockerar automatiska besök"
-  ],
-  "Primotek": [
-   "ingen karriärsida hittad"
-  ],
-  "Netadmin System i Sverige AB": [
-   "webbplatsen i medlemslistan svarar inte – hittade netadminsystems.com via webbsökning (kontrollera)"
-  ],
-  "Orientalent AB": [
-   "1 annonser för andra arbetsgivare (kunder) bortfiltrerade"
-  ],
-  "Publit": [
    "ingen karriärsida hittad"
   ],
   "Prenax AB": [
    "ingen karriärsida hittad"
+  ],
+  "Q Professionals AB": [
+   "webbplats svarar inte"
+  ],
+  "Orange Business Sweden AB": [
+   "24 tjänster utanför Sverige i Teamtailor hoppades över"
+  ],
+  "QRIOS Engineering AB": [
+   "webbplats svarar inte"
+  ],
+  "Publit": [
+   "ingen karriärsida hittad"
+  ],
+  "Qrios Cloud AB": [
+   "webbplats svarar inte"
+  ],
+  "Primotek": [
+   "ingen karriärsida hittad"
+  ],
+  "Qrios DiversIT AB": [
+   "webbplats svarar inte"
   ],
   "Produt Solutions AB": [
    "ingen karriärsida hittad"
@@ -948,58 +1053,55 @@
   "Proxio Systems AB": [
    "ingen karriärsida hittad"
   ],
-  "QRIOS Engineering AB": [
-   "webbplats svarar inte"
-  ],
-  "NEC Scandinavia AB": [
-   "webbplats svarar inte"
-  ],
-  "Qrios Cloud AB": [
-   "webbplats svarar inte"
-  ],
-  "Q Professionals AB": [
-   "webbplats svarar inte"
-  ],
-  "Qrios DiversIT AB": [
+  "QRTECH AB": [
    "webbplats svarar inte"
   ],
   "Questback Sweden": [
    "webbplatsen i medlemslistan svarar inte – använde questback.com (kontrollera)"
   ],
-  "QRTECH AB": [
-   "webbplats svarar inte"
-  ],
   "Provectum System AB": [
    "ingen karriärsida hittad"
   ],
-  "Nordcloud Hosting Sweden AB": [
-   "24 oklara annonser lästes inte (max 30 per företag)"
+  "NEC Scandinavia AB": [
+   "webbplats svarar inte"
   ],
-  "Railit Tracker AB": [
-   "ingen karriärsida hittad"
-  ],
-  "OpenUniverse AB": [
-   "2 annonser för andra arbetsgivare (kunder) bortfiltrerade"
-  ],
-  "Rebnis Hotel Systems": [
-   "ingen karriärsida hittad"
-  ],
-  "Recipify AB": [
-   "ingen karriärsida hittad"
-  ],
-  "REAL anno 1991 AB": [
-   "ingen karriärsida hittad"
+  "Netadmin System i Sverige AB": [
+   "webbplatsen i medlemslistan svarar inte – hittade netadminsystems.com via webbsökning (kontrollera)"
   ],
   "Qualipro AB": [
    "ingen karriärsida hittad"
   ],
-  "Redfield AB": [
+  "Railit Tracker AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Nordcloud Hosting Sweden AB": [
+   "27 oklara annonser lästes inte (max 30 per företag)"
+  ],
+  "Rationell Mikro Teknik Rolf Ohlsson AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "REAL anno 1991 AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Rebnis Hotel Systems": [
    "ingen karriärsida hittad"
   ],
   "R Isaksson Teknik AB": [
    "ingen karriärsida hittad"
   ],
+  "Qualipro Consulting AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Redfield AB": [
+   "ingen karriärsida hittad"
+  ],
   "Rejoin Telematics AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Rackfish AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Recipify AB": [
    "ingen karriärsida hittad"
   ],
   "Qnova Systems AB": [
@@ -1011,46 +1113,57 @@
   "Retail Data Sundsvall AB": [
    "ingen karriärsida hittad"
   ],
+  "Randstad Consulting AB": [
+   "1 annonser utanför tech och angränsande yrken bortfiltrerade"
+  ],
   "Research Automators Sweden AB": [
    "webbplatsen i medlemslistan svarar inte – använde researchautomators.se (kontrollera)",
    "ingen karriärsida hittad"
   ],
-  "Rackfish AB": [
-   "webbplatsen i medlemslistan svarar inte – använde rackfish.com (kontrollera)",
-   "ingen karriärsida hittad"
-  ],
-  "Q-Free Sverige AB": [
-   "ingen karriärsida hittad"
+  "Pulsen Production AB": [
+   "1 annonser för andra arbetsgivare (kunder) bortfiltrerade"
   ],
   "Rymdweb AB": [
    "webbplatsen i medlemslistan svarar inte – använde rymdweb.com (kontrollera)",
    "ingen karriärsida hittad"
   ],
-  "Resolutor AB": [
-   "ingen karriärsida hittad"
+  "StjärnaFyrkant Umeå/Skellefteå": [
+   "webbplatsen blockerar automatiska besök"
   ],
-  "Rvid AB": [
-   "ingen karriärsida hittad"
-  ],
-  "SEYC Sweden AB": [
-   "webbplats svarar inte"
+  "Randstad AB": [
+   "1 annonser utanför tech och angränsande yrken bortfiltrerade"
   ],
   "Rhoda Engineering AB": [
    "ingen karriärsida hittad"
   ],
   "Planview": [
-   "webbplatsen i medlemslistan svarar inte – använde planview.com (kontrollera)"
+   "webbplatsen i medlemslistan svarar inte – använde planview.com (kontrollera)",
+   "1 tjänster utanför Sverige bortfiltrerade"
+  ],
+  "OpenUniverse AB": [
+   "2 annonser för andra arbetsgivare (kunder) bortfiltrerade"
+  ],
+  "SEYC Sweden AB": [
+   "webbplats svarar inte"
+  ],
+  "STV": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Rvid AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Seidor Nordics AB": [
+   "webbplats svarar inte"
+  ],
+  "Serveyou AB": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "Safetytech i Väst AB": [
    "ingen karriärsida hittad"
   ],
   "Ridango AB": [
    "5 tjänster utanför Sverige i BambooHR hoppades över",
-   "5 tjänster utanför Sverige i BambooHR hoppades över",
    "5 tjänster utanför Sverige i BambooHR hoppades över"
-  ],
-  "Serveyou AB": [
-   "ingen karriärsida hittad"
   ],
   "SthlmTechPartner": [
    "ingen karriärsida hittad"
@@ -1058,49 +1171,46 @@
   "Scoodia": [
    "ingen karriärsida hittad"
   ],
-  "Pulsen Production AB": [
-   "1 annonser för andra arbetsgivare (kunder) bortfiltrerade"
-  ],
-  "Seidor Nordics AB": [
-   "webbplats svarar inte"
-  ],
-  "Secure State Group AB": [
-   "webbplats svarar inte"
-  ],
   "Signicat AB": [
    "7 tjänster utanför Sverige i Teamtailor hoppades över"
   ],
-  "Servicon Sweden AB": [
-   "ingen karriärsida hittad"
+  "Sigma Industry West AB": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "Signalstyrkan AB": [
    "ingen karriärsida hittad"
   ],
-  "Orange Business AB": [
-   "webbplatsen i medlemslistan svarar inte – hittade orange-business.com via webbsökning (kontrollera)",
-   "23 tjänster utanför Sverige i Teamtailor hoppades över"
-  ],
-  "Smartr": [
+  "Servicon Sweden AB": [
    "ingen karriärsida hittad"
-  ],
-  "OneCo Networks AB": [
-   "1 tjänster utanför Sverige i HR Manager hoppades över"
-  ],
-  "Scientific Games": [
-   "webbplats svarar inte"
   ],
   "SLI Education AB": [
    "webbplatsen i medlemslistan svarar inte – använde slieducation.se (kontrollera)",
    "ingen karriärsida hittad"
+  ],
+  "Smartr": [
+   "ingen karriärsida hittad"
+  ],
+  "Softronic CM1 AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Secure State Group AB": [
+   "webbplats svarar inte"
+  ],
+  "Orange Business AB": [
+   "webbplatsen i medlemslistan svarar inte – hittade orange-business.com via webbsökning (kontrollera)",
+   "24 tjänster utanför Sverige i Teamtailor hoppades över"
+  ],
+  "Softronic Dokumenthantering AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Scientific Games": [
+   "webbplats svarar inte"
   ],
   "Snille Networks AB": [
    "ingen karriärsida hittad"
   ],
   "Spaider AB": [
    "webbplats svarar inte"
-  ],
-  "Reach Consulting": [
-   "webbplatsen i medlemslistan svarar inte – hittade b3.se via webbsökning (kontrollera)"
   ],
   "Sony Nordic (Sweden), Filial till Sony Europe B.V.(NL)": [
    "webbplatsen blockerar automatiska besök"
@@ -1112,79 +1222,87 @@
    "ingen karriärsida hittad"
   ],
   "Svenska Driftgruppen AB": [
-   "ingen karriärsida hittad"
+   "webbplatsen blockerar automatiska besök"
   ],
   "Solid Networks": [
-   "webbplatsen i medlemslistan svarar inte – använde solidnetworks.ai (kontrollera)",
-   "ingen karriärsida hittad"
+   "webbplatsen i medlemslistan svarar inte – använde solidnetworks.se (kontrollera)"
+  ],
+  "Sverok Admin AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Systematiq": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "Substorm AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Svenska Stadsnätsföreningens Servicebolag AB": [
    "ingen karriärsida hittad"
   ],
   "Telecitygroup Scandinavia AB": [
    "webbplats svarar inte"
   ],
+  "Svenska Stadsnätsföreningens Servicebolag AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Reach Consulting": [
+   "webbplatsen i medlemslistan svarar inte – hittade b3.se via webbsökning (kontrollera)"
+  ],
   "Svensk skadereglering AB": [
    "webbplatsen i medlemslistan svarar inte – hittade svenskskadereglering.se via webbsökning (kontrollera)",
    "ingen karriärsida hittad"
   ],
-  "Systematiq": [
-   "ingen karriärsida hittad"
+  "Squeed Göteborg AB": [
+   "26 tjänster utanför Sverige i Teamtailor hoppades över",
+   "1 annonser för andra arbetsgivare (kunder) bortfiltrerade"
   ],
-  "Stride Commerce AB": [
-   "ingen karriärsida hittad"
+  "Resolutor AB": [
+   "webbplats svarar inte"
   ],
-  "PTV Nordics AB": [
-   "webbplatsen i medlemslistan svarar inte – hittade ptvlogistics.com via webbsökning (kontrollera)",
-   "1 tjänster utanför Sverige bortfiltrerade"
-  ],
-  "Swelog Business System AB": [
-   "ingen karriärsida hittad"
+  "Tata Consultancy Services": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "Tadait AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Stift Life International Foundation For Eco": [
+   "ingen karriärsida hittad"
+  ],
+  "Swelog Business System AB": [
    "ingen karriärsida hittad"
   ],
   "Sörbom Fiber & Entreprenad AB": [
    "ingen karriärsida hittad"
   ],
-  "Tata Consultancy Services": [
+  "Team Mate Communication AB": [
    "webbplatsen blockerar automatiska besök"
-  ],
-  "Stift Life International Foundation For Eco": [
-   "ingen karriärsida hittad"
-  ],
-  "Squeed Göteborg AB": [
-   "23 tjänster utanför Sverige i Teamtailor hoppades över",
-   "4 annonser för andra arbetsgivare (kunder) bortfiltrerade"
-  ],
-  "Tanico AB": [
-   "ingen karriärsida hittad"
-  ],
-  "SOPRA STERIA SWEDEN AB": [
-   "webbplatsen i medlemslistan svarar inte – använde soprasteria.se (kontrollera)",
-   "100 tjänster utanför Sverige i SmartRecruiters hoppades över",
-   "100 tjänster utanför Sverige i SmartRecruiters hoppades över"
   ],
   "Team Security Alarm i Skåne AB": [
    "ingen karriärsida hittad"
   ],
-  "Telia Field Operations AB": [
-   "webbplats svarar inte"
+  "Tanico AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Sagem": [
+   "1 tjänster utanför Sverige bortfiltrerade"
+  ],
+  "Technology WICER Sweden AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Telenor Connexion AB": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "Techstep AB": [
    "2 tjänster utanför Sverige i Teamtailor hoppades över"
   ],
-  "Technology WICER Sweden AB": [
+  "Telia Field Operations AB": [
+   "webbplats svarar inte"
+  ],
+  "Tekiva AB": [
    "ingen karriärsida hittad"
   ],
   "TMK Kommunikation AB": [
    "ingen karriärsida hittad"
   ],
-  "Tekiva AB": [
-   "ingen karriärsida hittad"
+  "Tell Sverige Södra AB": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "Saven": [
    "webbplats svarar inte"
@@ -1192,119 +1310,131 @@
   "Teligent Telecom AB": [
    "ingen karriärsida hittad"
   ],
+  "TeamTech Sverige Aktiebolag": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Telefon AB LM Ericsson": [
+   "ingen karriärsida hittad"
+  ],
+  "TelliQ": [
+   "1 tjänster utanför Sverige i Teamtailor hoppades över"
+  ],
+  "The Upskill Company Sverige AB": [
+   "ingen karriärsida hittad"
+  ],
   "Tempus Information Systems AB": [
    "ingen karriärsida hittad"
   ],
-  "Lattispire AB": [
-   "webbplatsen i medlemslistan svarar inte – hittade lattispire.com via webbsökning (kontrollera)",
-   "ingen karriärsida hittad"
+  "TellusTalk": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "Telpartner Sverige AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Softwareone AB": [
+   "webbplats svarar inte"
+  ],
+  "Telenor Linx As": [
+   "2 tjänster utanför Sverige bortfiltrerade"
+  ],
+  "Thalamus It Consulting AB": [
+   "webbplats svarar inte"
+  ],
+  "Tickoff AB": [
    "ingen karriärsida hittad"
   ],
   "Tendium AB": [
    "1 tjänster utanför Sverige i Teamtailor hoppades över",
    "1 tjänster utanför Sverige bortfiltrerade"
   ],
-  "The Upskill Company Sverige AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Snapinc AB": [
-   "66 oklara annonser lästes inte (max 30 per företag)",
-   "3 tjänster utanför Sverige bortfiltrerade"
-  ],
-  "Softwareone AB": [
-   "webbplats svarar inte"
-  ],
-  "Tickoff AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Roche Diagnostics Scandinavia AB": [
-   "2 tjänster utanför Sverige bortfiltrerade"
-  ],
   "Tobii AB": [
    "1 tjänster utanför Sverige i Teamtailor hoppades över"
   ],
-  "Telefon AB LM Ericsson": [
-   "ingen karriärsida hittad"
-  ],
   "Till-IT AB": [
-   "ingen karriärsida hittad"
-  ],
-  "TopRight Sverige AB": [
    "ingen karriärsida hittad"
   ],
   "ToBeShore AB": [
    "ingen karriärsida hittad"
   ],
-  "Total Digital IT Solutions Sweden AB": [
+  "TopRight Sverige AB": [
    "ingen karriärsida hittad"
+  ],
+  "Toshiba GCS Nordic AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Toshiba Tec Nordic AB": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "TikTok Sweden AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Transpa AB": [
    "ingen karriärsida hittad"
   ],
   "Total Säkerhet": [
    "ingen karriärsida hittad"
   ],
-  "Thalamus It Consulting AB": [
-   "webbplatsen i medlemslistan svarar inte – hittade thalamus.se via webbsökning (kontrollera)",
+  "Total Digital IT Solutions Sweden AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Transpa AB": [
    "ingen karriärsida hittad"
   ],
-  "Telenor": [
-   "9 tjänster utanför Sverige i Teamtailor hoppades över"
+  "PTV Nordics AB": [
+   "webbplatsen i medlemslistan svarar inte – hittade ptvlogistics.com via webbsökning (kontrollera)"
+  ],
+  "SOPRA STERIA SWEDEN AB": [
+   "webbplatsen i medlemslistan svarar inte – använde soprasteria.se (kontrollera)",
+   "90 tjänster utanför Sverige i SmartRecruiters hoppades över",
+   "90 tjänster utanför Sverige i SmartRecruiters hoppades över"
   ],
   "Telia Cygate AB": [
-   "4 tjänster utanför Sverige i Workday hoppades över",
-   "4 tjänster utanför Sverige i Workday hoppades över",
-   "4 tjänster utanför Sverige i Workday hoppades över"
+   "3 tjänster utanför Sverige i Workday hoppades över",
+   "3 tjänster utanför Sverige i Workday hoppades över",
+   "3 tjänster utanför Sverige i Workday hoppades över"
+  ],
+  "Lattispire AB": [
+   "webbplatsen i medlemslistan svarar inte – hittade lattispire.com via webbsökning (kontrollera)",
+   "ingen karriärsida hittad"
   ],
   "Tunstall AB": [
    "webbplatsen i medlemslistan svarar inte – använde tunstall.se (kontrollera)"
-  ],
-  "TeamTech Sverige Aktiebolag": [
-   "webbplats svarar inte"
   ],
   "Trippus Event Solutions AB": [
    "webbplatsen i medlemslistan svarar inte – hittade trippus.com via webbsökning (kontrollera)",
    "ingen karriärsida hittad"
   ],
-  "Trivec Systems AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Toshiba GCS Nordic AB": [
-   "1 tjänster utanför Sverige bortfiltrerade"
+  "Sogeti Sverige AB": [
+   "32 oklara annonser lästes inte (max 30 per företag)"
   ],
   "Unit4": [
    "webbplatsen blockerar automatiska besök"
   ],
-  "Ricoh IT-Partner": [
-   "webbplats svarar inte"
-  ],
-  "Toshiba Tec Nordic AB": [
-   "1 annonser för andra arbetsgivare (kunder) bortfiltrerade",
-   "1 tjänster utanför Sverige bortfiltrerade"
-  ],
-  "Variant Linköping AB": [
-   "ingen karriärsida hittad"
+  "Telenor": [
+   "9 tjänster utanför Sverige i Teamtailor hoppades över",
+   "2 tjänster utanför Sverige bortfiltrerade"
   ],
   "Upright Consulting AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Trivec Systems AB": [
+   "ingen karriärsida hittad"
+  ],
+  "Visma Software": [
+   "2 tjänster utanför Sverige i Teamtailor hoppades över",
+   "1 tjänster utanför Sverige i Teamtailor hoppades över"
+  ],
+  "Upstream AB": [
    "ingen karriärsida hittad"
   ],
   "upKeeper Solutions AB": [
    "ingen karriärsida hittad"
   ],
-  "Upstream AB": [
+  "Variant Linköping AB": [
    "ingen karriärsida hittad"
   ],
-  "The Logistic Solution": [
+  "ViTalent Consulting AB": [
    "ingen karriärsida hittad"
   ],
-  "Kyndryl Svenska Aktiebolag": [
-   "2 annonser för andra arbetsgivare (kunder) bortfiltrerade",
-   "12 tjänster utanför Sverige bortfiltrerade"
+  "VisBook AB": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "Visma PubliTech AB": [
    "2 tjänster utanför Sverige i Teamtailor hoppades över",
@@ -1313,12 +1443,11 @@
   "Utech AB": [
    "ingen karriärsida hittad"
   ],
-  "Visma Software": [
-   "2 tjänster utanför Sverige i Teamtailor hoppades över",
-   "1 tjänster utanför Sverige i Teamtailor hoppades över"
-  ],
-  "ViTalent Consulting AB": [
+  "The Logistic Solution": [
    "ingen karriärsida hittad"
+  ],
+  "Ricoh IT-Partner": [
+   "webbplats svarar inte"
   ],
   "Vewd Software Sweden AB": [
    "ingen karriärsida hittad"
@@ -1329,87 +1458,84 @@
   "Tenstar AB": [
    "webbplatsen blockerar automatiska besök"
   ],
+  "Roche Diagnostics Scandinavia AB": [
+   "2 annonser för andra arbetsgivare (kunder) bortfiltrerade",
+   "3 annonser utanför tech och angränsande yrken bortfiltrerade",
+   "2 tjänster utanför Sverige bortfiltrerade"
+  ],
   "Visuell Planering & Praktisk PPM AB": [
    "ingen karriärsida hittad"
   ],
-  "VisBook AB": [
-   "ingen karriärsida hittad"
+  "Telia Towers AB": [
+   "1 annonser för andra arbetsgivare (kunder) bortfiltrerade"
+  ],
+  "Volue AB": [
+   "15 tjänster utanför Sverige i Teamtailor hoppades över"
   ],
   "Thales DIS Sweden AB": [
    "webbplatsen i medlemslistan svarar inte – hittade thalesgroup.com via webbsökning (kontrollera)",
    "ingen karriärsida hittad"
   ],
-  "Volue AB": [
-   "9 tjänster utanför Sverige i Teamtailor hoppades över"
-  ],
-  "Telia Towers AB": [
-   "4 annonser för andra arbetsgivare (kunder) bortfiltrerade"
+  "Voi Technology AB": [
+   "65 tjänster utanför Sverige i Teamtailor hoppades över"
   ],
   "Telia Finance AB": [
-   "2 annonser för andra arbetsgivare (kunder) bortfiltrerade",
-   "1 tjänster utanför Sverige bortfiltrerade"
-  ],
-  "Tele2 Sverige AB": [
-   "12 tjänster utanför Sverige bortfiltrerade"
-  ],
-  "Telia Towers Sweden AB": [
-   "1 annonser för andra arbetsgivare (kunder) bortfiltrerade",
-   "1 tjänster utanför Sverige bortfiltrerade"
+   "2 annonser för andra arbetsgivare (kunder) bortfiltrerade"
   ],
   "Xllnc Finance AB": [
    "9 tjänster utanför Sverige i Teamtailor hoppades över"
   ],
-  "Treasury Systems  Sweden AB": [
-   "webbplatsen i medlemslistan svarar inte – använde treasurysystems.com (kontrollera)"
-  ],
   "Young & Skilled": [
    "webbplats svarar inte"
   ],
-  "Voi Technology AB": [
-   "59 tjänster utanför Sverige i Teamtailor hoppades över"
+  "Treasury Systems  Sweden AB": [
+   "webbplatsen i medlemslistan svarar inte – använde treasurysystems.com (kontrollera)"
   ],
-  "Tunstall Nordic AB": [
-   "webbplatsen i medlemslistan svarar inte – använde tunstall.se (kontrollera)"
+  "Telia Towers Sweden AB": [
+   "2 annonser för andra arbetsgivare (kunder) bortfiltrerade"
   ],
-  "Östgöta Infra AB": [
-   "webbplats svarar inte"
+  "Zitac": [
+   "webbplatsen blockerar automatiska besök"
   ],
   "Telia Company AB": [
    "webbplatsen i medlemslistan svarar inte – hittade teliacompany.com via webbsökning (kontrollera)",
    "1 tjänster utanför Sverige bortfiltrerade"
   ],
-  "0 tid AB": [
+  "Östgöta Infra AB": [
+   "webbplats svarar inte"
+  ],
+  "3icom Solutions Sweden AB": [
+   "webbplatsen blockerar automatiska besök"
+  ],
+  "Xtrotec": [
+   "ingen karriärsida hittad"
+  ],
+  "Tunstall Nordic AB": [
+   "webbplatsen i medlemslistan svarar inte – använde tunstall.se (kontrollera)"
+  ],
+  "Äventyret Sweden AB": [
    "ingen karriärsida hittad"
   ],
   "Zandgroup AB": [
    "ingen karriärsida hittad"
   ],
-  "Xtrotec": [
+  "100 Procent Media Sandviken AB": [
    "ingen karriärsida hittad"
   ],
   "Yeeha AB": [
    "ingen karriärsida hittad"
   ],
-  "Zaplox AB": [
-   "ingen karriärsida hittad"
-  ],
-  "3icom Solutions Sweden AB": [
-   "ingen karriärsida hittad"
-  ],
-  "Äventyret Sweden AB": [
-   "ingen karriärsida hittad"
-  ],
-  "100 Procent Media Sandviken AB": [
-   "ingen karriärsida hittad"
+  "Vitec MV AB": [
+   "webbplats svarar inte"
   ],
   "Zbriq AB": [
    "ingen karriärsida hittad"
   ],
-  "Vitec MV AB": [
-   "webbplats svarar inte"
+  "0 tid AB": [
+   "ingen karriärsida hittad"
   ],
-  "Sogeti Sverige AB": [
-   "41 oklara annonser lästes inte (max 30 per företag)"
+  "Zaplox AB": [
+   "ingen karriärsida hittad"
   ],
   "Videnca AB": [
    "webbplatsen i medlemslistan svarar inte – använde videnca.se (kontrollera)"
@@ -1420,6 +1546,10 @@
   "21st Century Technology Solutions Limited": [
    "webbplats svarar inte"
   ],
+  "Tele2 Sverige AB": [
+   "3 oklara annonser lästes inte (max 30 per företag)",
+   "10 tjänster utanför Sverige bortfiltrerade"
+  ],
   "Vitec Energy AB": [
    "webbplatsen i medlemslistan svarar inte – hittade vitec-energy.com via webbsökning (kontrollera)"
   ],
@@ -1427,11 +1557,11 @@
    "webbplatsen i medlemslistan svarar inte – hittade vitecsoftware.com via webbsökning (kontrollera)",
    "ingen karriärsida hittad"
   ],
-  "42 Telecom AB": [
+  "Vikingen Financial Software AB": [
    "webbplats svarar inte"
   ],
-  "Verizonbusiness AB": [
-   "1 tjänster utanför Sverige bortfiltrerade"
+  "42 Telecom AB": [
+   "webbplats svarar inte"
   ],
   "Vitec Software Group AB (Publ)": [
    "webbplatsen i medlemslistan svarar inte – använde vitecsoftware.com (kontrollera)",
@@ -1439,10 +1569,6 @@
   ],
   "Videobet Interactive Sweden AB": [
    "webbplats svarar inte"
-  ],
-  "Vikingen Financial Software AB": [
-   "webbplatsen i medlemslistan svarar inte – hittade vikingen.se via webbsökning (kontrollera)",
-   "ingen karriärsida hittad"
   ]
  }
 }
