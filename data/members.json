@@ -2760,9 +2760,9 @@
   "domain": "iotopen.io"
  },
  {
-  "name": "Iptor Sweden AB",
-  "orgnr": "556284-3812",
-  "domain": "www.ibs.net"
+  "name": "Iptor Supply Chain Systems AB",
+  "orgnr": "556198-7289",
+  "domain": ""
  },
  {
   "name": "IsMobile AB",
@@ -3860,11 +3860,6 @@
   "domain": "www.jetshop.se"
  },
  {
-  "name": "Nordcloud Hosting Sweden AB",
-  "orgnr": "556931-5863",
-  "domain": "www.nordcloud.com"
- },
- {
   "name": "Nordic Defender AB",
   "orgnr": "559201-3030",
   "domain": "www.securebug.se"
@@ -3928,6 +3923,11 @@
   "name": "Nutid AB",
   "orgnr": "556568-2746",
   "domain": "www.nutid.se"
+ },
+ {
+  "name": "nLighten Sweden AB",
+  "orgnr": "559535-8317",
+  "domain": "www.nlighten.com"
  },
  {
   "name": "OED Blockchain AB",
@@ -5265,6 +5265,11 @@
   "domain": "www.telenor.com"
  },
  {
+  "name": "Telenor Procurement AB",
+  "orgnr": "559573-9250",
+  "domain": "www.telenor.se"
+ },
+ {
   "name": "Telenor",
   "orgnr": "556421-0309",
   "domain": "www.telenor.se"
@@ -5620,6 +5625,11 @@
   "domain": "www.blocket.se"
  },
  {
+  "name": "Verda Solutions AB",
+  "orgnr": "559504-0402",
+  "domain": "Verdalabs.tech"
+ },
+ {
   "name": "Verizonbusiness AB",
   "orgnr": "556489-1009",
   "domain": "www.verizonbusiness.com"
@@ -5658,6 +5668,11 @@
   "name": "VisBook AB",
   "orgnr": "556994-1825",
   "domain": "www.visbook.com"
+ },
+ {
+  "name": "Visiba Group AB",
+  "orgnr": "556967-9813",
+  "domain": "www.visibagroup.com/sv"
  },
  {
   "name": "Viskan System AB",
