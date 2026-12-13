@@ -230,6 +230,11 @@
   "domain": "www.aliaro.com"
  },
  {
+  "name": "Almqvist & Partners AB",
+  "orgnr": "559128-7197",
+  "domain": "Adoptit.se"
+ },
+ {
   "name": "Am Hultdin System AB",
   "orgnr": "556687-9127",
   "domain": "www.amsystem.com"
@@ -620,6 +625,11 @@
   "domain": "www.brsnetworks.se"
  },
  {
+  "name": "BRS Software",
+  "orgnr": "559597-2703",
+  "domain": "www.software.se"
+ },
+ {
   "name": "BT Nordics Sweden AB",
   "orgnr": "556605-4945",
   "domain": "www.bt.com"
@@ -693,11 +703,6 @@
   "name": "Bitaddict AB",
   "orgnr": "556970-1864",
   "domain": "www.bitaddict.se"
- },
- {
-  "name": "BizOne AB",
-  "orgnr": "556630-5131",
-  "domain": "www.bizone.se"
  },
  {
   "name": "BonMill Solutions AB",
@@ -778,11 +783,6 @@
   "name": "BlueCrest",
   "orgnr": "559160-5091",
   "domain": ""
- },
- {
-  "name": "BRS Software",
-  "orgnr": "559597-2703",
-  "domain": "www.software.se"
  },
  {
   "name": "bSeolized AB",
@@ -2220,11 +2220,6 @@
   "domain": "www.hogia.se"
  },
  {
-  "name": "Hogia Industrial Systems AB",
-  "orgnr": "556536-1119",
-  "domain": ""
- },
- {
   "name": "Hogia Infrastructure Products AB",
   "orgnr": "556477-3637",
   "domain": "www.hogia.se"
@@ -2307,6 +2302,11 @@
  {
   "name": "Hogia Terminal Systems AB",
   "orgnr": "556415-4200",
+  "domain": ""
+ },
+ {
+  "name": "Hogia Årsavslut AB",
+  "orgnr": "556536-1119",
   "domain": ""
  },
  {
@@ -3895,6 +3895,11 @@
   "domain": "www.noretech.se"
  },
  {
+  "name": "Norrin Sverige AB",
+  "orgnr": "556630-5131",
+  "domain": "www.bizone.se"
+ },
+ {
   "name": "Northfork AB",
   "orgnr": "556899-2142",
   "domain": "www.gastrofy.se"
@@ -4442,11 +4447,6 @@
  {
   "name": "Reachtech AB",
   "orgnr": "559151-2503",
-  "domain": ""
- },
- {
-  "name": "Real Time Services AB",
-  "orgnr": "556516-5114",
   "domain": ""
  },
  {
