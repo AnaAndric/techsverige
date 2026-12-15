@@ -133,28 +133,6 @@ tbody tr:last-child td{border-bottom:0}
 .open{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:13.5px;color:var(--ts-ink);background:var(--ts-green);padding:6px 12px;border-radius:999px;text-decoration:none;white-space:nowrap;transition:background .15s,color .15s}
 .open:hover{background:var(--ts-ink);color:var(--ts-green)}
 
-/* ---------- Utbildningsvägar ---------- */
-.paths{margin-top:24px;padding:24px 20px 20px}
-.paths h2{font-size:22px;letter-spacing:-.02em;margin:0 0 4px;font-weight:700}
-.paths>p{margin:0 0 18px;color:var(--ts-muted);max-width:640px}
-.path-head,.path{display:grid;grid-template-columns:minmax(200px,1.2fr) 24px minmax(200px,1.4fr) 24px minmax(160px,1fr);gap:0 12px;align-items:center}
-.path-head{font-size:12px;font-weight:600;color:var(--ts-muted);text-transform:uppercase;letter-spacing:.04em;padding:0 0 8px}
-.path{padding:14px 0;border-top:1px solid var(--ts-line)}
-.path-edu b{display:block;font-weight:600}
-.path-edu span{font-size:13px;color:var(--ts-muted)}
-.path-arr{color:var(--ts-darkgray);text-align:center;font-size:18px}
-.path-tags{display:flex;flex-wrap:wrap;gap:6px}
-.path-tags a.badge{text-decoration:none}
-.path-tags a.badge:hover{box-shadow:inset 0 0 0 1px var(--ts-ink)}
-.path-head :nth-child(2),.path-head :nth-child(4){visibility:hidden}
-@media (max-width:900px){
-  .paths{padding:20px 16px 16px}
-  .path-head{display:none}
-  .path{grid-template-columns:1fr;gap:8px}
-  .path-arr{display:none}
-  .path-tags::before{content:attr(data-label);width:100%;font-size:11px;font-weight:600;color:var(--ts-muted);text-transform:uppercase;letter-spacing:.04em}
-}
-
 .empty{padding:56px 20px;text-align:center;color:var(--ts-muted)}
 .empty b{display:block;color:var(--ts-ink);font-size:17px;margin-bottom:6px}
 
@@ -296,59 +274,6 @@ footer .brand{color:#fff}
       <div class="empty" id="empty" hidden><b data-i18n="emptyT">Inga annonser matchar</b><span data-i18n="emptyB">Prova att ta bort ett filter eller söka på något annat.</span></div>
     </div>
   </div>
-
-  <section class="panel paths" aria-labelledby="paths-title">
-    <h2 id="paths-title" data-i18n="pathsT">Vägar in i tech</h2>
-    <p data-i18n="pathsP">Vanliga utbildningsvägar och hur de brukar leda till första jobbet. Klicka på en typ för att se annonserna.</p>
-    <div class="path-head" aria-hidden="true"><span data-i18n="pEdu">Utbildning</span><span></span><span data-i18n="pIn">Vägen in</span><span></span><span data-i18n="pFirst">Första jobbet</span></div>
-    <div class="path">
-      <div class="path-edu"><b data-i18n="p1">Gymnasium</b><span data-i18n="p1s">Teknik, el och energi, IT</span></div>
-      <span class="path-arr" aria-hidden="true">→</span>
-      <div class="path-tags" data-label="Vägen in" data-i18n-label="pIn">
-        <a class="badge" href="?typ=Praktik%2FInternship" style="--bg:#dcfe8c;--t:#1e1e1e" data-type="Praktik/Internship">Praktik/Internship</a>
-        <a class="badge" href="?typ=Studentjobb" style="--bg:#ffffff;--t:#1e1e1e;--bd:#968c78" data-type="Studentjobb">Studentjobb</a>
-      </div>
-      <span class="path-arr" aria-hidden="true">→</span>
-      <div class="path-tags" data-label="Första jobbet" data-i18n-label="pFirst">
-        <a class="badge" href="?typ=Junior" style="--bg:#dcdcbe;--t:#1e1e1e" data-type="Junior">Junior</a>
-      </div>
-    </div>
-    <div class="path">
-      <div class="path-edu"><b data-i18n="p2">Yrkeshögskola</b><span data-i18n="p2s">1–2 år med LIA-praktik</span></div>
-      <span class="path-arr" aria-hidden="true">→</span>
-      <div class="path-tags" data-label="Vägen in" data-i18n-label="pIn">
-        <a class="badge" href="?typ=Praktik%2FInternship" style="--bg:#dcfe8c;--t:#1e1e1e" data-type="Praktik/Internship">Praktik/Internship</a>
-      </div>
-      <span class="path-arr" aria-hidden="true">→</span>
-      <div class="path-tags" data-label="Första jobbet" data-i18n-label="pFirst">
-        <a class="badge" href="?typ=Junior" style="--bg:#dcdcbe;--t:#1e1e1e" data-type="Junior">Junior</a>
-      </div>
-    </div>
-    <div class="path">
-      <div class="path-edu"><b data-i18n="p3">Högskola / universitet</b><span data-i18n="p3s">Kandidat, master, civilingenjör</span></div>
-      <span class="path-arr" aria-hidden="true">→</span>
-      <div class="path-tags" data-label="Vägen in" data-i18n-label="pIn">
-        <a class="badge" href="?typ=Examensarbete" style="--bg:#d9edff;--t:#1e1e1e" data-type="Examensarbete">Examensarbete</a>
-        <a class="badge" href="?typ=Studentjobb" style="--bg:#ffffff;--t:#1e1e1e;--bd:#968c78" data-type="Studentjobb">Studentjobb</a>
-      </div>
-      <span class="path-arr" aria-hidden="true">→</span>
-      <div class="path-tags" data-label="Första jobbet" data-i18n-label="pFirst">
-        <a class="badge" href="?typ=Trainee" style="--bg:#1e1e1e;--t:#ffffff" data-type="Trainee">Trainee</a>
-        <a class="badge" href="?typ=Junior" style="--bg:#dcdcbe;--t:#1e1e1e" data-type="Junior">Junior</a>
-      </div>
-    </div>
-    <div class="path">
-      <div class="path-edu"><b data-i18n="p4">Bootcamp / omställning</b><span data-i18n="p4s">3–12 månader, för dig som byter bana</span></div>
-      <span class="path-arr" aria-hidden="true">→</span>
-      <div class="path-tags" data-label="Vägen in" data-i18n-label="pIn">
-        <a class="badge" href="?typ=Praktik%2FInternship" style="--bg:#dcfe8c;--t:#1e1e1e" data-type="Praktik/Internship">Praktik/Internship</a>
-      </div>
-      <span class="path-arr" aria-hidden="true">→</span>
-      <div class="path-tags" data-label="Första jobbet" data-i18n-label="pFirst">
-        <a class="badge" href="?typ=Junior" style="--bg:#dcdcbe;--t:#1e1e1e" data-type="Junior">Junior</a>
-      </div>
-    </div>
-  </section>
 </main>
 
 <footer>
@@ -402,10 +327,6 @@ footer .brand{color:#fff}
       today: "sista dagen idag", tomorrow: "i morgon", inDays: (n) => `om ${n} dagar`,
       noDate: (d) => `Datum saknas i annonsen – hittades ${d}`,
       ad: "Annons", openAd: (t, c) => `Öppna annonsen ${t} hos ${c} i ny flik`,
-      pathsT: "Vägar in i tech", pathsP: "Vanliga utbildningsvägar och hur de brukar leda till första jobbet. Klicka på en typ för att se annonserna.",
-      pEdu: "Utbildning", pIn: "Vägen in", pFirst: "Första jobbet",
-      p1: "Gymnasium", p1s: "Teknik, el och energi, IT", p2: "Yrkeshögskola", p2s: "1–2 år med LIA-praktik",
-      p3: "Högskola / universitet", p3s: "Kandidat, master, civilingenjör", p4: "Bootcamp / omställning", p4s: "3–12 månader, för dig som byter bana",
       types: {},
     },
     en: {
@@ -428,10 +349,6 @@ footer .brand{color:#fff}
       today: "closes today", tomorrow: "tomorrow", inDays: (n) => `in ${n} days`,
       noDate: (d) => `No date in the listing – found ${d}`,
       ad: "View", openAd: (t, c) => `Open the listing ${t} at ${c} in a new tab`,
-      pathsT: "Ways into tech", pathsP: "Common education paths and how they usually lead to a first job. Click a type to see the listings.",
-      pEdu: "Education", pIn: "Way in", pFirst: "First job",
-      p1: "Upper secondary school", p1s: "Technology, electrical, IT", p2: "Higher vocational education (YH)", p2s: "1–2 years including work placement",
-      p3: "University", p3s: "Bachelor's, master's, engineering degree", p4: "Bootcamp / career change", p4s: "3–12 months, for career changers",
       types: { "Praktik/Internship": "Internship", "Examensarbete": "Thesis project", "Sommarjobb": "Summer job", "Studentjobb": "Student job", "Trainee": "Graduate programme" },
     },
   };
@@ -449,8 +366,6 @@ footer .brand{color:#fff}
     document.querySelectorAll("[data-i18n-html]").forEach((el) => (el.innerHTML = T(el.dataset.i18nHtml)));
     document.querySelectorAll("[data-i18n-ph]").forEach((el) => (el.placeholder = T(el.dataset.i18nPh)));
     document.querySelectorAll("[data-i18n-aria]").forEach((el) => el.setAttribute("aria-label", T(el.dataset.i18nAria)));
-    document.querySelectorAll("[data-i18n-label]").forEach((el) => (el.dataset.label = T(el.dataset.i18nLabel)));
-    document.querySelectorAll(".path-tags a[data-type]").forEach((el) => (el.textContent = typeName(el.dataset.type)));
     document.querySelectorAll("#lang button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.lang === lang));
   }
 
